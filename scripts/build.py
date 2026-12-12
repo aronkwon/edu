@@ -836,6 +836,9 @@ def main():
     }
     (out / "data/stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding="utf-8")
     render_root_readme(out, subjects, stats, out)
+    import build_html
+    build_html.ROOT = out
+    build_html.main()
     for w_ in warnings:
         print("WARN", w_)
     print(json.dumps(stats, ensure_ascii=False))
@@ -931,6 +934,18 @@ def render_root_readme(out, subjects, stats, _):
     L.append("> 초1-2 열의 국어·수학 외 사회·과학·도덕의 출발점은 통합교과(바른 생활·슬기로운 생활)이며, "
              "중학교 역사(세계사+한국사)는 한국사 영역에, 도덕·윤리는 사회탐구 영역에 넣었습니다. "
              "중학교 선택(생활 외국어·한문·교양)과 특성화고 전문공통(성공적인 직업 생활)도 해당 영역에 포함됩니다.\n")
+    L.append("## 한눈에 보는 관계도 (HTML)\n")
+    L.append("[`site/index.html`](site/index.html)은 전체 과목을 수능 영역별 노선으로 그린 **교육과정 노선도**이고, "
+             "`site/` 아래 영역별 HTML 10개는 그 영역의 모든 과목·단원 계통·과목별 단원을 자세히 보여 줍니다. "
+             "역(과목)을 누르면 앞뒤로 이어지는 과목이 밝게 표시되고, 단원을 누르면 성취기준이 열립니다. "
+             "수학 페이지에는 성취기준 하나의 선수·후속 경로를 단계별로 보는 '성취기준 길 찾기'가 있습니다.\n")
+    L.append("| 페이지 | 내용 |\n|---|---|")
+    L.append("| [전체 노선도](site/index.html) | 10개 영역 × 학년 단계, 과목 203개와 영역 간 연결 |")
+    for d in DOMAIN_ORDER:
+        L.append(f"| [{DOMAIN[d]['name']}](site/{DOMAIN[d]['folder']}.html) | 과목 {len(cfg.SUBJECTS[d])}개, 과목 노선도·단원 계통·과목별 단원 |")
+    L.append("\n보는 방법: 저장소를 내려받아 `site/index.html`을 브라우저로 여세요(인터넷이 연결되어 있으면 IBM Plex Sans KR 글꼴을 불러옵니다). "
+             "GitHub 화면에서는 HTML 소스만 보입니다. 저장소를 공개로 바꾸고 Settings → Pages에서 `main` 브랜치의 `/ (root)`를 선택하면 "
+             "`https://aronkwon.github.io/edu/site/`에서 바로 볼 수 있습니다. HTML은 `build.py`가 `data/`에서 함께 다시 만듭니다.\n")
     L.append("## 2028학년도 수능 영역과 출제 과목\n")
     L.append("| 영역 | 출제 과목 (2022 개정 교육과정) | 문항·시간 | 평가 |\n|---|---|---|---|")
     L.append("| 국어 | 화법과 언어, 독서와 작문, 문학 (선택과목 없이 공통 응시) | 45문항 · 80분 | 상대평가 |")
@@ -962,6 +977,7 @@ def render_root_readme(out, subjects, stats, _):
     L.append("└── scripts/")
     L.append("    ├── curriculum_config.py      ← 분류·관계를 사람이 관리하는 설정 파일")
     L.append("    ├── build.py                  ← 원천 데이터 + 설정 → curriculum/, data/, docs/04 생성")
+    L.append("    ├── build_html.py             ← data/ → site/*.html (노선도)")
     L.append("    ├── validate.py               ← 참조 무결성·순환 검사")
     L.append("    └── scaffold_content.py       ← 콘텐츠 파일 뼈대 만들기")
     L.append("```\n")

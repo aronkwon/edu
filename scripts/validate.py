@@ -99,6 +99,13 @@ def main():
         if has_cycle(ids[lv], e):
             err(f"{lv} 관계에 순환 있음")
 
+    # 노선도 HTML
+    for d in domains:
+        if not (ROOT / "site" / f"{d['folder']}.html").exists():
+            err(f"노선도 HTML 없음: site/{d['folder']}.html")
+    if not (ROOT / "site" / "index.html").exists():
+        err("노선도 HTML 없음: site/index.html")
+
     # 마크다운 링크·앵커
     anchors = {}
     md_files = [p for p in ROOT.rglob("*.md") if not {"node_modules", "source", "templates"} & set(p.parts)]

@@ -11,6 +11,6 @@ jobs:
       - name: 다시 생성해서 커밋된 결과와 같은지 확인
         run: |
           python scripts/build.py
-          git diff --stat --exit-code -- curriculum data docs/04_학년군별_로드맵.md docs/02_교육과정_편제와_적용시기.md docs/03_분류기준과_데이터구조.md README.md
+          git diff --stat --exit-code -- curriculum data site docs/04_학년군별_로드맵.md docs/02_교육과정_편제와_적용시기.md docs/03_분류기준과_데이터구조.md README.md
       - name: 무결성 검사
         run: python scripts/validate.py
