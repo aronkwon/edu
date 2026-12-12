@@ -1,0 +1,60 @@
+{
+ "subjects": 203,
+ "units": 756,
+ "standards": 3504,
+ "subject_edges": 203,
+ "unit_edges": 756,
+ "standard_edges": 513,
+ "by_domain": {
+  "BASE": {
+   "subjects": 3,
+   "units": 12,
+   "standards": 48
+  },
+  "KOR": {
+   "subjects": 15,
+   "units": 45,
+   "standards": 257
+  },
+  "MATH": {
+   "subjects": 19,
+   "units": 69,
+   "standards": 435
+  },
+  "ENG": {
+   "subjects": 18,
+   "units": 31,
+   "standards": 270
+  },
+  "KHIS": {
+   "subjects": 3,
+   "units": 19,
+   "standards": 66
+  },
+  "SOC": {
+   "subjects": 27,
+   "units": 151,
+   "standards": 451
+  },
+  "SCI": {
+   "subjects": 22,
+   "units": 112,
+   "standards": 473
+  },
+  "VOC": {
+   "subjects": 1,
+   "units": 6,
+   "standards": 19
+  },
+  "FL": {
+   "subjects": 44,
+   "units": 142,
+   "standards": 652
+  },
+  "ETC": {
+   "subjects": 51,
+   "units": 169,
+   "standards": 833
+  }
+ }
+}

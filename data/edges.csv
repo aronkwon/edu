@@ -1,0 +1,1473 @@
+﻿level,from,to,type,strands,basis
+subject,국어@초1-2,국어@초3-4,prereq,,curated
+subject,국어@초3-4,국어@초5-6,prereq,,curated
+subject,국어@초5-6,국어@중,prereq,,curated
+subject,국어@중,공통국어1@고,prereq,,curated
+subject,공통국어1@고,공통국어2@고,prereq,,curated
+subject,공통국어2@고,화법과 언어@고,prereq,,curated
+subject,공통국어2@고,독서와 작문@고,prereq,,curated
+subject,공통국어2@고,문학@고,prereq,,curated
+subject,공통국어2@고,매체 의사소통@고,prereq,,curated
+subject,화법과 언어@고,직무 의사소통@고,prereq,,curated
+subject,화법과 언어@고,언어생활 탐구@고,prereq,,curated
+subject,독서와 작문@고,주제 탐구 독서@고,prereq,,curated
+subject,독서와 작문@고,독서 토론과 글쓰기@고,prereq,,curated
+subject,독서와 작문@고,직무 의사소통@고,prereq,,curated
+subject,문학@고,문학과 영상@고,prereq,,curated
+subject,수학@초1-2,수학@초3-4,prereq,,curated
+subject,수학@초3-4,수학@초5-6,prereq,,curated
+subject,수학@초5-6,수학@중,prereq,,curated
+subject,수학@중,공통수학1@고,prereq,,curated
+subject,공통수학1@고,공통수학2@고,prereq,,curated
+subject,공통수학2@고,대수@고,prereq,,curated
+subject,공통수학2@고,미적분Ⅰ@고,prereq,,curated
+subject,공통수학2@고,확률과 통계@고,prereq,,curated
+subject,공통수학2@고,기하@고,prereq,,curated
+subject,공통수학2@고,직무 수학@고,prereq,,curated
+subject,공통수학2@고,수학과 문화@고,prereq,,curated
+subject,공통수학2@고,수학과제 탐구@고,prereq,,curated
+subject,공통수학1@고,인공지능 수학@고,prereq,,curated
+subject,공통수학1@고,실용 통계@고,prereq,,curated
+subject,대수@고,미적분Ⅱ@고,prereq,,curated
+subject,대수@고,경제 수학@고,prereq,,curated
+subject,미적분Ⅰ@고,미적분Ⅱ@고,prereq,,curated
+subject,수학@중,기본수학1@고,alt,,curated
+subject,기본수학1@고,기본수학2@고,alt,,curated
+subject,기본수학2@고,대수@고,alt,,curated
+subject,기본수학2@고,미적분Ⅰ@고,alt,,curated
+subject,기본수학2@고,확률과 통계@고,alt,,curated
+subject,영어@초3-4,영어@초5-6,prereq,,curated
+subject,영어@초5-6,영어@중,prereq,,curated
+subject,영어@중,공통영어1@고,prereq,,curated
+subject,공통영어1@고,공통영어2@고,prereq,,curated
+subject,공통영어2@고,영어Ⅰ@고,prereq,,curated
+subject,영어Ⅰ@고,영어Ⅱ@고,prereq,,curated
+subject,공통영어2@고,영어 독해와 작문@고,prereq,,curated
+subject,공통영어2@고,실생활 영어 회화@고,prereq,,curated
+subject,공통영어2@고,미디어 영어@고,prereq,,curated
+subject,공통영어2@고,세계 문화와 영어@고,prereq,,curated
+subject,영어Ⅰ@고,영미 문학 읽기@고,prereq,,curated
+subject,영어Ⅰ@고,영어 발표와 토론@고,prereq,,curated
+subject,영어Ⅰ@고,심화 영어@고,prereq,,curated
+subject,영어Ⅰ@고,직무 영어@고,prereq,,curated
+subject,영어 독해와 작문@고,심화 영어 독해와 작문@고,prereq,,curated
+subject,영어@중,기본영어1@고,alt,,curated
+subject,기본영어1@고,기본영어2@고,alt,,curated
+subject,기본영어2@고,영어Ⅰ@고,alt,,curated
+subject,사회@초5-6,역사@중,prereq,,curated
+subject,역사@중,한국사1@고,prereq,,curated
+subject,한국사1@고,한국사2@고,prereq,,curated
+subject,사회@초3-4,사회@초5-6,prereq,,curated
+subject,사회@초5-6,사회@중,prereq,,curated
+subject,사회@중,통합사회1@고,prereq,,curated
+subject,통합사회1@고,통합사회2@고,prereq,,curated
+subject,도덕@초3-4,도덕@초5-6,prereq,,curated
+subject,도덕@초5-6,도덕@중,prereq,,curated
+subject,도덕@중,통합사회1@고,prereq,,curated
+subject,통합사회2@고,세계시민과 지리@고,prereq,,curated
+subject,통합사회2@고,세계사@고,prereq,,curated
+subject,통합사회2@고,사회와 문화@고,prereq,,curated
+subject,통합사회2@고,현대사회와 윤리@고,prereq,,curated
+subject,통합사회2@고,정치@고,prereq,,curated
+subject,통합사회2@고,법과 사회@고,prereq,,curated
+subject,통합사회2@고,경제@고,prereq,,curated
+subject,통합사회2@고,국제 관계의 이해@고,prereq,,curated
+subject,통합사회2@고,금융과 경제생활@고,prereq,,curated
+subject,통합사회2@고,기후변화와 지속가능한 세계@고,prereq,,curated
+subject,세계시민과 지리@고,한국지리 탐구@고,prereq,,curated
+subject,세계시민과 지리@고,도시의 미래 탐구@고,prereq,,curated
+subject,세계시민과 지리@고,여행지리@고,prereq,,curated
+subject,세계시민과 지리@고,기후변화와 지속가능한 세계@고,prereq,,curated
+subject,세계사@고,동아시아 역사 기행@고,prereq,,curated
+subject,세계사@고,역사로 탐구하는 현대 세계@고,prereq,,curated
+subject,사회와 문화@고,사회문제 탐구@고,prereq,,curated
+subject,현대사회와 윤리@고,윤리와 사상@고,prereq,,curated
+subject,현대사회와 윤리@고,인문학과 윤리@고,prereq,,curated
+subject,현대사회와 윤리@고,윤리문제 탐구@고,prereq,,curated
+subject,역사@중,통합사회1@고,link,,curated
+subject,한국사2@고,동아시아 역사 기행@고,link,,curated
+subject,한국사2@고,역사로 탐구하는 현대 세계@고,link,,curated
+subject,과학@초3-4,과학@초5-6,prereq,,curated
+subject,과학@초5-6,과학@중,prereq,,curated
+subject,과학@중,통합과학1@고,prereq,,curated
+subject,통합과학1@고,통합과학2@고,prereq,,curated
+subject,과학@중,과학탐구실험1@고,prereq,,curated
+subject,과학탐구실험1@고,과학탐구실험2@고,prereq,,curated
+subject,통합과학2@고,물리학@고,prereq,,curated
+subject,통합과학2@고,화학@고,prereq,,curated
+subject,통합과학2@고,생명과학@고,prereq,,curated
+subject,통합과학2@고,지구과학@고,prereq,,curated
+subject,통합과학2@고,과학의 역사와 문화@고,prereq,,curated
+subject,통합과학2@고,기후변화와 환경생태@고,prereq,,curated
+subject,통합과학2@고,융합과학 탐구@고,prereq,,curated
+subject,과학탐구실험2@고,융합과학 탐구@고,prereq,,curated
+subject,물리학@고,역학과 에너지@고,prereq,,curated
+subject,물리학@고,전자기와 양자@고,prereq,,curated
+subject,화학@고,물질과 에너지@고,prereq,,curated
+subject,화학@고,화학 반응의 세계@고,prereq,,curated
+subject,생명과학@고,세포와 물질대사@고,prereq,,curated
+subject,생명과학@고,생물의 유전@고,prereq,,curated
+subject,지구과학@고,지구시스템과학@고,prereq,,curated
+subject,지구과학@고,행성우주과학@고,prereq,,curated
+subject,수학@중,과학@중,link,,curated
+subject,공통수학1@고,물리학@고,link,,curated
+subject,미적분Ⅰ@고,역학과 에너지@고,link,,curated
+subject,통합사회2@고,기후변화와 환경생태@고,link,,curated
+subject,통합과학2@고,기후변화와 지속가능한 세계@고,link,,curated
+subject,바른 생활@초1-2,도덕@초3-4,prereq,,curated
+subject,바른 생활@초1-2,사회@초3-4,prereq,,curated
+subject,슬기로운 생활@초1-2,사회@초3-4,prereq,,curated
+subject,슬기로운 생활@초1-2,과학@초3-4,prereq,,curated
+subject,즐거운 생활@초1-2,음악@초3-4,prereq,,curated
+subject,즐거운 생활@초1-2,미술@초3-4,prereq,,curated
+subject,즐거운 생활@초1-2,체육@초3-4,prereq,,curated
+subject,실과@초5-6,기술·가정@중,prereq,,curated
+subject,기술·가정@중,성공적인 직업 생활@고,link,,curated
+subject,진로와 직업@중,성공적인 직업 생활@고,link,,curated
+subject,생활 독일어@중,독일어@고,prereq,,curated
+subject,독일어@고,독일어 회화@고,prereq,,curated
+subject,독일어@고,심화 독일어@고,prereq,,curated
+subject,독일어@고,독일어권 문화@고,prereq,,curated
+subject,생활 프랑스어@중,프랑스어@고,prereq,,curated
+subject,프랑스어@고,프랑스어 회화@고,prereq,,curated
+subject,프랑스어@고,심화 프랑스어@고,prereq,,curated
+subject,프랑스어@고,프랑스어권 문화@고,prereq,,curated
+subject,생활 스페인어@중,스페인어@고,prereq,,curated
+subject,스페인어@고,스페인어 회화@고,prereq,,curated
+subject,스페인어@고,심화 스페인어@고,prereq,,curated
+subject,스페인어@고,스페인어권 문화@고,prereq,,curated
+subject,생활 중국어@중,중국어@고,prereq,,curated
+subject,중국어@고,중국어 회화@고,prereq,,curated
+subject,중국어@고,심화 중국어@고,prereq,,curated
+subject,중국어@고,중국 문화@고,prereq,,curated
+subject,생활 일본어@중,일본어@고,prereq,,curated
+subject,일본어@고,일본어 회화@고,prereq,,curated
+subject,일본어@고,심화 일본어@고,prereq,,curated
+subject,일본어@고,일본 문화@고,prereq,,curated
+subject,생활 러시아어@중,러시아어@고,prereq,,curated
+subject,러시아어@고,러시아어 회화@고,prereq,,curated
+subject,러시아어@고,심화 러시아어@고,prereq,,curated
+subject,러시아어@고,러시아 문화@고,prereq,,curated
+subject,생활 아랍어@중,아랍어@고,prereq,,curated
+subject,아랍어@고,아랍어 회화@고,prereq,,curated
+subject,아랍어@고,심화 아랍어@고,prereq,,curated
+subject,아랍어@고,아랍 문화@고,prereq,,curated
+subject,생활 베트남어@중,베트남어@고,prereq,,curated
+subject,베트남어@고,베트남어 회화@고,prereq,,curated
+subject,베트남어@고,심화 베트남어@고,prereq,,curated
+subject,베트남어@고,베트남 문화@고,prereq,,curated
+subject,한문@중,한문@고,prereq,,curated
+subject,한문@고,한문 고전 읽기@고,prereq,,curated
+subject,한문@고,언어생활과 한자@고,prereq,,curated
+subject,기술·가정@중,기술·가정@고,prereq,,curated
+subject,기술·가정@고,로봇과 공학세계@고,prereq,,curated
+subject,기술·가정@고,생활과학 탐구@고,prereq,,curated
+subject,기술·가정@고,지식 재산 일반@고,prereq,,curated
+subject,기술·가정@고,아동발달과 부모@고,prereq,,curated
+subject,기술·가정@고,생애 설계와 자립@고,prereq,,curated
+subject,로봇과 공학세계@고,창의 공학 설계@고,prereq,,curated
+subject,실과@초5-6,정보@중,prereq,,curated
+subject,정보@중,정보@고,prereq,,curated
+subject,정보@고,인공지능 기초@고,prereq,,curated
+subject,정보@고,데이터 과학@고,prereq,,curated
+subject,정보@고,소프트웨어와 생활@고,prereq,,curated
+subject,체육@초3-4,체육@초5-6,prereq,,curated
+subject,체육@초5-6,체육@중,prereq,,curated
+subject,체육@중,체육1@고,prereq,,curated
+subject,체육1@고,체육2@고,prereq,,curated
+subject,체육1@고,운동과 건강@고,prereq,,curated
+subject,체육1@고,스포츠 문화@고,prereq,,curated
+subject,체육1@고,스포츠 과학@고,prereq,,curated
+subject,체육1@고,스포츠 생활1@고,prereq,,curated
+subject,체육1@고,스포츠 생활2@고,prereq,,curated
+subject,음악@초3-4,음악@초5-6,prereq,,curated
+subject,음악@초5-6,음악@중,prereq,,curated
+subject,음악@중,음악@고,prereq,,curated
+subject,음악@고,음악 연주와 창작@고,prereq,,curated
+subject,음악@고,음악 감상과 비평@고,prereq,,curated
+subject,음악@고,음악과 미디어@고,prereq,,curated
+subject,미술@초3-4,미술@초5-6,prereq,,curated
+subject,미술@초5-6,미술@중,prereq,,curated
+subject,미술@중,미술@고,prereq,,curated
+subject,미술@고,미술 창작@고,prereq,,curated
+subject,미술@고,미술 감상과 비평@고,prereq,,curated
+subject,미술@고,미술과 매체@고,prereq,,curated
+subject,진로와 직업@중,진로와 직업@고,prereq,,curated
+subject,보건@중,보건@고,prereq,,curated
+subject,환경@중,생태와 환경@고,prereq,,curated
+subject,독서와 작문@고,논술@고,link,,curated
+subject,공통수학2@고,인공지능 수학@고,prereq,,curated
+subject,정보@고,인공지능 수학@고,link,,curated
+subject,확률과 통계@고,데이터 과학@고,link,,curated
+subject,미적분Ⅰ@고,경제 수학@고,link,,curated
+subject,확률과 통계@고,인공지능 수학@고,link,,curated
+subject,확률과 통계@고,실용 통계@고,link,,curated
+unit,공통국어2@고::듣기·말하기,화법과 언어@고::화법과 언어,prereq,듣기·말하기,chain
+unit,화법과 언어@고::화법과 언어,직무 의사소통@고::직무 의사소통,prereq,듣기·말하기,chain
+unit,공통국어2@고::문법,화법과 언어@고::화법과 언어,prereq,문법,chain
+unit,화법과 언어@고::화법과 언어,언어생활 탐구@고::언어생활 탐구,prereq,문법,chain
+unit,공통국어2@고::읽기,독서와 작문@고::독서와 작문,prereq,읽기,chain
+unit,독서와 작문@고::독서와 작문,주제 탐구 독서@고::주제 탐구 독서,prereq,읽기,chain
+unit,독서와 작문@고::독서와 작문,독서 토론과 글쓰기@고::독서 토론과 글쓰기,prereq,쓰기|읽기,chain
+unit,공통국어2@고::쓰기,독서와 작문@고::독서와 작문,prereq,쓰기,chain
+unit,독서와 작문@고::독서와 작문,직무 의사소통@고::직무 의사소통,prereq,쓰기,chain
+unit,공통국어2@고::문학,문학@고::문학,prereq,문학,chain|same-area
+unit,문학@고::문학,문학과 영상@고::문학과 영상,prereq,문학,chain
+unit,공통국어2@고::매체,매체 의사소통@고::매체 의사소통,prereq,매체,chain
+unit,공통국어2@고::매체,문학과 영상@고::문학과 영상,prereq,매체,chain
+unit,공통영어2@고::이해,영어 독해와 작문@고::독해,prereq,이해,chain
+unit,공통영어2@고::이해,미디어 영어@고::미디어 영어,prereq,이해,chain
+unit,공통영어2@고::이해,세계 문화와 영어@고::세계 문화와 영어,prereq,이해,chain
+unit,공통영어2@고::표현,영어 독해와 작문@고::작문,prereq,표현,chain
+unit,공통영어2@고::표현,실생활 영어 회화@고::실생활 영어 회화,prereq,표현,chain
+unit,영어Ⅰ@고::이해,영미 문학 읽기@고::영미 문학 읽기,prereq,이해,chain
+unit,영어Ⅰ@고::이해,직무 영어@고::직무 영어,prereq,이해,chain
+unit,영어Ⅰ@고::표현,영어 발표와 토론@고::발표,prereq,표현,chain
+unit,영어Ⅰ@고::표현,영어 발표와 토론@고::토론,prereq,표현,chain
+unit,영어Ⅰ@고::표현,직무 영어@고::직무 영어,prereq,표현,chain
+unit,기본영어2@고::이해,영어Ⅰ@고::이해,prereq,이해,chain|same-area
+unit,기본영어2@고::표현,영어Ⅰ@고::표현,prereq,표현,chain|same-area
+unit,사회@초3-4::일상에서 만나는 과거,역사@중::역사 학습의 기초,prereq,역사 탐구의 기초,chain
+unit,역사@중::역사 학습의 기초,역사@중::국가의 형성과 발전,prereq,역사 탐구의 기초,chain
+unit,역사@중::역사 학습의 기초,역사@중::문명의 발생과 고대 세계의 형성,prereq,세계사|역사 탐구의 기초,chain
+unit,사회@초3-4::일상에서 만나는 과거,사회@초5-6::유적과 유물로 살펴본 옛 사람들의 생활,prereq,선사·고대,chain
+unit,사회@초3-4::우리 지역의 문화유산,사회@초5-6::유적과 유물로 살펴본 옛 사람들의 생활,prereq,선사·고대,chain
+unit,사회@초5-6::유적과 유물로 살펴본 옛 사람들의 생활,역사@중::국가의 형성과 발전,prereq,선사·고대,chain
+unit,역사@중::국가의 형성과 발전,역사@중::통일신라와 발해,prereq,선사·고대|한국사 흐름,chain
+unit,역사@중::통일신라와 발해,한국사1@고::근대 이전 한국사의 이해,prereq,선사·고대,chain
+unit,한국사1@고::근대 이전 한국사의 이해,한국사1@고::근대 이전 한국사의 탐구,prereq,고려·조선|선사·고대|한국사 흐름,chain
+unit,사회@초3-4::옛날과 오늘날의 생활 모습,사회@초5-6::유적과 유물로 살펴본 옛 사람들의 생활,prereq,고려·조선,chain
+unit,사회@초3-4::옛날과 오늘날의 생활 모습,"사회@초5-6::달라지는 시대, 변화하는 생활 모습",prereq,고려·조선,chain
+unit,사회@초5-6::유적과 유물로 살펴본 옛 사람들의 생활,역사@중::고려의 성립과 변천,prereq,고려·조선,chain
+unit,"사회@초5-6::달라지는 시대, 변화하는 생활 모습",역사@중::고려의 성립과 변천,prereq,고려·조선,chain
+unit,역사@중::고려의 성립과 변천,역사@중::조선의 성립과 발전,prereq,고려·조선|한국사 흐름,chain
+unit,역사@중::조선의 성립과 발전,역사@중::조선 사회의 변동,prereq,고려·조선|한국사 흐름,chain
+unit,역사@중::조선 사회의 변동,한국사1@고::근대 이전 한국사의 이해,prereq,고려·조선,chain
+unit,"사회@초5-6::달라지는 시대, 변화하는 생활 모습",역사@중::조선 사회의 변동,prereq,근대,chain
+unit,역사@중::조선 사회의 변동,역사@중::근·현대 사회로의 전환,prereq,근대|한국사 흐름,chain
+unit,역사@중::근·현대 사회로의 전환,한국사1@고::근대 국가 수립의 노력,prereq,근대,chain
+unit,한국사1@고::근대 국가 수립의 노력,한국사2@고::일제 식민 통치와 민족운동,prereq,근대|한국사 흐름,chain
+unit,"사회@초5-6::식민 통치와 저항, 전쟁이 바꾼 사회와 생활",역사@중::근·현대 사회로의 전환,prereq,일제 강점기|현대,chain
+unit,역사@중::근·현대 사회로의 전환,한국사2@고::일제 식민 통치와 민족운동,prereq,일제 강점기,chain
+unit,"사회@초5-6::평화 통일을 위한 노력, 민주화와 산업화",역사@중::근·현대 사회로의 전환,prereq,현대,chain
+unit,역사@중::근·현대 사회로의 전환,한국사2@고::대한민국의 발전,prereq,현대,chain
+unit,한국사2@고::대한민국의 발전,한국사2@고::오늘날의 대한민국,prereq,한국사 흐름|현대,chain
+unit,사회@초3-4::우리가 사는 곳,사회@초5-6::우리나라 국토 여행,prereq,지리-국토와 지역,chain
+unit,사회@초3-4::우리가 사는 곳,사회@초5-6::우리나라 지리 탐구,prereq,지리-국토와 지역,chain
+unit,사회@초3-4::지도로 만나는 우리 지역,사회@초5-6::우리나라 국토 여행,prereq,지리-국토와 지역,chain
+unit,사회@초3-4::지도로 만나는 우리 지역,사회@초5-6::우리나라 지리 탐구,prereq,지리-국토와 지역,chain
+unit,사회@초5-6::우리나라 국토 여행,"사회@중::대한민국, 우리가 살아가는 곳",prereq,지리-국토와 지역,chain
+unit,사회@초5-6::우리나라 국토 여행,사회@중::우리나라의 자연환경과 인간 생활,prereq,지리-국토와 지역,chain
+unit,사회@초5-6::우리나라 지리 탐구,"사회@중::대한민국, 우리가 살아가는 곳",prereq,지리-국토와 지역,chain
+unit,사회@초5-6::우리나라 지리 탐구,사회@중::우리나라의 자연환경과 인간 생활,prereq,지리-국토와 지역,chain
+unit,"사회@중::대한민국, 우리가 살아가는 곳",사회@중::중부 지역,prereq,지리-국토와 지역,chain
+unit,"사회@중::대한민국, 우리가 살아가는 곳",사회@중::남부 지역,prereq,지리-국토와 지역,chain
+unit,"사회@중::대한민국, 우리가 살아가는 곳",사회@중::북부 지역,prereq,지리-국토와 지역,chain
+unit,사회@중::우리나라의 자연환경과 인간 생활,사회@중::중부 지역,prereq,지리-국토와 지역,chain
+unit,사회@중::우리나라의 자연환경과 인간 생활,사회@중::남부 지역,prereq,지리-국토와 지역,chain
+unit,사회@중::우리나라의 자연환경과 인간 생활,사회@중::북부 지역,prereq,지리-국토와 지역,chain
+unit,사회@중::중부 지역,통합사회1@고::자연환경과 인간,prereq,지리-국토와 지역,chain
+unit,사회@중::중부 지역,통합사회1@고::생활공간과 사회,prereq,지리-국토와 지역,chain
+unit,사회@중::남부 지역,통합사회1@고::자연환경과 인간,prereq,지리-국토와 지역,chain
+unit,사회@중::남부 지역,통합사회1@고::생활공간과 사회,prereq,지리-국토와 지역,chain
+unit,사회@중::북부 지역,통합사회1@고::자연환경과 인간,prereq,지리-국토와 지역,chain
+unit,사회@중::북부 지역,통합사회1@고::생활공간과 사회,prereq,지리-국토와 지역,chain
+unit,통합사회1@고::자연환경과 인간,한국지리 탐구@고::공간정보와 지리 탐구,prereq,지리-국토와 지역,chain
+unit,통합사회1@고::자연환경과 인간,"도시의 미래 탐구@고::삶의 공간, 도시",prereq,지리-국토와 지역,chain
+unit,통합사회1@고::생활공간과 사회,한국지리 탐구@고::공간정보와 지리 탐구,prereq,지리-국토와 지역,chain
+unit,통합사회1@고::생활공간과 사회,"도시의 미래 탐구@고::삶의 공간, 도시",prereq,지리-국토와 지역,chain
+unit,사회@초3-4::다양한 환경과 삶의 모습,"사회@초5-6::지구, 대륙 그리고 국가들",prereq,지리-세계,chain
+unit,사회@초3-4::다양한 환경과 삶의 모습,사회@초5-6::세계의 자연환경,prereq,지리-세계|환경·지속가능발전,chain
+unit,사회@초3-4::다양한 환경과 삶의 모습,사회@초5-6::지구촌 사람들,prereq,지리-세계,chain
+unit,"사회@초5-6::지구, 대륙 그리고 국가들","사회@중::세계화 시대, 지리의 힘",prereq,지리-세계,chain
+unit,사회@초5-6::세계의 자연환경,"사회@중::세계화 시대, 지리의 힘",prereq,지리-세계,chain
+unit,사회@초5-6::지구촌 사람들,"사회@중::세계화 시대, 지리의 힘",prereq,지리-세계,chain
+unit,"사회@중::세계화 시대, 지리의 힘",사회@중::아시아,prereq,지리-세계,chain
+unit,"사회@중::세계화 시대, 지리의 힘",사회@중::유럽,prereq,지리-세계,chain
+unit,"사회@중::세계화 시대, 지리의 힘",사회@중::아프리카,prereq,지리-세계,chain
+unit,"사회@중::세계화 시대, 지리의 힘",사회@중::아메리카,prereq,지리-세계,chain
+unit,"사회@중::세계화 시대, 지리의 힘",사회@중::오세아니아와 극지방,prereq,지리-세계,chain
+unit,사회@중::아시아,통합사회1@고::문화와 다양성,prereq,지리-세계,chain
+unit,사회@중::아시아,통합사회2@고::세계화와 평화,prereq,지리-세계,chain
+unit,사회@중::유럽,통합사회1@고::문화와 다양성,prereq,지리-세계,chain
+unit,사회@중::유럽,통합사회2@고::세계화와 평화,prereq,지리-세계,chain
+unit,사회@중::아프리카,통합사회1@고::문화와 다양성,prereq,지리-세계,chain
+unit,사회@중::아프리카,통합사회2@고::세계화와 평화,prereq,지리-세계,chain
+unit,사회@중::아메리카,통합사회1@고::문화와 다양성,prereq,지리-세계,chain
+unit,사회@중::아메리카,통합사회2@고::세계화와 평화,prereq,지리-세계,chain
+unit,사회@중::오세아니아와 극지방,통합사회1@고::문화와 다양성,prereq,지리-세계,chain
+unit,사회@중::오세아니아와 극지방,통합사회2@고::세계화와 평화,prereq,지리-세계,chain
+unit,통합사회1@고::문화와 다양성,"세계시민과 지리@고::세계시민, 세계화와 지역 이해",prereq,지리-세계,chain
+unit,통합사회2@고::세계화와 평화,"세계시민과 지리@고::세계시민, 세계화와 지역 이해",prereq,지리-세계,chain
+unit,"세계시민과 지리@고::세계시민, 세계화와 지역 이해",여행지리@고::행복하고 안전한 여행,prereq,지리-세계,chain
+unit,사회@초5-6::세계의 자연환경,사회@중::지속가능한 세계와 글로컬 시민,prereq,환경·지속가능발전,chain
+unit,사회@중::지속가능한 세계와 글로컬 시민,통합사회1@고::자연환경과 인간,prereq,환경·지속가능발전,chain
+unit,사회@중::지속가능한 세계와 글로컬 시민,통합사회2@고::미래와 지속가능한 삶,prereq,환경·지속가능발전,chain
+unit,통합사회1@고::자연환경과 인간,기후변화와 지속가능한 세계@고::인간과 기후변화,prereq,환경·지속가능발전,chain
+unit,통합사회2@고::미래와 지속가능한 삶,기후변화와 지속가능한 세계@고::인간과 기후변화,prereq,환경·지속가능발전,chain
+unit,사회@초3-4::민주주의와 자치,사회@초5-6::민주주의와 시민 참여,prereq,정치·민주주의,chain
+unit,사회@초3-4::지역문제를 해결하고 지역을 알리는 노력,사회@초5-6::민주주의와 시민 참여,prereq,정치·민주주의,chain
+unit,사회@초5-6::민주주의와 시민 참여,사회@중::민주주의와 시민,prereq,정치·민주주의,chain
+unit,사회@중::민주주의와 시민,사회@중::정치과정과 시민 참여,prereq,정치·민주주의,chain
+unit,사회@중::정치과정과 시민 참여,통합사회2@고::인권보장과 헌법,prereq,정치·민주주의,chain
+unit,통합사회2@고::인권보장과 헌법,정치@고::시민 생활과 정치,prereq,정치·민주주의,chain
+unit,사회@초5-6::법과 인권의 보장,사회@중::일상생활과 법,prereq,법·인권,chain
+unit,사회@초5-6::법과 인권의 보장,사회@중::인권과 기본권,prereq,법·인권,chain
+unit,사회@중::일상생활과 법,사회@중::헌법과 국가기관,prereq,법·인권,chain
+unit,사회@중::인권과 기본권,사회@중::헌법과 국가기관,prereq,법·인권,chain
+unit,사회@중::헌법과 국가기관,통합사회2@고::인권보장과 헌법,prereq,법·인권,chain
+unit,통합사회2@고::인권보장과 헌법,법과 사회@고::개인 생활과 법,prereq,법·인권,chain
+unit,사회@초3-4::경제활동과 지역 간 교류,사회@초5-6::시장경제와 국가 간 거래,prereq,경제,chain
+unit,사회@초5-6::시장경제와 국가 간 거래,사회@중::경제생활과 선택,prereq,경제,chain
+unit,사회@중::경제생활과 선택,사회@중::시장과 가격,prereq,경제,chain
+unit,사회@중::시장과 가격,사회@중::우리나라 경제와 세계화,prereq,경제,chain
+unit,사회@중::우리나라 경제와 세계화,통합사회2@고::시장경제와 지속가능발전,prereq,경제,chain
+unit,통합사회2@고::시장경제와 지속가능발전,경제@고::경제학과 경제 문제,prereq,경제,chain
+unit,통합사회2@고::시장경제와 지속가능발전,금융과 경제생활@고::행복하고 안전한 금융 생활,prereq,경제,chain
+unit,사회@초3-4::사회 변화와 다양한 문화,사회@초5-6::지구촌 사람들,prereq,사회·문화,chain
+unit,사회@초5-6::지구촌 사람들,사회@중::인간과 사회생활,prereq,사회·문화,chain
+unit,사회@초5-6::지구촌 사람들,사회@중::다양한 문화의 이해,prereq,사회·문화,chain
+unit,사회@중::인간과 사회생활,사회@중::사회 변동과 사회문제,prereq,사회·문화,chain
+unit,사회@중::다양한 문화의 이해,사회@중::사회 변동과 사회문제,prereq,사회·문화,chain
+unit,사회@중::사회 변동과 사회문제,통합사회1@고::문화와 다양성,prereq,사회·문화,chain
+unit,사회@중::사회 변동과 사회문제,통합사회2@고::사회정의와 불평등,prereq,사회·문화,chain
+unit,통합사회1@고::문화와 다양성,사회와 문화@고::사회현상의 이해와 탐구,prereq,사회·문화,chain
+unit,통합사회2@고::사회정의와 불평등,사회와 문화@고::사회현상의 이해와 탐구,prereq,사회·문화,chain
+unit,사회와 문화@고::사회현상의 이해와 탐구,사회문제 탐구@고::사회문제의 이해와 탐구,prereq,사회·문화,chain
+unit,사회@초5-6::지구촌 사람들,사회@중::국제 사회와 한반도,prereq,국제 관계·평화,chain
+unit,"사회@초5-6::평화 통일을 위한 노력, 민주화와 산업화",사회@중::국제 사회와 한반도,prereq,국제 관계·평화,chain
+unit,사회@중::국제 사회와 한반도,통합사회2@고::세계화와 평화,prereq,국제 관계·평화,chain
+unit,통합사회2@고::세계화와 평화,국제 관계의 이해@고::국제 관계의 특징,prereq,국제 관계·평화,chain
+unit,사회@중::인간과 사회생활,통합사회1@고::통합적 관점,prereq,통합적 관점,chain
+unit,"사회@중::세계화 시대, 지리의 힘",통합사회1@고::통합적 관점,prereq,통합적 관점,chain
+unit,역사@중::역사 학습의 기초,통합사회1@고::통합적 관점,prereq,통합적 관점,chain
+unit,도덕@중::자신과의 관계,통합사회1@고::통합적 관점,prereq,통합적 관점,chain
+unit,통합사회1@고::통합적 관점,"통합사회1@고::인간, 사회, 환경과 행복",prereq,통합적 관점,chain
+unit,도덕@초3-4::자신과의 관계,도덕@초5-6::자신과의 관계,prereq,윤리-자신과의 관계|자신과의 관계,chain|same-area
+unit,도덕@초5-6::자신과의 관계,도덕@중::자신과의 관계,prereq,윤리-자신과의 관계|자신과의 관계,chain|same-area
+unit,도덕@중::자신과의 관계,"통합사회1@고::인간, 사회, 환경과 행복",prereq,윤리-자신과의 관계,chain
+unit,"통합사회1@고::인간, 사회, 환경과 행복",현대사회와 윤리@고::현대 생활과 윤리,prereq,윤리-자신과의 관계|윤리-타인과의 관계,chain
+unit,현대사회와 윤리@고::현대 생활과 윤리,윤리와 사상@고::동양 윤리사상,prereq,윤리-자신과의 관계,chain
+unit,현대사회와 윤리@고::현대 생활과 윤리,인문학과 윤리@고::성찰 대상으로서 나,prereq,윤리-자신과의 관계,chain
+unit,도덕@초3-4::타인과의 관계,도덕@초5-6::타인과의 관계,prereq,윤리-타인과의 관계|타인과의 관계,chain|same-area
+unit,도덕@초5-6::타인과의 관계,도덕@중::타인과의 관계,prereq,윤리-타인과의 관계|타인과의 관계,chain|same-area
+unit,도덕@중::타인과의 관계,"통합사회1@고::인간, 사회, 환경과 행복",prereq,윤리-타인과의 관계,chain
+unit,도덕@초3-4::사회·공동체와의 관계,도덕@초5-6::사회·공동체와의 관계,prereq,사회·공동체와의 관계|윤리-사회·공동체와의 관계,chain|same-area
+unit,도덕@초5-6::사회·공동체와의 관계,도덕@중::사회·공동체와의 관계,prereq,사회·공동체와의 관계|윤리-사회·공동체와의 관계,chain|same-area
+unit,도덕@중::사회·공동체와의 관계,통합사회2@고::사회정의와 불평등,prereq,윤리-사회·공동체와의 관계,chain
+unit,도덕@중::사회·공동체와의 관계,통합사회2@고::세계화와 평화,prereq,윤리-사회·공동체와의 관계,chain
+unit,통합사회2@고::사회정의와 불평등,현대사회와 윤리@고::민주시민과 윤리,prereq,윤리-사회·공동체와의 관계,chain
+unit,통합사회2@고::사회정의와 불평등,현대사회와 윤리@고::문화와 경제생활의 윤리,prereq,윤리-사회·공동체와의 관계,chain
+unit,통합사회2@고::사회정의와 불평등,현대사회와 윤리@고::평화와 공존의 윤리,prereq,윤리-사회·공동체와의 관계,chain
+unit,통합사회2@고::세계화와 평화,현대사회와 윤리@고::민주시민과 윤리,prereq,윤리-사회·공동체와의 관계,chain
+unit,통합사회2@고::세계화와 평화,현대사회와 윤리@고::문화와 경제생활의 윤리,prereq,윤리-사회·공동체와의 관계,chain
+unit,통합사회2@고::세계화와 평화,현대사회와 윤리@고::평화와 공존의 윤리,prereq,윤리-사회·공동체와의 관계,chain
+unit,현대사회와 윤리@고::민주시민과 윤리,윤리와 사상@고::사회사상,prereq,윤리-사회·공동체와의 관계,chain
+unit,현대사회와 윤리@고::민주시민과 윤리,윤리문제 탐구@고::시민의 삶과 윤리적 탐구,prereq,윤리-사회·공동체와의 관계,chain
+unit,현대사회와 윤리@고::문화와 경제생활의 윤리,윤리와 사상@고::사회사상,prereq,윤리-사회·공동체와의 관계,chain
+unit,현대사회와 윤리@고::문화와 경제생활의 윤리,윤리문제 탐구@고::시민의 삶과 윤리적 탐구,prereq,윤리-사회·공동체와의 관계,chain
+unit,현대사회와 윤리@고::평화와 공존의 윤리,윤리와 사상@고::사회사상,prereq,윤리-사회·공동체와의 관계,chain
+unit,현대사회와 윤리@고::평화와 공존의 윤리,윤리문제 탐구@고::시민의 삶과 윤리적 탐구,prereq,윤리-사회·공동체와의 관계,chain
+unit,도덕@초3-4::자연과의 관계,도덕@초5-6::자연과의 관계,prereq,윤리-자연과의 관계|자연과의 관계,chain|same-area
+unit,도덕@초5-6::자연과의 관계,도덕@중::자연과의 관계,prereq,윤리-자연과의 관계|자연과의 관계,chain|same-area
+unit,도덕@중::자연과의 관계,통합사회1@고::자연환경과 인간,prereq,윤리-자연과의 관계,chain
+unit,통합사회1@고::자연환경과 인간,현대사회와 윤리@고::생명윤리와 생태윤리,prereq,윤리-자연과의 관계,chain
+unit,현대사회와 윤리@고::생명윤리와 생태윤리,윤리문제 탐구@고::생태적 삶과 윤리적 탐구,prereq,윤리-자연과의 관계,chain
+unit,도덕@중::사회·공동체와의 관계,현대사회와 윤리@고::과학과 디지털 학습 환경 윤리,prereq,윤리-과학·디지털,chain
+unit,현대사회와 윤리@고::과학과 디지털 학습 환경 윤리,윤리문제 탐구@고::인공지능 시대의 삶과 윤리적 탐구,prereq,윤리-과학·디지털,chain
+unit,역사@중::문명의 발생과 고대 세계의 형성,역사@중::세계 종교의 확산과 지역 문화의 발전,prereq,세계사,chain
+unit,역사@중::세계 종교의 확산과 지역 문화의 발전,역사@중::지역 세계의 교류와 변화,prereq,세계사,chain
+unit,역사@중::지역 세계의 교류와 변화,역사@중::제국주의와 국민 국가 건설 운동,prereq,세계사,chain
+unit,역사@중::제국주의와 국민 국가 건설 운동,역사@중::세계 대전과 사회 변동,prereq,세계사,chain
+unit,역사@중::세계 대전과 사회 변동,역사@중::현대 세계의 전개와 과제,prereq,세계사,chain
+unit,역사@중::문명의 발생과 고대 세계의 형성,세계사@고::지역 세계의 형성,prereq,세계사,chain
+unit,역사@중::세계 종교의 확산과 지역 문화의 발전,세계사@고::지역 세계의 형성,prereq,세계사,chain
+unit,역사@중::지역 세계의 교류와 변화,세계사@고::교역망의 확대,prereq,세계사,chain
+unit,역사@중::제국주의와 국민 국가 건설 운동,세계사@고::국민 국가의 형성,prereq,세계사,chain
+unit,역사@중::세계 대전과 사회 변동,세계사@고::국민 국가의 형성,prereq,세계사,chain
+unit,역사@중::현대 세계의 전개와 과제,세계사@고::현대 세계의 과제,prereq,세계사,chain
+unit,세계사@고::현대 세계의 과제,역사로 탐구하는 현대 세계@고::현대 세계와 역사 탐구,prereq,세계사,chain
+unit,역사@중::제국주의와 국민 국가 건설 운동,통합사회2@고::인권보장과 헌법,prereq,세계사,chain
+unit,세계사@고::교역망의 확대,동아시아 역사 기행@고::동아시아로 떠나는 역사 기행,prereq,세계사,chain
+unit,한국사1@고::근대 이전 한국사의 탐구,동아시아 역사 기행@고::동아시아로 떠나는 역사 기행,prereq,세계사,chain
+unit,역사@중::통일신라와 발해,역사@중::고려의 성립과 변천,prereq,한국사 흐름,chain
+unit,과학@초3-4::힘과 우리 생활,과학@초5-6::물체의 운동,prereq,물리-힘과 운동,chain
+unit,과학@초5-6::물체의 운동,과학@중::힘의 작용,prereq,물리-힘과 운동,chain
+unit,과학@중::힘의 작용,과학@중::운동과 에너지,prereq,물리-힘과 운동,chain
+unit,과학@중::운동과 에너지,통합과학1@고::시스템과 상호작용,prereq,물리-힘과 운동,chain
+unit,통합과학1@고::시스템과 상호작용,물리학@고::힘과 에너지,prereq,물리-힘과 운동,chain
+unit,물리학@고::힘과 에너지,역학과 에너지@고::시공간과 운동,prereq,물리-힘과 운동,chain
+unit,과학@초5-6::열과 우리 생활,과학@중::열,prereq,물리-열과 에너지,chain
+unit,과학@초5-6::열과 우리 생활,과학@중::운동과 에너지,prereq,물리-열과 에너지,chain
+unit,과학@초5-6::자원과 에너지,과학@중::열,prereq,물리-열과 에너지,chain
+unit,과학@초5-6::자원과 에너지,과학@중::운동과 에너지,prereq,물리-열과 에너지,chain
+unit,과학@중::열,통합과학2@고::환경과 에너지,prereq,물리-열과 에너지,chain
+unit,과학@중::운동과 에너지,통합과학2@고::환경과 에너지,prereq,물리-열과 에너지,chain
+unit,통합과학2@고::환경과 에너지,물리학@고::힘과 에너지,prereq,물리-열과 에너지,chain
+unit,물리학@고::힘과 에너지,역학과 에너지@고::열과 에너지,prereq,물리-열과 에너지,chain
+unit,과학@초3-4::자석의 이용,과학@초5-6::전기의 이용,prereq,물리-전기와 자기,chain
+unit,과학@초5-6::전기의 이용,과학@중::전기와 자기,prereq,물리-전기와 자기,chain
+unit,과학@중::전기와 자기,통합과학1@고::물질과 규칙성,prereq,물리-전기와 자기,chain
+unit,과학@중::전기와 자기,통합과학2@고::환경과 에너지,prereq,물리-전기와 자기,chain
+unit,통합과학1@고::물질과 규칙성,물리학@고::전기와 자기,prereq,물리-전기와 자기,chain
+unit,통합과학2@고::환경과 에너지,물리학@고::전기와 자기,prereq,물리-전기와 자기,chain
+unit,물리학@고::전기와 자기,전자기와 양자@고::전자기적 상호작용,prereq,물리-전기와 자기,chain
+unit,과학@초3-4::소리의 성질,과학@초5-6::빛의 성질,prereq,물리-파동과 빛,chain
+unit,과학@초5-6::빛의 성질,과학@중::빛과 파동,prereq,물리-파동과 빛,chain
+unit,과학@중::빛과 파동,물리학@고::빛과 물질,prereq,물리-파동과 빛,chain
+unit,물리학@고::빛과 물질,전자기와 양자@고::빛과 정보 통신,prereq,물리-파동과 빛,chain
+unit,물리학@고::빛과 물질,전자기와 양자@고::양자와 미시세계,prereq,물리-파동과 빛,chain
+unit,물리학@고::빛과 물질,역학과 에너지@고::탄성파와 소리,prereq,물리-파동과 빛,chain
+unit,과학@초3-4::물의 상태 변화,과학@중::물질의 상태 변화,prereq,화학-물질의 상태 변화,chain
+unit,과학@중::물질의 상태 변화,물질과 에너지@고::물질의 세 가지 상태,prereq,화학-물질의 상태 변화,chain
+unit,과학@초3-4::여러 가지 기체,과학@중::기체의 성질,prereq,화학-기체,chain
+unit,과학@중::기체의 성질,물질과 에너지@고::물질의 세 가지 상태,prereq,화학-기체,chain
+unit,과학@초3-4::물체와 물질,과학@초5-6::용해와 용액,prereq,화학-물질의 성질과 용액,chain
+unit,과학@초3-4::물체와 물질,과학@초5-6::혼합물의 분리,prereq,화학-물질의 성질과 용액,chain
+unit,과학@초5-6::용해와 용액,과학@중::물질의 특성,prereq,화학-물질의 성질과 용액,chain
+unit,과학@초5-6::혼합물의 분리,과학@중::물질의 특성,prereq,화학-물질의 성질과 용액,chain
+unit,과학@중::물질의 특성,물질과 에너지@고::용액의 성질,prereq,화학-물질의 성질과 용액,chain
+unit,과학@중::물질의 구성,통합과학1@고::물질과 규칙성,prereq,화학-물질의 구성과 결합,chain
+unit,통합과학1@고::물질과 규칙성,화학@고::화학의 언어,prereq,화학-물질의 구성과 결합,chain
+unit,화학@고::화학의 언어,화학@고::물질의 구조와 성질,prereq,화학-물질의 구성과 결합,chain
+unit,화학@고::물질의 구조와 성질,화학 반응의 세계@고::탄소 화합물과 반응,prereq,화학-물질의 구성과 결합,chain
+unit,과학@초5-6::물질의 연소,과학@중::화학 반응의 규칙성,prereq,화학-산·염기와 산화·환원|화학-화학 반응,chain
+unit,과학@중::화학 반응의 규칙성,화학@고::화학의 언어,prereq,화학-화학 반응,chain
+unit,화학@고::화학의 언어,화학@고::역동적인 화학 반응,prereq,화학-화학 반응,chain
+unit,화학@고::역동적인 화학 반응,물질과 에너지@고::화학 변화의 자발성,prereq,화학-화학 반응,chain
+unit,화학@고::역동적인 화학 반응,물질과 에너지@고::반응 속도,prereq,화학-화학 반응,chain
+unit,과학@초5-6::산과 염기,과학@중::화학 반응의 규칙성,prereq,화학-산·염기와 산화·환원,chain
+unit,과학@중::화학 반응의 규칙성,통합과학2@고::변화와 다양성,prereq,화학-산·염기와 산화·환원,chain
+unit,통합과학2@고::변화와 다양성,화학@고::화학 평형,prereq,화학-산·염기와 산화·환원,chain
+unit,통합과학2@고::변화와 다양성,화학@고::역동적인 화학 반응,prereq,화학-산·염기와 산화·환원,chain
+unit,화학@고::화학 평형,화학 반응의 세계@고::산 염기 평형,prereq,화학-산·염기와 산화·환원,chain
+unit,화학@고::화학 평형,화학 반응의 세계@고::산화·환원 반응,prereq,화학-산·염기와 산화·환원,chain
+unit,화학@고::역동적인 화학 반응,화학 반응의 세계@고::산 염기 평형,prereq,화학-산·염기와 산화·환원,chain
+unit,화학@고::역동적인 화학 반응,화학 반응의 세계@고::산화·환원 반응,prereq,화학-산·염기와 산화·환원,chain
+unit,과학@초3-4::동물의 생활,과학@중::생물의 구성과 다양성,prereq,생명-다양성과 진화,chain
+unit,과학@초3-4::식물의 생활,과학@중::생물의 구성과 다양성,prereq,생명-다양성과 진화,chain
+unit,과학@초3-4::다양한 생물과 우리 생활,과학@중::생물의 구성과 다양성,prereq,생명-다양성과 진화,chain
+unit,과학@중::생물의 구성과 다양성,통합과학2@고::변화와 다양성,prereq,생명-다양성과 진화,chain
+unit,통합과학2@고::변화와 다양성,생명과학@고::생명의 연속성과 다양성,prereq,생명-다양성과 진화,chain
+unit,과학@초5-6::우리 몸의 구조와 기능,과학@중::식물과 에너지,prereq,생명-구조·기능과 항상성,chain
+unit,과학@초5-6::우리 몸의 구조와 기능,과학@중::동물과 에너지,prereq,생명-구조·기능과 항상성,chain
+unit,과학@초5-6::우리 몸의 구조와 기능,과학@중::자극과 반응,prereq,생명-구조·기능과 항상성,chain
+unit,과학@초5-6::식물의 구조와 기능,과학@중::식물과 에너지,prereq,생명-구조·기능과 항상성,chain
+unit,과학@초5-6::식물의 구조와 기능,과학@중::동물과 에너지,prereq,생명-구조·기능과 항상성,chain
+unit,과학@초5-6::식물의 구조와 기능,과학@중::자극과 반응,prereq,생명-구조·기능과 항상성,chain
+unit,과학@중::식물과 에너지,통합과학1@고::시스템과 상호작용,prereq,생명-구조·기능과 항상성,chain
+unit,과학@중::동물과 에너지,통합과학1@고::시스템과 상호작용,prereq,생명-구조·기능과 항상성,chain
+unit,과학@중::자극과 반응,통합과학1@고::시스템과 상호작용,prereq,생명-구조·기능과 항상성,chain
+unit,통합과학1@고::시스템과 상호작용,생명과학@고::생명 시스템의 구성,prereq,생명-구조·기능과 항상성,chain
+unit,통합과학1@고::시스템과 상호작용,생명과학@고::항상성과 몸의 조절,prereq,생명-구조·기능과 항상성,chain
+unit,생명과학@고::생명 시스템의 구성,세포와 물질대사@고::세포,prereq,생명-구조·기능과 항상성,chain
+unit,생명과학@고::항상성과 몸의 조절,세포와 물질대사@고::세포,prereq,생명-구조·기능과 항상성,chain
+unit,세포와 물질대사@고::세포,세포와 물질대사@고::물질대사와 에너지,prereq,생명-구조·기능과 항상성,chain
+unit,세포와 물질대사@고::물질대사와 에너지,세포와 물질대사@고::세포호흡과 광합성,prereq,생명-구조·기능과 항상성,chain
+unit,과학@초3-4::생물의 한살이,과학@중::생식과 유전,prereq,생명-생식과 유전,chain
+unit,과학@중::생식과 유전,통합과학1@고::시스템과 상호작용,prereq,생명-생식과 유전,chain
+unit,통합과학1@고::시스템과 상호작용,생명과학@고::생명의 연속성과 다양성,prereq,생명-생식과 유전,chain
+unit,생명과학@고::생명의 연속성과 다양성,생물의 유전@고::유전자와 유전물질,prereq,생명-생식과 유전,chain
+unit,생물의 유전@고::유전자와 유전물질,생물의 유전@고::유전자의 발현,prereq,생명-생식과 유전,chain
+unit,생물의 유전@고::유전자의 발현,생물의 유전@고::생명공학기술,prereq,생명-생식과 유전,chain
+unit,과학@초3-4::생물과 환경,과학@중::과학과 인류의 지속가능한 삶,prereq,생명-생태와 환경,chain
+unit,과학@중::과학과 인류의 지속가능한 삶,통합과학2@고::환경과 에너지,prereq,생명-생태와 환경,chain
+unit,통합과학2@고::환경과 에너지,기후변화와 환경생태@고::기후와 환경생태의 특성,prereq,생명-생태와 환경,chain
+unit,과학@초3-4::감염병과 건강한 생활,통합과학2@고::과학과 미래 사회,prereq,생명-건강과 감염병,chain
+unit,통합과학2@고::과학과 미래 사회,생명과학@고::항상성과 몸의 조절,prereq,생명-건강과 감염병,chain
+unit,과학@초3-4::지구와 바다,과학@초5-6::지층과 화석,prereq,지구-지권과 지구의 역사,chain
+unit,과학@초3-4::땅의 변화,과학@초5-6::지층과 화석,prereq,지구-지권과 지구의 역사,chain
+unit,과학@초5-6::지층과 화석,과학@중::지권의 변화,prereq,지구-지권과 지구의 역사,chain
+unit,과학@중::지권의 변화,통합과학1@고::시스템과 상호작용,prereq,지구-지권과 지구의 역사,chain
+unit,통합과학1@고::시스템과 상호작용,지구과학@고::지구의 역사와 한반도의 암석,prereq,지구-지권과 지구의 역사,chain
+unit,지구과학@고::지구의 역사와 한반도의 암석,지구시스템과학@고::지구 탄생과 생동하는 지구,prereq,지구-지권과 지구의 역사,chain
+unit,과학@초5-6::지층과 화석,통합과학2@고::변화와 다양성,prereq,지구-지권과 지구의 역사,chain
+unit,과학@초3-4::지구와 바다,과학@초5-6::날씨와 우리 생활,prereq,지구-대기와 해양,chain
+unit,과학@초5-6::날씨와 우리 생활,과학@중::날씨와 기후변화,prereq,지구-대기와 해양,chain
+unit,과학@초5-6::날씨와 우리 생활,과학@중::수권과 해수의 순환,prereq,지구-대기와 해양,chain
+unit,과학@중::날씨와 기후변화,통합과학1@고::시스템과 상호작용,prereq,지구-대기와 해양,chain
+unit,과학@중::날씨와 기후변화,통합과학2@고::환경과 에너지,prereq,지구-기후변화|지구-대기와 해양,chain
+unit,과학@중::수권과 해수의 순환,통합과학1@고::시스템과 상호작용,prereq,지구-대기와 해양,chain
+unit,과학@중::수권과 해수의 순환,통합과학2@고::환경과 에너지,prereq,지구-대기와 해양,chain
+unit,통합과학1@고::시스템과 상호작용,지구과학@고::대기와 해양의 상호작용,prereq,지구-대기와 해양,chain
+unit,통합과학2@고::환경과 에너지,지구과학@고::대기와 해양의 상호작용,prereq,지구-대기와 해양,chain
+unit,지구과학@고::대기와 해양의 상호작용,지구시스템과학@고::해수의 운동,prereq,지구-대기와 해양,chain
+unit,지구과학@고::대기와 해양의 상호작용,지구시스템과학@고::강수 과정과 대기의 운동,prereq,지구-대기와 해양,chain
+unit,과학@초3-4::기후변화와 우리 생활,과학@중::날씨와 기후변화,prereq,지구-기후변화,chain
+unit,통합과학2@고::환경과 에너지,기후변화와 환경생태@고::기후위기와 환경생태 변화,prereq,지구-기후변화,chain
+unit,과학@초3-4::밤하늘 관찰,과학@초5-6::지구의 운동,prereq,지구-천체와 우주,chain
+unit,과학@초3-4::밤하늘 관찰,과학@초5-6::계절의 변화,prereq,지구-천체와 우주,chain
+unit,과학@초5-6::지구의 운동,과학@중::태양계,prereq,지구-천체와 우주,chain
+unit,과학@초5-6::계절의 변화,과학@중::태양계,prereq,지구-천체와 우주,chain
+unit,과학@중::태양계,과학@중::별과 우주,prereq,지구-천체와 우주,chain
+unit,과학@중::별과 우주,통합과학1@고::물질과 규칙성,prereq,지구-천체와 우주,chain
+unit,통합과학1@고::물질과 규칙성,지구과학@고::태양계 천체와 별과 우주의 진화,prereq,지구-천체와 우주,chain
+unit,지구과학@고::태양계 천체와 별과 우주의 진화,행성우주과학@고::우주탐사와 행성계,prereq,지구-천체와 우주,chain
+unit,지구과학@고::태양계 천체와 별과 우주의 진화,행성우주과학@고::태양과 별의 관측,prereq,지구-천체와 우주,chain
+unit,지구과학@고::태양계 천체와 별과 우주의 진화,행성우주과학@고::은하와 우주,prereq,지구-천체와 우주,chain
+unit,과학@초5-6::과학과 나의 진로,과학@중::과학과 인류의 지속가능한 삶,prereq,과학과 사회·진로,chain
+unit,과학@초5-6::과학과 나의 진로,과학@중::재해·재난과 안전,prereq,과학과 사회·진로,chain
+unit,과학@초5-6::과학과 나의 진로,과학@중::과학과 나의 미래,prereq,과학과 사회·진로,chain
+unit,과학@중::과학과 인류의 지속가능한 삶,통합과학1@고::과학의 기초,prereq,과학과 사회·진로,chain
+unit,과학@중::과학과 인류의 지속가능한 삶,통합과학2@고::과학과 미래 사회,prereq,과학과 사회·진로,chain
+unit,과학@중::재해·재난과 안전,통합과학1@고::과학의 기초,prereq,과학과 사회·진로,chain
+unit,과학@중::재해·재난과 안전,통합과학2@고::과학과 미래 사회,prereq,과학과 사회·진로,chain
+unit,과학@중::과학과 나의 미래,통합과학1@고::과학의 기초,prereq,과학과 사회·진로,chain
+unit,과학@중::과학과 나의 미래,통합과학2@고::과학과 미래 사회,prereq,과학과 사회·진로,chain
+unit,통합과학1@고::과학의 기초,과학의 역사와 문화@고::과학과 문명의 탄생과 통합,prereq,과학과 사회·진로,chain
+unit,통합과학1@고::과학의 기초,융합과학 탐구@고::융합과학 탐구의 이해,prereq,과학과 사회·진로,chain
+unit,통합과학2@고::과학과 미래 사회,과학의 역사와 문화@고::과학과 문명의 탄생과 통합,prereq,과학과 사회·진로,chain
+unit,통합과학2@고::과학과 미래 사회,융합과학 탐구@고::융합과학 탐구의 이해,prereq,과학과 사회·진로,chain
+unit,과학@중::과학과 나의 미래,과학탐구실험1@고::과학의 본성과 역사 속의 과학 탐구,prereq,과학 탐구 실험,chain
+unit,과학탐구실험1@고::과학의 본성과 역사 속의 과학 탐구,과학탐구실험1@고::과학 탐구의 과정과 절차,prereq,과학 탐구 실험,chain
+unit,과학탐구실험1@고::과학 탐구의 과정과 절차,과학탐구실험2@고::생활 속의 과학 탐구,prereq,과학 탐구 실험,chain
+unit,과학탐구실험2@고::생활 속의 과학 탐구,과학탐구실험2@고::미래 사회와 첨단 과학 탐구,prereq,과학 탐구 실험,chain
+unit,과학탐구실험2@고::미래 사회와 첨단 과학 탐구,융합과학 탐구@고::융합과학 탐구의 이해,prereq,과학 탐구 실험,chain
+unit,독일어@고::듣기,독일어 회화@고::독일어 회화,prereq,독일어-회화,chain
+unit,독일어@고::말하기,독일어 회화@고::독일어 회화,prereq,독일어-회화,chain
+unit,독일어@고::문화,독일어권 문화@고::독일어권 문화,prereq,독일어-문화,chain
+unit,프랑스어@고::듣기,프랑스어 회화@고::프랑스어 회화,prereq,프랑스어-회화,chain
+unit,프랑스어@고::말하기,프랑스어 회화@고::프랑스어 회화,prereq,프랑스어-회화,chain
+unit,프랑스어@고::문화,프랑스어권 문화@고::프랑스어권 문화,prereq,프랑스어-문화,chain
+unit,스페인어@고::듣기,스페인어 회화@고::스페인어 회화,prereq,스페인어-회화,chain
+unit,스페인어@고::말하기,스페인어 회화@고::스페인어 회화,prereq,스페인어-회화,chain
+unit,스페인어@고::문화,스페인어권 문화@고::스페인어권 문화,prereq,스페인어-문화,chain
+unit,중국어@고::듣기,중국어 회화@고::중국어 회화,prereq,중국어-회화,chain
+unit,중국어@고::말하기,중국어 회화@고::중국어 회화,prereq,중국어-회화,chain
+unit,중국어@고::문화,중국 문화@고::중국 문화,prereq,중국어-문화,chain
+unit,일본어@고::듣기,일본어 회화@고::일본어 회화,prereq,일본어-회화,chain
+unit,일본어@고::말하기,일본어 회화@고::일본어 회화,prereq,일본어-회화,chain
+unit,일본어@고::문화,일본 문화@고::일본 문화,prereq,일본어-문화,chain
+unit,러시아어@고::듣기,러시아어 회화@고::러시아어 회화,prereq,러시아어-회화,chain
+unit,러시아어@고::말하기,러시아어 회화@고::러시아어 회화,prereq,러시아어-회화,chain
+unit,러시아어@고::문화,러시아 문화@고::러시아 문화,prereq,러시아어-문화,chain
+unit,아랍어@고::듣기,아랍어 회화@고::아랍어 회화,prereq,아랍어-회화,chain
+unit,아랍어@고::말하기,아랍어 회화@고::아랍어 회화,prereq,아랍어-회화,chain
+unit,아랍어@고::문화,아랍 문화@고::아랍 문화,prereq,아랍어-문화,chain
+unit,베트남어@고::듣기,베트남어 회화@고::베트남어 회화,prereq,베트남어-회화,chain
+unit,베트남어@고::말하기,베트남어 회화@고::베트남어 회화,prereq,베트남어-회화,chain
+unit,베트남어@고::문화,베트남 문화@고::베트남 문화,prereq,베트남어-문화,chain
+unit,사회@초5-6::유적과 유물로 살펴본 옛 사람들의 생활,"사회@초5-6::달라지는 시대, 변화하는 생활 모습",prereq,한국사 흐름,chain
+unit,"사회@초5-6::달라지는 시대, 변화하는 생활 모습","사회@초5-6::식민 통치와 저항, 전쟁이 바꾼 사회와 생활",prereq,한국사 흐름,chain
+unit,"사회@초5-6::식민 통치와 저항, 전쟁이 바꾼 사회와 생활","사회@초5-6::평화 통일을 위한 노력, 민주화와 산업화",prereq,한국사 흐름,chain
+unit,한국사1@고::근대 이전 한국사의 탐구,한국사1@고::근대 국가 수립의 노력,prereq,한국사 흐름,chain
+unit,한국사2@고::일제 식민 통치와 민족운동,한국사2@고::대한민국의 발전,prereq,한국사 흐름,chain
+unit,한국사1@고::근대 이전 한국사의 탐구,동아시아 역사 기행@고::교류와 갈등의 현장에서 만난 역사,prereq,동아시아사,chain
+unit,한국사2@고::일제 식민 통치와 민족운동,동아시아 역사 기행@고::침략과 저항의 현장에서 만난 역사,prereq,동아시아사,chain
+unit,한국사2@고::오늘날의 대한민국,동아시아 역사 기행@고::평화와 공존의 현장에서 만난 역사,prereq,동아시아사,chain
+unit,통합사회2@고::세계화와 평화,동아시아 역사 기행@고::평화와 공존의 현장에서 만난 역사,prereq,동아시아사,chain
+unit,세계사@고::현대 세계의 과제,역사로 탐구하는 현대 세계@고::냉전과 열전,prereq,세계사,chain
+unit,세계사@고::현대 세계의 과제,역사로 탐구하는 현대 세계@고::성장의 풍요와 생태환경,prereq,세계사,chain
+unit,한국사2@고::대한민국의 발전,역사로 탐구하는 현대 세계@고::냉전과 열전,prereq,세계사,chain
+unit,한국사2@고::대한민국의 발전,역사로 탐구하는 현대 세계@고::성장의 풍요와 생태환경,prereq,세계사,chain
+unit,통합사회2@고::세계화와 평화,"역사로 탐구하는 현대 세계@고::분쟁과 갈등, 화해의 역사",prereq,세계사,chain
+unit,통합사회2@고::미래와 지속가능한 삶,역사로 탐구하는 현대 세계@고::도전받는 현대 세계,prereq,세계사,chain
+unit,사회@초3-4::민주주의와 자치,사회@초5-6::법과 인권의 보장,prereq,법·인권,chain
+unit,사회@중::아시아,"세계시민과 지리@고::모자이크 세계, 세계의 다양한 자연환경과 문화",prereq,지리-세계,chain
+unit,사회@중::유럽,"세계시민과 지리@고::모자이크 세계, 세계의 다양한 자연환경과 문화",prereq,지리-세계,chain
+unit,사회@중::아프리카,"세계시민과 지리@고::모자이크 세계, 세계의 다양한 자연환경과 문화",prereq,지리-세계,chain
+unit,사회@중::아메리카,"세계시민과 지리@고::모자이크 세계, 세계의 다양한 자연환경과 문화",prereq,지리-세계,chain
+unit,사회@중::오세아니아와 극지방,"세계시민과 지리@고::모자이크 세계, 세계의 다양한 자연환경과 문화",prereq,지리-세계,chain
+unit,통합사회1@고::문화와 다양성,"세계시민과 지리@고::모자이크 세계, 세계의 다양한 자연환경과 문화",prereq,지리-세계,chain
+unit,통합사회2@고::미래와 지속가능한 삶,"세계시민과 지리@고::네트워크 세계, 세계의 인구와 경제 공간",prereq,지리-세계,chain
+unit,통합사회2@고::세계화와 평화,"세계시민과 지리@고::네트워크 세계, 세계의 인구와 경제 공간",prereq,지리-세계,chain
+unit,통합사회1@고::자연환경과 인간,"세계시민과 지리@고::지속가능한 세계, 세계의 환경 문제와 평화",prereq,환경·지속가능발전,chain
+unit,통합사회2@고::미래와 지속가능한 삶,"세계시민과 지리@고::지속가능한 세계, 세계의 환경 문제와 평화",prereq,환경·지속가능발전,chain
+unit,사회@중::우리나라의 자연환경과 인간 생활,한국지리 탐구@고::생활 속 지리 탐구,prereq,지리-국토와 지역,chain
+unit,통합사회1@고::자연환경과 인간,한국지리 탐구@고::생활 속 지리 탐구,prereq,지리-국토와 지역,chain
+unit,통합사회1@고::생활공간과 사회,한국지리 탐구@고::국토의 변화와 균형 발전 탐구,prereq,지리-국토와 지역,chain
+unit,통합사회1@고::생활공간과 사회,도시의 미래 탐구@고::변화하는 도시,prereq,지리-국토와 지역,chain
+unit,통합사회1@고::생활공간과 사회,도시의 미래 탐구@고::도시 문제와 공간 정의,prereq,지리-국토와 지역,chain
+unit,통합사회1@고::생활공간과 사회,도시의 미래 탐구@고::도시의 미래,prereq,지리-국토와 지역,chain
+unit,통합사회1@고::생활공간과 사회,여행지리@고::미래 사회와 여행,prereq,지리-국토와 지역,chain
+unit,통합사회1@고::자연환경과 인간,한국지리 탐구@고::환경과 지속가능성 탐구,prereq,환경·지속가능발전,chain
+unit,통합사회1@고::자연환경과 인간,기후변화와 지속가능한 세계@고::공존의 세계와 생태시민,prereq,환경·지속가능발전,chain
+unit,통합사회2@고::세계화와 평화,한국지리 탐구@고::동아시아 갈등과 공존 탐구,prereq,국제 관계·평화,chain
+unit,통합사회2@고::세계화와 평화,국제 관계의 이해@고::균형 발전과 상생,prereq,국제 관계·평화,chain
+unit,통합사회2@고::세계화와 평화,국제 관계의 이해@고::평화와 안전의 보장,prereq,국제 관계·평화,chain
+unit,통합사회2@고::세계화와 평화,국제 관계의 이해@고::국제 분쟁의 해결,prereq,국제 관계·평화,chain
+unit,통합사회2@고::세계화와 평화,정치@고::국제 사회와 정치,prereq,국제 관계·평화,chain
+unit,통합사회2@고::세계화와 평화,여행지리@고::성찰과 공존을 위한 여행,prereq,국제 관계·평화,chain
+unit,"세계시민과 지리@고::모자이크 세계, 세계의 다양한 자연환경과 문화",여행지리@고::문화와 자연을 찾아가는 여행,prereq,지리-세계,chain
+unit,통합사회2@고::사회정의와 불평등,기후변화와 지속가능한 세계@고::기후정의와 지역문제,prereq,환경·지속가능발전,chain
+unit,통합사회2@고::미래와 지속가능한 삶,기후변화와 지속가능한 세계@고::지속가능한 세계를 위한 생태전환,prereq,환경·지속가능발전,chain
+unit,사회@중::사회 변동과 사회문제,사회와 문화@고::사회 구조와 사회 변동,prereq,사회·문화,chain
+unit,사회와 문화@고::사회 구조와 사회 변동,사회문제 탐구@고::일상생활과 사회문제,prereq,사회·문화,chain
+unit,사회와 문화@고::사회 구조와 사회 변동,사회문제 탐구@고::변화하는 세계와 사회문제,prereq,사회·문화,chain
+unit,통합사회1@고::문화와 다양성,사회와 문화@고::일상 문화와 문화 변동,prereq,사회·문화,chain
+unit,통합사회2@고::사회정의와 불평등,사회와 문화@고::사회 불평등과 사회 복지,prereq,사회·문화,chain
+unit,사회와 문화@고::사회현상의 이해와 탐구,사회문제 탐구@고::사회문제 사례 연구,prereq,사회·문화,chain
+unit,사회@중::정치과정과 시민 참여,정치@고::정치과정과 참여,prereq,정치·민주주의,chain
+unit,사회@중::헌법과 국가기관,정치@고::민주 국가의 정부 형태,prereq,정치·민주주의,chain
+unit,사회@중::헌법과 국가기관,법과 사회@고::국가 생활과 법,prereq,정치·민주주의,chain
+unit,사회@중::일상생활과 법,법과 사회@고::사회생활과 법,prereq,법·인권,chain
+unit,사회@중::인권과 기본권,법과 사회@고::학교생활과 법,prereq,법·인권,chain
+unit,통합사회2@고::인권보장과 헌법,법과 사회@고::학교생활과 법,prereq,법·인권,chain
+unit,사회@중::시장과 가격,경제@고::미시 경제,prereq,경제,chain
+unit,사회@중::우리나라 경제와 세계화,경제@고::거시 경제,prereq,경제,chain
+unit,통합사회2@고::시장경제와 지속가능발전,경제@고::국제 경제,prereq,경제,chain
+unit,통합사회2@고::시장경제와 지속가능발전,금융과 경제생활@고::수입과 지출,prereq,경제,chain
+unit,통합사회2@고::시장경제와 지속가능발전,금융과 경제생활@고::저축과 투자,prereq,경제,chain
+unit,통합사회2@고::시장경제와 지속가능발전,금융과 경제생활@고::신용과 위험 관리,prereq,경제,chain
+unit,현대사회와 윤리@고::현대 생활과 윤리,윤리와 사상@고::한국 윤리사상,prereq,윤리-자신과의 관계,chain
+unit,현대사회와 윤리@고::현대 생활과 윤리,윤리와 사상@고::서양 윤리사상,prereq,윤리-자신과의 관계,chain
+unit,현대사회와 윤리@고::현대 생활과 윤리,인문학과 윤리@고::타인과 관계 맺기,prereq,윤리-자신과의 관계,chain
+unit,현대사회와 윤리@고::현대 생활과 윤리,윤리문제 탐구@고::윤리문제 탐구의 이해,prereq,윤리-자신과의 관계,chain
+unit,"통합사회1@고::인간, 사회, 환경과 행복",인문학과 윤리@고::삶의 의미에 대한 물음,prereq,윤리-자신과의 관계,chain
+unit,통합사회2@고::인권보장과 헌법,인문학과 윤리@고::자유와 평등,prereq,윤리-사회·공동체와의 관계,chain
+unit,통합사회2@고::사회정의와 불평등,인문학과 윤리@고::자유와 평등,prereq,윤리-사회·공동체와의 관계,chain
+unit,통합사회1@고::문화와 다양성,인문학과 윤리@고::다양성과 포용성,prereq,윤리-사회·공동체와의 관계,chain
+unit,현대사회와 윤리@고::생명윤리와 생태윤리,인문학과 윤리@고::공존과 지속가능성,prereq,윤리-자연과의 관계,chain
+unit,윤리문제 탐구@고::시민의 삶과 윤리적 탐구,윤리문제 탐구@고::윤리문제 탐구의 적용,prereq,윤리-사회·공동체와의 관계,chain
+unit,윤리문제 탐구@고::인공지능 시대의 삶과 윤리적 탐구,윤리문제 탐구@고::윤리문제 탐구의 적용,prereq,윤리-사회·공동체와의 관계,chain
+unit,윤리문제 탐구@고::생태적 삶과 윤리적 탐구,윤리문제 탐구@고::윤리문제 탐구의 적용,prereq,윤리-사회·공동체와의 관계,chain
+unit,통합과학2@고::환경과 에너지,기후변화와 지속가능한 세계@고::인간과 기후변화,prereq,환경·지속가능발전,chain
+unit,과학@초3-4::동물의 생활,과학@초5-6::우리 몸의 구조와 기능,prereq,생명-구조·기능과 항상성,chain
+unit,과학@초3-4::식물의 생활,과학@초5-6::식물의 구조와 기능,prereq,생명-구조·기능과 항상성,chain
+unit,과학@초3-4::생물의 한살이,과학@초5-6::식물의 구조와 기능,prereq,생명-구조·기능과 항상성,chain
+unit,과학@초3-4::물의 상태 변화,과학@초5-6::열과 우리 생활,prereq,물리-열과 에너지,chain
+unit,과학@초3-4::기후변화와 우리 생활,과학@초5-6::자원과 에너지,prereq,물리-열과 에너지,chain
+unit,과학@초3-4::물체와 물질,과학@초5-6::산과 염기,prereq,화학-산·염기와 산화·환원,chain
+unit,과학@초3-4::여러 가지 기체,과학@초5-6::물질의 연소,prereq,화학-화학 반응,chain
+unit,과학@초5-6::용해와 용액,과학@중::물질의 구성,prereq,화학-물질의 구성과 결합,chain
+unit,통합과학1@고::과학의 기초,과학의 역사와 문화@고::변화하는 과학과 세계,prereq,과학과 사회·진로,chain
+unit,통합과학2@고::과학과 미래 사회,과학의 역사와 문화@고::과학과 인류의 미래,prereq,과학과 사회·진로,chain
+unit,통합과학2@고::과학과 미래 사회,융합과학 탐구@고::융합과학 탐구의 전망,prereq,과학과 사회·진로,chain
+unit,통합과학2@고::환경과 에너지,기후변화와 환경생태@고::기후위기에 대응하는 우리의 노력,prereq,지구-기후변화,chain
+unit,과학탐구실험1@고::과학 탐구의 과정과 절차,융합과학 탐구@고::융합과학 탐구의 과정,prereq,과학 탐구 실험,chain
+unit,수학@중::자료와 가능성,실용 통계@고::통계와 통계적 문제,prereq,자료와 가능성,chain
+unit,공통수학1@고::경우의 수,실용 통계@고::통계와 통계적 문제,prereq,자료와 가능성,chain
+unit,수학@중::자료와 가능성,인공지능 수학@고::인공지능과 빅데이터,prereq,자료와 가능성,chain
+unit,확률과 통계@고::통계,인공지능 수학@고::인공지능과 빅데이터,prereq,자료와 가능성,chain
+unit,공통수학1@고::행렬,인공지능 수학@고::텍스트 데이터 처리,prereq,수와 연산,chain
+unit,공통수학1@고::행렬,인공지능 수학@고::이미지 데이터 처리,prereq,수와 연산,chain
+unit,공통수학1@고::행렬,경제 수학@고::행렬과 경제,prereq,수와 연산,chain
+unit,공통수학2@고::함수와 그래프,인공지능 수학@고::예측과 최적화,prereq,변화와 관계,chain
+unit,공통수학2@고::함수와 그래프,경제 수학@고::함수와 경제,prereq,변화와 관계,chain
+unit,대수@고::지수함수와 로그함수,경제 수학@고::수와 경제,prereq,변화와 관계,chain
+unit,대수@고::수열,경제 수학@고::수와 경제,prereq,변화와 관계,chain
+unit,미적분Ⅰ@고::미분,경제 수학@고::미분과 경제,prereq,변화와 관계,chain
+unit,수학@중::수와 연산,직무 수학@고::수와 연산,prereq,수와 연산,chain
+unit,수학@중::변화와 관계,직무 수학@고::변화와 관계,prereq,변화와 관계,chain
+unit,수학@중::도형과 측정,직무 수학@고::도형과 측정,prereq,도형과 측정,chain
+unit,수학@중::자료와 가능성,직무 수학@고::자료와 가능성,prereq,자료와 가능성,chain
+unit,수학@초1-2::수와 연산,수학@초3-4::수와 연산,prereq,수와 연산,math-standards
+unit,수학@초1-2::변화와 관계,수학@초3-4::변화와 관계,prereq,변화와 관계,math-standards
+unit,수학@초1-2::수와 연산,수학@초3-4::변화와 관계,prereq,변화와 관계,math-standards
+unit,수학@초1-2::도형과 측정,수학@초3-4::도형과 측정,prereq,도형과 측정,math-standards
+unit,수학@초1-2::자료와 가능성,수학@초3-4::자료와 가능성,prereq,자료와 가능성,math-standards
+unit,수학@초3-4::수와 연산,수학@초5-6::수와 연산,prereq,수와 연산,math-standards
+unit,수학@초3-4::변화와 관계,수학@초5-6::변화와 관계,prereq,변화와 관계,math-standards
+unit,수학@초3-4::수와 연산,수학@초5-6::변화와 관계,prereq,변화와 관계,math-standards
+unit,수학@초3-4::도형과 측정,수학@초5-6::도형과 측정,prereq,도형과 측정,math-standards
+unit,수학@초1-2::도형과 측정,수학@초5-6::도형과 측정,prereq,도형과 측정,math-standards
+unit,수학@초3-4::수와 연산,수학@초5-6::도형과 측정,prereq,도형과 측정,math-standards
+unit,수학@초3-4::수와 연산,수학@초5-6::자료와 가능성,prereq,자료와 가능성,math-standards
+unit,수학@초3-4::자료와 가능성,수학@초5-6::자료와 가능성,prereq,자료와 가능성,math-standards
+unit,수학@초5-6::수와 연산,수학@중::수와 연산,prereq,수와 연산,math-standards
+unit,수학@초5-6::변화와 관계,수학@중::변화와 관계,prereq,변화와 관계,math-standards
+unit,수학@초3-4::변화와 관계,수학@중::변화와 관계,prereq,변화와 관계,math-standards
+unit,수학@초3-4::도형과 측정,수학@중::변화와 관계,prereq,변화와 관계,math-standards
+unit,수학@초3-4::자료와 가능성,수학@중::변화와 관계,prereq,변화와 관계,math-standards
+unit,수학@초5-6::수와 연산,수학@중::변화와 관계,prereq,변화와 관계,math-standards
+unit,수학@초3-4::도형과 측정,수학@중::도형과 측정,prereq,도형과 측정,math-standards
+unit,수학@초5-6::도형과 측정,수학@중::도형과 측정,prereq,도형과 측정,math-standards
+unit,수학@초5-6::변화와 관계,수학@중::도형과 측정,prereq,도형과 측정,math-standards
+unit,수학@초5-6::자료와 가능성,수학@중::자료와 가능성,prereq,자료와 가능성,math-standards
+unit,수학@초3-4::자료와 가능성,수학@중::자료와 가능성,prereq,자료와 가능성,math-standards
+unit,수학@초5-6::변화와 관계,수학@중::자료와 가능성,prereq,자료와 가능성,math-standards
+unit,수학@중::변화와 관계,공통수학1@고::다항식,prereq,변화와 관계,math-standards
+unit,수학@중::수와 연산,공통수학1@고::방정식과 부등식,prereq,변화와 관계,math-standards
+unit,수학@중::변화와 관계,공통수학1@고::방정식과 부등식,prereq,변화와 관계,math-standards
+unit,수학@중::자료와 가능성,공통수학1@고::경우의 수,prereq,자료와 가능성,math-standards
+unit,수학@중::수와 연산,공통수학1@고::행렬,prereq,수와 연산,math-standards
+unit,수학@중::변화와 관계,공통수학2@고::도형의 방정식,prereq,도형과 측정,math-standards
+unit,수학@중::도형과 측정,공통수학2@고::도형의 방정식,prereq,도형과 측정,math-standards
+unit,공통수학1@고::방정식과 부등식,공통수학2@고::도형의 방정식,prereq,도형과 측정,math-standards
+unit,수학@초5-6::도형과 측정,공통수학2@고::도형의 방정식,prereq,도형과 측정,math-standards
+unit,수학@중::수와 연산,공통수학2@고::집합과 명제,prereq,변화와 관계,math-standards
+unit,수학@중::변화와 관계,공통수학2@고::집합과 명제,prereq,변화와 관계,math-standards
+unit,수학@중::변화와 관계,공통수학2@고::함수와 그래프,prereq,변화와 관계,math-standards
+unit,공통수학1@고::다항식,공통수학2@고::함수와 그래프,prereq,변화와 관계,math-standards
+unit,수학@중::수와 연산,공통수학2@고::함수와 그래프,prereq,변화와 관계,math-standards
+unit,수학@중::수와 연산,대수@고::지수함수와 로그함수,prereq,변화와 관계,math-standards
+unit,수학@중::변화와 관계,대수@고::지수함수와 로그함수,prereq,변화와 관계,math-standards
+unit,공통수학2@고::함수와 그래프,대수@고::지수함수와 로그함수,prereq,변화와 관계,math-standards
+unit,공통수학2@고::도형의 방정식,대수@고::지수함수와 로그함수,prereq,변화와 관계,math-standards
+unit,공통수학1@고::방정식과 부등식,대수@고::지수함수와 로그함수,prereq,변화와 관계,math-standards
+unit,수학@중::도형과 측정,대수@고::삼각함수,prereq,변화와 관계,math-standards
+unit,공통수학2@고::도형의 방정식,대수@고::삼각함수,prereq,변화와 관계,math-standards
+unit,공통수학2@고::함수와 그래프,대수@고::삼각함수,prereq,변화와 관계,math-standards
+unit,수학@초3-4::변화와 관계,대수@고::수열,prereq,변화와 관계,math-standards
+unit,공통수학2@고::함수와 그래프,대수@고::수열,prereq,변화와 관계,math-standards
+unit,공통수학2@고::집합과 명제,대수@고::수열,prereq,변화와 관계,math-standards
+unit,공통수학2@고::함수와 그래프,미적분Ⅰ@고::함수의 극한과 연속,prereq,변화와 관계,math-standards
+unit,공통수학1@고::다항식,미적분Ⅰ@고::함수의 극한과 연속,prereq,변화와 관계,math-standards
+unit,수학@중::변화와 관계,미적분Ⅰ@고::미분,prereq,변화와 관계,math-standards
+unit,공통수학1@고::다항식,미적분Ⅰ@고::미분,prereq,변화와 관계,math-standards
+unit,공통수학2@고::도형의 방정식,미적분Ⅰ@고::미분,prereq,변화와 관계,math-standards
+unit,공통수학1@고::방정식과 부등식,미적분Ⅰ@고::미분,prereq,변화와 관계,math-standards
+unit,공통수학1@고::방정식과 부등식,미적분Ⅰ@고::적분,prereq,변화와 관계,math-standards
+unit,공통수학1@고::경우의 수,확률과 통계@고::경우의 수,prereq,자료와 가능성,math-standards
+unit,공통수학1@고::다항식,확률과 통계@고::경우의 수,prereq,자료와 가능성,math-standards
+unit,수학@중::자료와 가능성,확률과 통계@고::확률,prereq,자료와 가능성,math-standards
+unit,공통수학1@고::경우의 수,확률과 통계@고::확률,prereq,자료와 가능성,math-standards
+unit,공통수학2@고::집합과 명제,확률과 통계@고::확률,prereq,자료와 가능성,math-standards
+unit,공통수학2@고::함수와 그래프,확률과 통계@고::통계,prereq,자료와 가능성,math-standards
+unit,수학@중::자료와 가능성,확률과 통계@고::통계,prereq,자료와 가능성,math-standards
+unit,공통수학2@고::도형의 방정식,기하@고::이차곡선,prereq,도형과 측정,math-standards
+unit,수학@중::변화와 관계,기하@고::이차곡선,prereq,도형과 측정,math-standards
+unit,공통수학1@고::방정식과 부등식,기하@고::이차곡선,prereq,도형과 측정,math-standards
+unit,수학@중::도형과 측정,기하@고::공간도형과 공간좌표,prereq,도형과 측정,math-standards
+unit,공통수학2@고::도형의 방정식,기하@고::공간도형과 공간좌표,prereq,도형과 측정,math-standards
+unit,공통수학2@고::도형의 방정식,기하@고::벡터,prereq,도형과 측정,math-standards
+unit,수학@중::도형과 측정,기하@고::벡터,prereq,도형과 측정,math-standards
+unit,대수@고::수열,미적분Ⅱ@고::수열의 극한,prereq,변화와 관계,math-standards
+unit,미적분Ⅰ@고::함수의 극한과 연속,미적분Ⅱ@고::수열의 극한,prereq,변화와 관계,math-standards
+unit,대수@고::지수함수와 로그함수,미적분Ⅱ@고::미분법,prereq,변화와 관계,math-standards
+unit,미적분Ⅰ@고::미분,미적분Ⅱ@고::미분법,prereq,변화와 관계,math-standards
+unit,대수@고::삼각함수,미적분Ⅱ@고::미분법,prereq,변화와 관계,math-standards
+unit,수학@중::도형과 측정,미적분Ⅱ@고::미분법,prereq,변화와 관계,math-standards
+unit,미적분Ⅰ@고::함수의 극한과 연속,미적분Ⅱ@고::미분법,prereq,변화와 관계,math-standards
+unit,공통수학2@고::함수와 그래프,미적분Ⅱ@고::미분법,prereq,변화와 관계,math-standards
+unit,미적분Ⅰ@고::적분,미적분Ⅱ@고::적분법,prereq,변화와 관계,math-standards
+unit,미적분Ⅰ@고::미분,미적분Ⅱ@고::적분법,prereq,변화와 관계,math-standards
+unit,대수@고::수열,미적분Ⅱ@고::적분법,prereq,변화와 관계,math-standards
+unit,기본수학1@고::경우의 수,실용 통계@고::통계와 통계적 문제,prereq,자료와 가능성,mirror
+unit,기본수학1@고::행렬,인공지능 수학@고::텍스트 데이터 처리,prereq,수와 연산,mirror
+unit,기본수학1@고::행렬,인공지능 수학@고::이미지 데이터 처리,prereq,수와 연산,mirror
+unit,기본수학1@고::행렬,경제 수학@고::행렬과 경제,prereq,수와 연산,mirror
+unit,기본수학2@고::함수와 그래프,인공지능 수학@고::예측과 최적화,prereq,변화와 관계,mirror
+unit,기본수학2@고::함수와 그래프,경제 수학@고::함수와 경제,prereq,변화와 관계,mirror
+unit,수학@중::변화와 관계,기본수학1@고::다항식,prereq,변화와 관계,mirror
+unit,수학@중::수와 연산,기본수학1@고::방정식과 부등식,prereq,변화와 관계,mirror
+unit,수학@중::변화와 관계,기본수학1@고::방정식과 부등식,prereq,변화와 관계,mirror
+unit,수학@중::자료와 가능성,기본수학1@고::경우의 수,prereq,자료와 가능성,mirror
+unit,수학@중::수와 연산,기본수학1@고::행렬,prereq,수와 연산,mirror
+unit,수학@중::변화와 관계,기본수학2@고::도형의 방정식,prereq,도형과 측정,mirror
+unit,수학@중::도형과 측정,기본수학2@고::도형의 방정식,prereq,도형과 측정,mirror
+unit,기본수학1@고::방정식과 부등식,기본수학2@고::도형의 방정식,prereq,도형과 측정,mirror
+unit,수학@초5-6::도형과 측정,기본수학2@고::도형의 방정식,prereq,도형과 측정,mirror
+unit,수학@중::수와 연산,기본수학2@고::집합과 명제,prereq,변화와 관계,mirror
+unit,수학@중::변화와 관계,기본수학2@고::집합과 명제,prereq,변화와 관계,mirror
+unit,수학@중::변화와 관계,기본수학2@고::함수와 그래프,prereq,변화와 관계,mirror
+unit,기본수학1@고::다항식,기본수학2@고::함수와 그래프,prereq,변화와 관계,mirror
+unit,수학@중::수와 연산,기본수학2@고::함수와 그래프,prereq,변화와 관계,mirror
+unit,기본수학2@고::함수와 그래프,대수@고::지수함수와 로그함수,prereq,변화와 관계,mirror
+unit,기본수학2@고::도형의 방정식,대수@고::지수함수와 로그함수,prereq,변화와 관계,mirror
+unit,기본수학1@고::방정식과 부등식,대수@고::지수함수와 로그함수,prereq,변화와 관계,mirror
+unit,기본수학2@고::도형의 방정식,대수@고::삼각함수,prereq,변화와 관계,mirror
+unit,기본수학2@고::함수와 그래프,대수@고::삼각함수,prereq,변화와 관계,mirror
+unit,기본수학2@고::함수와 그래프,대수@고::수열,prereq,변화와 관계,mirror
+unit,기본수학2@고::집합과 명제,대수@고::수열,prereq,변화와 관계,mirror
+unit,기본수학2@고::함수와 그래프,미적분Ⅰ@고::함수의 극한과 연속,prereq,변화와 관계,mirror
+unit,기본수학1@고::다항식,미적분Ⅰ@고::함수의 극한과 연속,prereq,변화와 관계,mirror
+unit,기본수학1@고::다항식,미적분Ⅰ@고::미분,prereq,변화와 관계,mirror
+unit,기본수학2@고::도형의 방정식,미적분Ⅰ@고::미분,prereq,변화와 관계,mirror
+unit,기본수학1@고::방정식과 부등식,미적분Ⅰ@고::미분,prereq,변화와 관계,mirror
+unit,기본수학1@고::방정식과 부등식,미적분Ⅰ@고::적분,prereq,변화와 관계,mirror
+unit,기본수학1@고::경우의 수,확률과 통계@고::경우의 수,prereq,자료와 가능성,mirror
+unit,기본수학1@고::다항식,확률과 통계@고::경우의 수,prereq,자료와 가능성,mirror
+unit,기본수학1@고::경우의 수,확률과 통계@고::확률,prereq,자료와 가능성,mirror
+unit,기본수학2@고::집합과 명제,확률과 통계@고::확률,prereq,자료와 가능성,mirror
+unit,기본수학2@고::함수와 그래프,확률과 통계@고::통계,prereq,자료와 가능성,mirror
+unit,기본수학2@고::도형의 방정식,기하@고::이차곡선,prereq,도형과 측정,mirror
+unit,기본수학1@고::방정식과 부등식,기하@고::이차곡선,prereq,도형과 측정,mirror
+unit,기본수학2@고::도형의 방정식,기하@고::공간도형과 공간좌표,prereq,도형과 측정,mirror
+unit,기본수학2@고::도형의 방정식,기하@고::벡터,prereq,도형과 측정,mirror
+unit,기본수학2@고::함수와 그래프,미적분Ⅱ@고::미분법,prereq,변화와 관계,mirror
+unit,국어@초1-2::듣기·말하기,국어@초3-4::듣기·말하기,prereq,듣기·말하기,same-area
+unit,국어@초1-2::읽기,국어@초3-4::읽기,prereq,읽기,same-area
+unit,국어@초1-2::쓰기,국어@초3-4::쓰기,prereq,쓰기,same-area
+unit,국어@초1-2::문법,국어@초3-4::문법,prereq,문법,same-area
+unit,국어@초1-2::문학,국어@초3-4::문학,prereq,문학,same-area
+unit,국어@초1-2::매체,국어@초3-4::매체,prereq,매체,same-area
+unit,국어@초3-4::듣기·말하기,국어@초5-6::듣기·말하기,prereq,듣기·말하기,same-area
+unit,국어@초3-4::읽기,국어@초5-6::읽기,prereq,읽기,same-area
+unit,국어@초3-4::쓰기,국어@초5-6::쓰기,prereq,쓰기,same-area
+unit,국어@초3-4::문법,국어@초5-6::문법,prereq,문법,same-area
+unit,국어@초3-4::문학,국어@초5-6::문학,prereq,문학,same-area
+unit,국어@초3-4::매체,국어@초5-6::매체,prereq,매체,same-area
+unit,국어@초5-6::듣기·말하기,국어@중::듣기·말하기,prereq,듣기·말하기,same-area
+unit,국어@초5-6::읽기,국어@중::읽기,prereq,읽기,same-area
+unit,국어@초5-6::쓰기,국어@중::쓰기,prereq,쓰기,same-area
+unit,국어@초5-6::문법,국어@중::문법,prereq,문법,same-area
+unit,국어@초5-6::문학,국어@중::문학,prereq,문학,same-area
+unit,국어@초5-6::매체,국어@중::매체,prereq,매체,same-area
+unit,국어@중::듣기·말하기,공통국어1@고::듣기·말하기,prereq,듣기·말하기,same-area
+unit,국어@중::읽기,공통국어1@고::읽기,prereq,읽기,same-area
+unit,국어@중::쓰기,공통국어1@고::쓰기,prereq,쓰기,same-area
+unit,국어@중::문법,공통국어1@고::문법,prereq,문법,same-area
+unit,국어@중::문학,공통국어1@고::문학,prereq,문학,same-area
+unit,국어@중::매체,공통국어1@고::매체,prereq,매체,same-area
+unit,공통국어1@고::듣기·말하기,공통국어2@고::듣기·말하기,prereq,듣기·말하기,same-area
+unit,공통국어1@고::읽기,공통국어2@고::읽기,prereq,읽기,same-area
+unit,공통국어1@고::쓰기,공통국어2@고::쓰기,prereq,쓰기,same-area
+unit,공통국어1@고::문법,공통국어2@고::문법,prereq,문법,same-area
+unit,공통국어1@고::문학,공통국어2@고::문학,prereq,문학,same-area
+unit,공통국어1@고::매체,공통국어2@고::매체,prereq,매체,same-area
+unit,영어@초3-4::이해,영어@초5-6::이해,prereq,이해,same-area
+unit,영어@초3-4::표현,영어@초5-6::표현,prereq,표현,same-area
+unit,영어@초5-6::이해,영어@중::이해,prereq,이해,same-area
+unit,영어@초5-6::표현,영어@중::표현,prereq,표현,same-area
+unit,영어@중::이해,공통영어1@고::이해,prereq,이해,same-area
+unit,영어@중::표현,공통영어1@고::표현,prereq,표현,same-area
+unit,공통영어1@고::이해,공통영어2@고::이해,prereq,이해,same-area
+unit,공통영어1@고::표현,공통영어2@고::표현,prereq,표현,same-area
+unit,공통영어2@고::이해,영어Ⅰ@고::이해,prereq,이해,same-area
+unit,공통영어2@고::표현,영어Ⅰ@고::표현,prereq,표현,same-area
+unit,영어Ⅰ@고::이해,영어Ⅱ@고::이해,prereq,이해,same-area
+unit,영어Ⅰ@고::표현,영어Ⅱ@고::표현,prereq,표현,same-area
+unit,영어Ⅰ@고::이해,심화 영어@고::이해,prereq,이해,same-area
+unit,영어Ⅰ@고::표현,심화 영어@고::표현,prereq,표현,same-area
+unit,영어 독해와 작문@고::독해,심화 영어 독해와 작문@고::독해,prereq,독해,same-area
+unit,영어 독해와 작문@고::작문,심화 영어 독해와 작문@고::작문,prereq,작문,same-area
+unit,영어@중::이해,기본영어1@고::이해,prereq,이해,same-area
+unit,영어@중::표현,기본영어1@고::표현,prereq,표현,same-area
+unit,기본영어1@고::이해,기본영어2@고::이해,prereq,이해,same-area
+unit,기본영어1@고::표현,기본영어2@고::표현,prereq,표현,same-area
+unit,실과@초5-6::인간 발달과 주도적 삶,기술·가정@중::인간 발달과 주도적 삶,prereq,인간 발달과 주도적 삶,same-area
+unit,실과@초5-6::생활환경과 지속가능한 선택,기술·가정@중::생활환경과 지속가능한 선택,prereq,생활환경과 지속가능한 선택,same-area
+unit,실과@초5-6::기술적 문제해결과 혁신,기술·가정@중::기술적 문제해결과 혁신,prereq,기술적 문제해결과 혁신,same-area
+unit,실과@초5-6::지속가능한 기술과 융합,기술·가정@중::지속가능한 기술과 융합,prereq,지속가능한 기술과 융합,same-area
+unit,생활 독일어@중::듣기,독일어@고::듣기,prereq,듣기,same-area
+unit,생활 독일어@중::말하기,독일어@고::말하기,prereq,말하기,same-area
+unit,생활 독일어@중::읽기,독일어@고::읽기,prereq,읽기,same-area
+unit,생활 독일어@중::쓰기,독일어@고::쓰기,prereq,쓰기,same-area
+unit,생활 독일어@중::문화,독일어@고::문화,prereq,문화,same-area
+unit,독일어@고::듣기,심화 독일어@고::듣기,prereq,듣기,same-area
+unit,독일어@고::말하기,심화 독일어@고::말하기,prereq,말하기,same-area
+unit,독일어@고::읽기,심화 독일어@고::읽기,prereq,읽기,same-area
+unit,독일어@고::쓰기,심화 독일어@고::쓰기,prereq,쓰기,same-area
+unit,독일어@고::문화,심화 독일어@고::문화,prereq,문화,same-area
+unit,생활 프랑스어@중::듣기,프랑스어@고::듣기,prereq,듣기,same-area
+unit,생활 프랑스어@중::말하기,프랑스어@고::말하기,prereq,말하기,same-area
+unit,생활 프랑스어@중::읽기,프랑스어@고::읽기,prereq,읽기,same-area
+unit,생활 프랑스어@중::쓰기,프랑스어@고::쓰기,prereq,쓰기,same-area
+unit,생활 프랑스어@중::문화,프랑스어@고::문화,prereq,문화,same-area
+unit,프랑스어@고::듣기,심화 프랑스어@고::듣기,prereq,듣기,same-area
+unit,프랑스어@고::말하기,심화 프랑스어@고::말하기,prereq,말하기,same-area
+unit,프랑스어@고::읽기,심화 프랑스어@고::읽기,prereq,읽기,same-area
+unit,프랑스어@고::쓰기,심화 프랑스어@고::쓰기,prereq,쓰기,same-area
+unit,프랑스어@고::문화,심화 프랑스어@고::문화,prereq,문화,same-area
+unit,생활 스페인어@중::듣기,스페인어@고::듣기,prereq,듣기,same-area
+unit,생활 스페인어@중::말하기,스페인어@고::말하기,prereq,말하기,same-area
+unit,생활 스페인어@중::읽기,스페인어@고::읽기,prereq,읽기,same-area
+unit,생활 스페인어@중::쓰기,스페인어@고::쓰기,prereq,쓰기,same-area
+unit,생활 스페인어@중::문화,스페인어@고::문화,prereq,문화,same-area
+unit,스페인어@고::듣기,심화 스페인어@고::듣기,prereq,듣기,same-area
+unit,스페인어@고::말하기,심화 스페인어@고::말하기,prereq,말하기,same-area
+unit,스페인어@고::읽기,심화 스페인어@고::읽기,prereq,읽기,same-area
+unit,스페인어@고::쓰기,심화 스페인어@고::쓰기,prereq,쓰기,same-area
+unit,스페인어@고::문화,심화 스페인어@고::문화,prereq,문화,same-area
+unit,생활 중국어@중::듣기,중국어@고::듣기,prereq,듣기,same-area
+unit,생활 중국어@중::말하기,중국어@고::말하기,prereq,말하기,same-area
+unit,생활 중국어@중::읽기,중국어@고::읽기,prereq,읽기,same-area
+unit,생활 중국어@중::쓰기,중국어@고::쓰기,prereq,쓰기,same-area
+unit,생활 중국어@중::문화,중국어@고::문화,prereq,문화,same-area
+unit,중국어@고::듣기,심화 중국어@고::듣기,prereq,듣기,same-area
+unit,중국어@고::말하기,심화 중국어@고::말하기,prereq,말하기,same-area
+unit,중국어@고::읽기,심화 중국어@고::읽기,prereq,읽기,same-area
+unit,중국어@고::쓰기,심화 중국어@고::쓰기,prereq,쓰기,same-area
+unit,중국어@고::문화,심화 중국어@고::문화,prereq,문화,same-area
+unit,생활 일본어@중::듣기,일본어@고::듣기,prereq,듣기,same-area
+unit,생활 일본어@중::말하기,일본어@고::말하기,prereq,말하기,same-area
+unit,생활 일본어@중::읽기,일본어@고::읽기,prereq,읽기,same-area
+unit,생활 일본어@중::쓰기,일본어@고::쓰기,prereq,쓰기,same-area
+unit,생활 일본어@중::문화,일본어@고::문화,prereq,문화,same-area
+unit,일본어@고::듣기,심화 일본어@고::듣기,prereq,듣기,same-area
+unit,일본어@고::말하기,심화 일본어@고::말하기,prereq,말하기,same-area
+unit,일본어@고::읽기,심화 일본어@고::읽기,prereq,읽기,same-area
+unit,일본어@고::쓰기,심화 일본어@고::쓰기,prereq,쓰기,same-area
+unit,일본어@고::문화,심화 일본어@고::문화,prereq,문화,same-area
+unit,생활 러시아어@중::듣기,러시아어@고::듣기,prereq,듣기,same-area
+unit,생활 러시아어@중::말하기,러시아어@고::말하기,prereq,말하기,same-area
+unit,생활 러시아어@중::읽기,러시아어@고::읽기,prereq,읽기,same-area
+unit,생활 러시아어@중::쓰기,러시아어@고::쓰기,prereq,쓰기,same-area
+unit,생활 러시아어@중::문화,러시아어@고::문화,prereq,문화,same-area
+unit,러시아어@고::듣기,심화 러시아어@고::듣기,prereq,듣기,same-area
+unit,러시아어@고::말하기,심화 러시아어@고::말하기,prereq,말하기,same-area
+unit,러시아어@고::읽기,심화 러시아어@고::읽기,prereq,읽기,same-area
+unit,러시아어@고::쓰기,심화 러시아어@고::쓰기,prereq,쓰기,same-area
+unit,러시아어@고::문화,심화 러시아어@고::문화,prereq,문화,same-area
+unit,생활 아랍어@중::듣기,아랍어@고::듣기,prereq,듣기,same-area
+unit,생활 아랍어@중::말하기,아랍어@고::말하기,prereq,말하기,same-area
+unit,생활 아랍어@중::읽기,아랍어@고::읽기,prereq,읽기,same-area
+unit,생활 아랍어@중::쓰기,아랍어@고::쓰기,prereq,쓰기,same-area
+unit,생활 아랍어@중::문화,아랍어@고::문화,prereq,문화,same-area
+unit,아랍어@고::듣기,심화 아랍어@고::듣기,prereq,듣기,same-area
+unit,아랍어@고::말하기,심화 아랍어@고::말하기,prereq,말하기,same-area
+unit,아랍어@고::읽기,심화 아랍어@고::읽기,prereq,읽기,same-area
+unit,아랍어@고::쓰기,심화 아랍어@고::쓰기,prereq,쓰기,same-area
+unit,아랍어@고::문화,심화 아랍어@고::문화,prereq,문화,same-area
+unit,생활 베트남어@중::듣기,베트남어@고::듣기,prereq,듣기,same-area
+unit,생활 베트남어@중::말하기,베트남어@고::말하기,prereq,말하기,same-area
+unit,생활 베트남어@중::읽기,베트남어@고::읽기,prereq,읽기,same-area
+unit,생활 베트남어@중::쓰기,베트남어@고::쓰기,prereq,쓰기,same-area
+unit,생활 베트남어@중::문화,베트남어@고::문화,prereq,문화,same-area
+unit,베트남어@고::듣기,심화 베트남어@고::듣기,prereq,듣기,same-area
+unit,베트남어@고::말하기,심화 베트남어@고::말하기,prereq,말하기,same-area
+unit,베트남어@고::읽기,심화 베트남어@고::읽기,prereq,읽기,same-area
+unit,베트남어@고::쓰기,심화 베트남어@고::쓰기,prereq,쓰기,same-area
+unit,베트남어@고::문화,심화 베트남어@고::문화,prereq,문화,same-area
+unit,한문@중::한자와 어휘,한문@고::한자와 어휘,prereq,한자와 어휘,same-area
+unit,한문@중::문장,한문@고::문장,prereq,문장,same-area
+unit,한문@고::한자와 어휘,한문 고전 읽기@고::한문 고전 읽기,prereq,한문→한문 고전 읽기,single-unit
+unit,한문@고::문장,한문 고전 읽기@고::한문 고전 읽기,prereq,한문→한문 고전 읽기,single-unit
+unit,한문@고::한자와 어휘,언어생활과 한자@고::언어생활과 한자,prereq,한문→언어생활과 한자,single-unit
+unit,한문@고::문장,언어생활과 한자@고::언어생활과 한자,prereq,한문→언어생활과 한자,single-unit
+unit,정보@중::컴퓨팅 시스템,정보@고::컴퓨팅 시스템,prereq,컴퓨팅 시스템,same-area
+unit,정보@중::데이터,정보@고::데이터,prereq,데이터,same-area
+unit,정보@중::알고리즘과 프로그래밍,정보@고::알고리즘과 프로그래밍,prereq,알고리즘과 프로그래밍,same-area
+unit,정보@중::인공지능,정보@고::인공지능,prereq,인공지능,same-area
+unit,정보@중::디지털 문화,정보@고::디지털 문화,prereq,디지털 문화,same-area
+unit,체육@초3-4::운동,체육@초5-6::운동,prereq,운동,same-area
+unit,체육@초3-4::스포츠,체육@초5-6::스포츠,prereq,스포츠,same-area
+unit,체육@초3-4::표현,체육@초5-6::표현,prereq,표현,same-area
+unit,체육@초5-6::운동,체육@중::운동,prereq,운동,same-area
+unit,체육@초5-6::스포츠,체육@중::스포츠,prereq,스포츠,same-area
+unit,체육@초5-6::표현,체육@중::표현,prereq,표현,same-area
+unit,음악@초3-4::연주,음악@초5-6::연주,prereq,연주,same-area
+unit,음악@초3-4::감상,음악@초5-6::감상,prereq,감상,same-area
+unit,음악@초3-4::창작,음악@초5-6::창작,prereq,창작,same-area
+unit,음악@초5-6::연주,음악@중::연주,prereq,연주,same-area
+unit,음악@초5-6::감상,음악@중::감상,prereq,감상,same-area
+unit,음악@초5-6::창작,음악@중::창작,prereq,창작,same-area
+unit,음악@중::연주,음악@고::연주,prereq,연주,same-area
+unit,음악@중::감상,음악@고::감상,prereq,감상,same-area
+unit,음악@중::창작,음악@고::창작,prereq,창작,same-area
+unit,미술@초3-4::미적 체험,미술@초5-6::미적 체험,prereq,미적 체험,same-area
+unit,미술@초3-4::표현,미술@초5-6::표현,prereq,표현,same-area
+unit,미술@초3-4::감상,미술@초5-6::감상,prereq,감상,same-area
+unit,미술@초5-6::미적 체험,미술@중::미적 체험,prereq,미적 체험,same-area
+unit,미술@초5-6::표현,미술@중::표현,prereq,표현,same-area
+unit,미술@초5-6::감상,미술@중::감상,prereq,감상,same-area
+unit,미술@중::미적 체험,미술@고::미적 체험,prereq,미적 체험,same-area
+unit,미술@중::표현,미술@고::표현,prereq,표현,same-area
+unit,미술@중::감상,미술@고::감상,prereq,감상,same-area
+unit,진로와 직업@중::진로와 나의 이해,진로와 직업@고::진로와 나의 이해,prereq,진로와 나의 이해,same-area
+unit,진로와 직업@중::직업 세계와 진로 탐색,진로와 직업@고::직업 세계와 진로 탐색,prereq,직업 세계와 진로 탐색,same-area
+unit,진로와 직업@중::진로 설계와 실천,진로와 직업@고::진로 설계와 실천,prereq,진로 설계와 실천,same-area
+unit,보건@중::건강증진과 질병예방,보건@고::건강증진과 질병예방,prereq,건강증진과 질병예방,same-area
+unit,보건@중::정서와 정신건강,보건@고::정서와 정신건강,prereq,정서와 정신건강,same-area
+unit,보건@중::성과 건강,보건@고::성과 건강,prereq,성과 건강,same-area
+unit,보건@중::건강안전과 응급처치,보건@고::건강안전과 응급처치,prereq,건강안전과 응급처치,same-area
+unit,보건@중::건강자원과 건강문화,보건@고::건강자원과 건강문화,prereq,건강자원과 건강문화,same-area
+unit,환경@중::환경과 인간,생태와 환경@고::환경과 인간,prereq,환경과 인간,same-area
+unit,환경@중::환경 체계,생태와 환경@고::환경 체계,prereq,환경 체계,same-area
+unit,환경@중::환경 문제와 쟁점,생태와 환경@고::환경 문제와 쟁점,prereq,환경 문제와 쟁점,same-area
+unit,환경@중::기후위기와 기후행동,생태와 환경@고::기후위기와 기후행동,prereq,기후위기와 기후행동,same-area
+unit,환경@중::지속가능성과 시민 참여,생태와 환경@고::지속가능성과 시민 참여,prereq,지속가능성과 시민 참여,same-area
+standard,[2수01-01],[2수01-02],prereq,,curated
+standard,[2수01-02],[2수01-03],prereq,,curated
+standard,[2수01-01],[2수01-04],prereq,,curated
+standard,[2수01-04],[2수01-05],prereq,,curated
+standard,[2수01-05],[2수01-06],prereq,,curated
+standard,[2수01-02],[2수01-06],prereq,,curated
+standard,[2수01-05],[2수01-07],prereq,,curated
+standard,[2수01-06],[2수01-08],prereq,,curated
+standard,[2수01-07],[2수01-09],prereq,,curated
+standard,[2수01-06],[2수01-10],prereq,,curated
+standard,[2수01-10],[2수01-11],prereq,,curated
+standard,[2수02-01],[2수02-02],prereq,,curated
+standard,[2수03-01],[2수03-02],prereq,,curated
+standard,[2수03-01],[2수03-03],prereq,,curated
+standard,[2수03-03],[2수03-04],prereq,,curated
+standard,[2수03-04],[2수03-05],prereq,,curated
+standard,[2수01-01],[2수03-07],prereq,,curated
+standard,[2수03-07],[2수03-08],prereq,,curated
+standard,[2수03-08],[2수03-09],prereq,,curated
+standard,[2수03-06],[2수03-10],prereq,,curated
+standard,[2수01-01],[2수03-10],prereq,,curated
+standard,[2수03-10],[2수03-11],prereq,,curated
+standard,[2수01-02],[2수03-11],prereq,,curated
+standard,[2수03-10],[2수03-12],prereq,,curated
+standard,[2수03-11],[2수03-13],prereq,,curated
+standard,[2수01-06],[2수03-13],prereq,,curated
+standard,[2수04-01],[2수04-02],prereq,,curated
+standard,[2수04-02],[2수04-03],prereq,,curated
+standard,[2수01-02],[4수01-01],prereq,,curated
+standard,[4수01-01],[4수01-02],prereq,,curated
+standard,[2수01-03],[4수01-02],prereq,,curated
+standard,[2수01-06],[4수01-03],prereq,,curated
+standard,[2수01-02],[4수01-03],prereq,,curated
+standard,[2수01-11],[4수01-04],prereq,,curated
+standard,[4수01-03],[4수01-04],prereq,,curated
+standard,[2수01-11],[4수01-05],prereq,,curated
+standard,[4수01-05],[4수01-06],prereq,,curated
+standard,[4수01-04],[4수01-06],prereq,,curated
+standard,[4수01-06],[4수01-07],prereq,,curated
+standard,[4수01-03],[4수01-08],prereq,,curated
+standard,[4수01-04],[4수01-08],prereq,,curated
+standard,[4수01-07],[4수01-08],prereq,,curated
+standard,[4수01-05],[4수01-09],prereq,,curated
+standard,[4수01-09],[4수01-10],prereq,,curated
+standard,[4수01-10],[4수01-11],prereq,,curated
+standard,[4수01-10],[4수01-12],prereq,,curated
+standard,[4수01-12],[4수01-13],prereq,,curated
+standard,[4수01-01],[4수01-13],prereq,,curated
+standard,[4수01-13],[4수01-14],prereq,,curated
+standard,[4수01-10],[4수01-15],prereq,,curated
+standard,[4수01-13],[4수01-16],prereq,,curated
+standard,[4수01-03],[4수01-16],prereq,,curated
+standard,[2수02-02],[4수02-01],prereq,,curated
+standard,[4수02-01],[4수02-02],prereq,,curated
+standard,[4수01-04],[4수02-02],prereq,,curated
+standard,[2수01-09],[4수02-03],prereq,,curated
+standard,[2수03-04],[4수03-01],prereq,,curated
+standard,[4수03-01],[4수03-02],prereq,,curated
+standard,[4수03-02],[4수03-03],prereq,,curated
+standard,[2수03-04],[4수03-04],prereq,,curated
+standard,[4수03-04],[4수03-05],prereq,,curated
+standard,[2수03-04],[4수03-06],prereq,,curated
+standard,[4수03-06],[4수03-07],prereq,,curated
+standard,[4수03-02],[4수03-08],prereq,,curated
+standard,[2수03-05],[4수03-08],prereq,,curated
+standard,[4수03-02],[4수03-09],prereq,,curated
+standard,[4수03-08],[4수03-09],prereq,,curated
+standard,[4수03-03],[4수03-10],prereq,,curated
+standard,[2수03-05],[4수03-10],prereq,,curated
+standard,[4수03-10],[4수03-11],prereq,,curated
+standard,[4수03-11],[4수03-12],prereq,,curated
+standard,[2수03-09],[4수03-13],prereq,,curated
+standard,[4수03-13],[4수03-14],prereq,,curated
+standard,[4수01-03],[4수03-14],prereq,,curated
+standard,[2수03-11],[4수03-15],prereq,,curated
+standard,[4수03-15],[4수03-16],prereq,,curated
+standard,[2수03-06],[4수03-17],prereq,,curated
+standard,[4수03-17],[4수03-18],prereq,,curated
+standard,[4수03-18],[4수03-19],prereq,,curated
+standard,[4수01-03],[4수03-19],prereq,,curated
+standard,[2수03-06],[4수03-20],prereq,,curated
+standard,[4수03-20],[4수03-21],prereq,,curated
+standard,[4수03-21],[4수03-22],prereq,,curated
+standard,[4수03-21],[4수03-23],prereq,,curated
+standard,[4수01-03],[4수03-23],prereq,,curated
+standard,[4수03-02],[4수03-24],prereq,,curated
+standard,[4수03-24],[4수03-25],prereq,,curated
+standard,[4수03-09],[4수03-25],prereq,,curated
+standard,[4수03-10],[4수03-25],prereq,,curated
+standard,[2수04-03],[4수04-01],prereq,,curated
+standard,[4수04-01],[4수04-02],prereq,,curated
+standard,[4수04-01],[4수04-03],prereq,,curated
+standard,[4수04-02],[4수04-03],prereq,,curated
+standard,[4수01-07],[6수01-01],prereq,,curated
+standard,[4수01-03],[6수01-01],prereq,,curated
+standard,[4수01-02],[6수01-02],prereq,,curated
+standard,[6수01-02],[6수01-03],prereq,,curated
+standard,[4수01-08],[6수01-03],prereq,,curated
+standard,[4수01-07],[6수01-04],prereq,,curated
+standard,[4수01-04],[6수01-05],prereq,,curated
+standard,[6수01-04],[6수01-06],prereq,,curated
+standard,[6수01-05],[6수01-06],prereq,,curated
+standard,[4수01-11],[6수01-06],prereq,,curated
+standard,[6수01-06],[6수01-07],prereq,,curated
+standard,[6수01-06],[6수01-08],prereq,,curated
+standard,[4수01-15],[6수01-08],prereq,,curated
+standard,[4수01-10],[6수01-09],prereq,,curated
+standard,[6수01-06],[6수01-09],prereq,,curated
+standard,[4수01-09],[6수01-10],prereq,,curated
+standard,[4수01-06],[6수01-10],prereq,,curated
+standard,[6수01-09],[6수01-11],prereq,,curated
+standard,[6수01-10],[6수01-11],prereq,,curated
+standard,[4수01-12],[6수01-12],prereq,,curated
+standard,[6수01-06],[6수01-12],prereq,,curated
+standard,[4수01-16],[6수01-13],prereq,,curated
+standard,[4수01-04],[6수01-13],prereq,,curated
+standard,[4수01-13],[6수01-14],prereq,,curated
+standard,[4수01-07],[6수01-14],prereq,,curated
+standard,[6수01-13],[6수01-15],prereq,,curated
+standard,[6수01-14],[6수01-15],prereq,,curated
+standard,[4수02-01],[6수02-01],prereq,,curated
+standard,[4수01-07],[6수02-02],prereq,,curated
+standard,[6수02-02],[6수02-03],prereq,,curated
+standard,[6수01-12],[6수02-03],prereq,,curated
+standard,[6수02-03],[6수02-04],prereq,,curated
+standard,[6수01-09],[6수02-04],prereq,,curated
+standard,[6수02-04],[6수02-05],prereq,,curated
+standard,[4수03-11],[6수03-01],prereq,,curated
+standard,[4수03-04],[6수03-01],prereq,,curated
+standard,[6수03-01],[6수03-02],prereq,,curated
+standard,[4수03-04],[6수03-02],prereq,,curated
+standard,[2수03-01],[6수03-03],prereq,,curated
+standard,[4수03-10],[6수03-03],prereq,,curated
+standard,[6수03-03],[6수03-04],prereq,,curated
+standard,[6수03-03],[6수03-05],prereq,,curated
+standard,[4수03-11],[6수03-05],prereq,,curated
+standard,[6수03-05],[6수03-06],prereq,,curated
+standard,[6수03-04],[6수03-06],prereq,,curated
+standard,[6수03-05],[6수03-07],prereq,,curated
+standard,[4수03-06],[6수03-07],prereq,,curated
+standard,[6수03-07],[6수03-08],prereq,,curated
+standard,[6수03-06],[6수03-08],prereq,,curated
+standard,[2수03-02],[6수03-09],prereq,,curated
+standard,[6수03-09],[6수03-10],prereq,,curated
+standard,[4수03-11],[6수03-11],prereq,,curated
+standard,[4수03-16],[6수03-11],prereq,,curated
+standard,[4수03-16],[6수03-12],prereq,,curated
+standard,[4수01-04],[6수03-12],prereq,,curated
+standard,[6수03-12],[6수03-13],prereq,,curated
+standard,[4수03-10],[6수03-13],prereq,,curated
+standard,[6수03-13],[6수03-14],prereq,,curated
+standard,[4수03-10],[6수03-14],prereq,,curated
+standard,[4수03-06],[6수03-15],prereq,,curated
+standard,[6수01-15],[6수03-15],prereq,,curated
+standard,[6수03-15],[6수03-16],prereq,,curated
+standard,[6수03-14],[6수03-16],prereq,,curated
+standard,[6수01-13],[6수03-16],prereq,,curated
+standard,[6수03-04],[6수03-17],prereq,,curated
+standard,[6수03-13],[6수03-17],prereq,,curated
+standard,[6수03-12],[6수03-18],prereq,,curated
+standard,[6수03-18],[6수03-19],prereq,,curated
+standard,[6수03-03],[6수03-19],prereq,,curated
+standard,[4수01-07],[6수04-01],prereq,,curated
+standard,[4수04-01],[6수04-01],prereq,,curated
+standard,[6수02-03],[6수04-02],prereq,,curated
+standard,[4수04-01],[6수04-02],prereq,,curated
+standard,[6수04-02],[6수04-03],prereq,,curated
+standard,[4수04-03],[6수04-03],prereq,,curated
+standard,[6수04-04],[6수04-05],prereq,,curated
+standard,[4수01-09],[6수04-05],prereq,,curated
+standard,[6수04-05],[6수04-06],prereq,,curated
+standard,[6수01-04],[9수01-01],prereq,,curated
+standard,[6수01-05],[9수01-01],prereq,,curated
+standard,[9수01-01],[9수01-02],prereq,,curated
+standard,[6수01-12],[9수01-03],prereq,,curated
+standard,[9수01-03],[9수01-04],prereq,,curated
+standard,[9수01-04],[9수01-05],prereq,,curated
+standard,[6수01-11],[9수01-05],prereq,,curated
+standard,[6수01-15],[9수01-05],prereq,,curated
+standard,[6수01-01],[9수01-05],prereq,,curated
+standard,[9수01-05],[9수01-06],prereq,,curated
+standard,[6수01-14],[9수01-06],prereq,,curated
+standard,[9수01-05],[9수01-07],prereq,,curated
+standard,[9수01-07],[9수01-08],prereq,,curated
+standard,[9수01-06],[9수01-08],prereq,,curated
+standard,[9수01-08],[9수01-09],prereq,,curated
+standard,[9수01-09],[9수01-10],prereq,,curated
+standard,[9수02-10],[9수01-10],prereq,,curated
+standard,[6수02-01],[9수02-01],prereq,,curated
+standard,[9수01-05],[9수02-01],prereq,,curated
+standard,[9수02-01],[9수02-02],prereq,,curated
+standard,[9수02-01],[9수02-03],prereq,,curated
+standard,[4수02-03],[9수02-03],prereq,,curated
+standard,[9수02-03],[9수02-04],prereq,,curated
+standard,[9수02-02],[9수02-04],prereq,,curated
+standard,[9수01-03],[9수02-05],prereq,,curated
+standard,[4수03-05],[9수02-05],prereq,,curated
+standard,[9수02-05],[9수02-06],prereq,,curated
+standard,[4수04-02],[9수02-06],prereq,,curated
+standard,[9수02-06],[9수02-07],prereq,,curated
+standard,[6수02-01],[9수02-07],prereq,,curated
+standard,[6수02-04],[9수02-07],prereq,,curated
+standard,[9수02-01],[9수02-08],prereq,,curated
+standard,[9수02-02],[9수02-09],prereq,,curated
+standard,[9수02-08],[9수02-10],prereq,,curated
+standard,[9수02-09],[9수02-10],prereq,,curated
+standard,[9수02-03],[9수02-11],prereq,,curated
+standard,[6수01-02],[9수02-11],prereq,,curated
+standard,[9수02-11],[9수02-12],prereq,,curated
+standard,[9수02-04],[9수02-12],prereq,,curated
+standard,[9수02-04],[9수02-13],prereq,,curated
+standard,[9수02-07],[9수02-14],prereq,,curated
+standard,[9수02-14],[9수02-15],prereq,,curated
+standard,[9수02-15],[9수02-16],prereq,,curated
+standard,[9수02-16],[9수02-17],prereq,,curated
+standard,[9수02-13],[9수02-17],prereq,,curated
+standard,[9수02-17],[9수02-18],prereq,,curated
+standard,[9수02-10],[9수02-19],prereq,,curated
+standard,[9수02-19],[9수02-20],prereq,,curated
+standard,[9수01-10],[9수02-20],prereq,,curated
+standard,[9수02-16],[9수02-21],prereq,,curated
+standard,[9수02-19],[9수02-21],prereq,,curated
+standard,[9수02-21],[9수02-22],prereq,,curated
+standard,[4수03-03],[9수03-01],prereq,,curated
+standard,[4수03-02],[9수03-01],prereq,,curated
+standard,[9수03-01],[9수03-02],prereq,,curated
+standard,[9수03-01],[9수03-03],prereq,,curated
+standard,[4수03-07],[9수03-03],prereq,,curated
+standard,[9수03-03],[9수03-04],prereq,,curated
+standard,[6수03-01],[9수03-04],prereq,,curated
+standard,[9수03-02],[9수03-05],prereq,,curated
+standard,[4수03-25],[9수03-05],prereq,,curated
+standard,[6수03-16],[9수03-06],prereq,,curated
+standard,[6수03-07],[9수03-07],prereq,,curated
+standard,[6수03-05],[9수03-07],prereq,,curated
+standard,[9수03-07],[9수03-08],prereq,,curated
+standard,[9수03-06],[9수03-08],prereq,,curated
+standard,[6수03-17],[9수03-08],prereq,,curated
+standard,[6수03-19],[9수03-08],prereq,,curated
+standard,[9수03-04],[9수03-09],prereq,,curated
+standard,[9수03-09],[9수03-10],prereq,,curated
+standard,[9수03-04],[9수03-11],prereq,,curated
+standard,[9수03-02],[9수03-11],prereq,,curated
+standard,[6수03-01],[9수03-12],prereq,,curated
+standard,[6수02-04],[9수03-12],prereq,,curated
+standard,[9수03-12],[9수03-13],prereq,,curated
+standard,[9수03-13],[9수03-14],prereq,,curated
+standard,[9수03-02],[9수03-14],prereq,,curated
+standard,[9수03-13],[9수03-15],prereq,,curated
+standard,[6수03-14],[9수03-15],prereq,,curated
+standard,[9수03-15],[9수03-16],prereq,,curated
+standard,[9수01-10],[9수03-16],prereq,,curated
+standard,[9수03-16],[9수03-17],prereq,,curated
+standard,[9수03-09],[9수03-18],prereq,,curated
+standard,[9수03-15],[9수03-18],prereq,,curated
+standard,[9수03-18],[9수03-19],prereq,,curated
+standard,[9수03-05],[9수03-19],prereq,,curated
+standard,[6수04-01],[9수04-01],prereq,,curated
+standard,[4수04-01],[9수04-02],prereq,,curated
+standard,[4수04-02],[9수04-02],prereq,,curated
+standard,[9수04-02],[9수04-03],prereq,,curated
+standard,[6수02-03],[9수04-03],prereq,,curated
+standard,[9수04-03],[9수04-04],prereq,,curated
+standard,[9수04-01],[9수04-04],prereq,,curated
+standard,[6수04-03],[9수04-04],prereq,,curated
+standard,[6수04-05],[9수04-05],prereq,,curated
+standard,[9수04-05],[9수04-06],prereq,,curated
+standard,[6수04-05],[9수04-06],prereq,,curated
+standard,[6수02-03],[9수04-06],prereq,,curated
+standard,[6수04-01],[9수04-07],prereq,,curated
+standard,[9수01-07],[9수04-07],prereq,,curated
+standard,[9수04-01],[9수04-08],prereq,,curated
+standard,[9수04-02],[9수04-08],prereq,,curated
+standard,[9수02-05],[9수04-09],prereq,,curated
+standard,[9수04-02],[9수04-09],prereq,,curated
+standard,[9수02-10],[10공수1-01-01],prereq,,curated
+standard,[9수02-19],[10공수1-01-01],prereq,,curated
+standard,[10공수1-01-01],[10공수1-01-02],prereq,,curated
+standard,[10공수1-01-02],[10공수1-01-03],prereq,,curated
+standard,[9수02-19],[10공수1-01-03],prereq,,curated
+standard,[9수01-09],[10공수1-02-01],prereq,,curated
+standard,[10공수1-01-01],[10공수1-02-01],prereq,,curated
+standard,[10공수1-02-01],[10공수1-02-02],prereq,,curated
+standard,[9수02-20],[10공수1-02-02],prereq,,curated
+standard,[10공수1-02-02],[10공수1-02-03],prereq,,curated
+standard,[10공수1-02-02],[10공수1-02-04],prereq,,curated
+standard,[9수02-22],[10공수1-02-04],prereq,,curated
+standard,[10공수1-02-04],[10공수1-02-05],prereq,,curated
+standard,[9수02-16],[10공수1-02-05],prereq,,curated
+standard,[10공수1-02-04],[10공수1-02-06],prereq,,curated
+standard,[9수02-22],[10공수1-02-06],prereq,,curated
+standard,[10공수1-01-03],[10공수1-02-07],prereq,,curated
+standard,[10공수1-02-02],[10공수1-02-07],prereq,,curated
+standard,[10공수1-02-02],[10공수1-02-08],prereq,,curated
+standard,[9수02-13],[10공수1-02-08],prereq,,curated
+standard,[10공수1-01-03],[10공수1-02-08],prereq,,curated
+standard,[9수02-12],[10공수1-02-09],prereq,,curated
+standard,[10공수1-02-09],[10공수1-02-10],prereq,,curated
+standard,[9수01-04],[10공수1-02-10],prereq,,curated
+standard,[10공수1-02-04],[10공수1-02-11],prereq,,curated
+standard,[10공수1-02-09],[10공수1-02-11],prereq,,curated
+standard,[9수04-05],[10공수1-03-01],prereq,,curated
+standard,[10공수1-03-01],[10공수1-03-02],prereq,,curated
+standard,[10공수1-03-02],[10공수1-03-03],prereq,,curated
+standard,[9수01-05],[10공수1-04-01],prereq,,curated
+standard,[10공수1-04-01],[10공수1-04-02],prereq,,curated
+standard,[9수02-05],[10공수2-01-01],prereq,,curated
+standard,[9수03-14],[10공수2-01-01],prereq,,curated
+standard,[9수03-15],[10공수2-01-01],prereq,,curated
+standard,[9수02-16],[10공수2-01-02],prereq,,curated
+standard,[10공수2-01-02],[10공수2-01-03],prereq,,curated
+standard,[9수03-15],[10공수2-01-03],prereq,,curated
+standard,[9수03-15],[10공수2-01-04],prereq,,curated
+standard,[10공수2-01-01],[10공수2-01-04],prereq,,curated
+standard,[10공수2-01-04],[10공수2-01-05],prereq,,curated
+standard,[10공수2-01-03],[10공수2-01-05],prereq,,curated
+standard,[10공수1-02-05],[10공수2-01-05],prereq,,curated
+standard,[10공수2-01-04],[10공수2-01-06],prereq,,curated
+standard,[9수02-22],[10공수2-01-06],prereq,,curated
+standard,[10공수2-01-06],[10공수2-01-07],prereq,,curated
+standard,[6수03-02],[10공수2-01-07],prereq,,curated
+standard,[10공수2-02-01],[10공수2-02-02],prereq,,curated
+standard,[10공수2-02-02],[10공수2-02-03],prereq,,curated
+standard,[10공수2-02-03],[10공수2-02-04],prereq,,curated
+standard,[10공수2-02-04],[10공수2-02-05],prereq,,curated
+standard,[10공수2-02-05],[10공수2-02-06],prereq,,curated
+standard,[10공수2-02-05],[10공수2-02-07],prereq,,curated
+standard,[9수01-08],[10공수2-02-07],prereq,,curated
+standard,[10공수2-02-04],[10공수2-02-08],prereq,,curated
+standard,[9수02-19],[10공수2-02-08],prereq,,curated
+standard,[9수02-14],[10공수2-03-01],prereq,,curated
+standard,[10공수2-02-01],[10공수2-03-01],prereq,,curated
+standard,[10공수2-03-01],[10공수2-03-02],prereq,,curated
+standard,[10공수2-03-02],[10공수2-03-03],prereq,,curated
+standard,[10공수2-03-01],[10공수2-03-04],prereq,,curated
+standard,[9수02-07],[10공수2-03-04],prereq,,curated
+standard,[10공수2-01-06],[10공수2-03-04],prereq,,curated
+standard,[10공수1-01-01],[10공수2-03-04],prereq,,curated
+standard,[10공수2-03-03],[10공수2-03-05],prereq,,curated
+standard,[9수01-10],[10공수2-03-05],prereq,,curated
+standard,[10공수2-01-06],[10공수2-03-05],prereq,,curated
+standard,[9수01-07],[12대수01-01],prereq,,curated
+standard,[9수02-08],[12대수01-01],prereq,,curated
+standard,[12대수01-01],[12대수01-02],prereq,,curated
+standard,[12대수01-02],[12대수01-03],prereq,,curated
+standard,[12대수01-03],[12대수01-04],prereq,,curated
+standard,[12대수01-04],[12대수01-05],prereq,,curated
+standard,[12대수01-04],[12대수01-06],prereq,,curated
+standard,[10공수2-03-03],[12대수01-06],prereq,,curated
+standard,[12대수01-06],[12대수01-07],prereq,,curated
+standard,[10공수2-01-06],[12대수01-07],prereq,,curated
+standard,[10공수2-01-07],[12대수01-07],prereq,,curated
+standard,[12대수01-07],[12대수01-08],prereq,,curated
+standard,[10공수1-02-11],[12대수01-08],prereq,,curated
+standard,[9수03-16],[12대수02-01],prereq,,curated
+standard,[9수03-06],[12대수02-01],prereq,,curated
+standard,[12대수02-01],[12대수02-02],prereq,,curated
+standard,[10공수2-01-06],[12대수02-02],prereq,,curated
+standard,[10공수2-03-01],[12대수02-02],prereq,,curated
+standard,[12대수02-02],[12대수02-03],prereq,,curated
+standard,[9수03-17],[12대수02-03],prereq,,curated
+standard,[9수03-19],[12대수02-03],prereq,,curated
+standard,[4수02-01],[12대수03-01],prereq,,curated
+standard,[10공수2-03-01],[12대수03-01],prereq,,curated
+standard,[12대수03-01],[12대수03-02],prereq,,curated
+standard,[12대수03-01],[12대수03-03],prereq,,curated
+standard,[12대수01-03],[12대수03-03],prereq,,curated
+standard,[12대수03-02],[12대수03-04],prereq,,curated
+standard,[12대수03-03],[12대수03-04],prereq,,curated
+standard,[12대수03-04],[12대수03-05],prereq,,curated
+standard,[12대수03-02],[12대수03-06],prereq,,curated
+standard,[12대수03-03],[12대수03-06],prereq,,curated
+standard,[12대수03-06],[12대수03-07],prereq,,curated
+standard,[10공수2-02-04],[12대수03-07],prereq,,curated
+standard,[10공수2-03-01],[12미적Ⅰ-01-01],prereq,,curated
+standard,[10공수2-03-04],[12미적Ⅰ-01-01],prereq,,curated
+standard,[12미적Ⅰ-01-01],[12미적Ⅰ-01-02],prereq,,curated
+standard,[10공수1-01-03],[12미적Ⅰ-01-02],prereq,,curated
+standard,[12미적Ⅰ-01-02],[12미적Ⅰ-01-03],prereq,,curated
+standard,[12미적Ⅰ-01-03],[12미적Ⅰ-01-04],prereq,,curated
+standard,[12미적Ⅰ-01-02],[12미적Ⅰ-02-01],prereq,,curated
+standard,[9수02-16],[12미적Ⅰ-02-01],prereq,,curated
+standard,[12미적Ⅰ-02-01],[12미적Ⅰ-02-02],prereq,,curated
+standard,[12미적Ⅰ-01-03],[12미적Ⅰ-02-02],prereq,,curated
+standard,[12미적Ⅰ-02-01],[12미적Ⅰ-02-03],prereq,,curated
+standard,[10공수1-01-01],[12미적Ⅰ-02-03],prereq,,curated
+standard,[12미적Ⅰ-02-03],[12미적Ⅰ-02-04],prereq,,curated
+standard,[12미적Ⅰ-02-04],[12미적Ⅰ-02-05],prereq,,curated
+standard,[10공수2-01-02],[12미적Ⅰ-02-05],prereq,,curated
+standard,[12미적Ⅰ-02-02],[12미적Ⅰ-02-06],prereq,,curated
+standard,[12미적Ⅰ-01-04],[12미적Ⅰ-02-06],prereq,,curated
+standard,[12미적Ⅰ-02-06],[12미적Ⅰ-02-07],prereq,,curated
+standard,[12미적Ⅰ-02-04],[12미적Ⅰ-02-07],prereq,,curated
+standard,[10공수1-02-11],[12미적Ⅰ-02-07],prereq,,curated
+standard,[12미적Ⅰ-02-07],[12미적Ⅰ-02-08],prereq,,curated
+standard,[12미적Ⅰ-02-08],[12미적Ⅰ-02-09],prereq,,curated
+standard,[10공수1-02-05],[12미적Ⅰ-02-09],prereq,,curated
+standard,[12미적Ⅰ-02-04],[12미적Ⅰ-02-10],prereq,,curated
+standard,[12미적Ⅰ-02-04],[12미적Ⅰ-03-01],prereq,,curated
+standard,[12미적Ⅰ-03-01],[12미적Ⅰ-03-02],prereq,,curated
+standard,[12미적Ⅰ-03-01],[12미적Ⅰ-03-03],prereq,,curated
+standard,[12미적Ⅰ-01-04],[12미적Ⅰ-03-03],prereq,,curated
+standard,[12미적Ⅰ-03-03],[12미적Ⅰ-03-04],prereq,,curated
+standard,[12미적Ⅰ-03-02],[12미적Ⅰ-03-04],prereq,,curated
+standard,[12미적Ⅰ-03-04],[12미적Ⅰ-03-05],prereq,,curated
+standard,[10공수1-02-07],[12미적Ⅰ-03-05],prereq,,curated
+standard,[12미적Ⅰ-03-04],[12미적Ⅰ-03-06],prereq,,curated
+standard,[12미적Ⅰ-02-10],[12미적Ⅰ-03-06],prereq,,curated
+standard,[10공수1-03-02],[12확통01-01],prereq,,curated
+standard,[10공수1-03-03],[12확통01-02],prereq,,curated
+standard,[10공수1-03-03],[12확통01-03],prereq,,curated
+standard,[10공수1-01-01],[12확통01-03],prereq,,curated
+standard,[9수04-06],[12확통02-01],prereq,,curated
+standard,[10공수1-03-03],[12확통02-01],prereq,,curated
+standard,[10공수2-02-03],[12확통02-01],prereq,,curated
+standard,[12확통02-01],[12확통02-02],prereq,,curated
+standard,[10공수2-02-03],[12확통02-02],prereq,,curated
+standard,[12확통02-02],[12확통02-03],prereq,,curated
+standard,[12확통02-01],[12확통02-04],prereq,,curated
+standard,[12확통02-04],[12확통02-05],prereq,,curated
+standard,[12확통02-04],[12확통02-06],prereq,,curated
+standard,[12확통02-01],[12확통03-01],prereq,,curated
+standard,[10공수2-03-01],[12확통03-01],prereq,,curated
+standard,[12확통03-01],[12확통03-02],prereq,,curated
+standard,[9수04-07],[12확통03-02],prereq,,curated
+standard,[12확통03-02],[12확통03-03],prereq,,curated
+standard,[12확통01-03],[12확통03-03],prereq,,curated
+standard,[12확통02-05],[12확통03-03],prereq,,curated
+standard,[12확통03-03],[12확통03-04],prereq,,curated
+standard,[9수04-04],[12확통03-05],prereq,,curated
+standard,[12확통03-05],[12확통03-06],prereq,,curated
+standard,[12확통03-04],[12확통03-06],prereq,,curated
+standard,[12확통03-06],[12확통03-07],prereq,,curated
+standard,[10공수2-01-04],[12기하01-01],prereq,,curated
+standard,[9수02-22],[12기하01-01],prereq,,curated
+standard,[10공수2-01-03],[12기하01-01],prereq,,curated
+standard,[10공수2-01-04],[12기하01-02],prereq,,curated
+standard,[12기하01-02],[12기하01-03],prereq,,curated
+standard,[12기하01-01],[12기하01-04],prereq,,curated
+standard,[12기하01-02],[12기하01-04],prereq,,curated
+standard,[12기하01-03],[12기하01-04],prereq,,curated
+standard,[10공수1-02-02],[12기하01-04],prereq,,curated
+standard,[9수03-01],[12기하02-01],prereq,,curated
+standard,[9수03-07],[12기하02-01],prereq,,curated
+standard,[12기하02-01],[12기하02-02],prereq,,curated
+standard,[9수03-15],[12기하02-02],prereq,,curated
+standard,[12기하02-02],[12기하02-03],prereq,,curated
+standard,[9수03-16],[12기하02-03],prereq,,curated
+standard,[10공수2-01-01],[12기하02-04],prereq,,curated
+standard,[9수03-15],[12기하02-04],prereq,,curated
+standard,[12기하02-04],[12기하02-05],prereq,,curated
+standard,[10공수2-01-04],[12기하02-05],prereq,,curated
+standard,[10공수2-01-01],[12기하03-01],prereq,,curated
+standard,[12기하03-01],[12기하03-02],prereq,,curated
+standard,[10공수2-01-01],[12기하03-02],prereq,,curated
+standard,[12기하03-02],[12기하03-03],prereq,,curated
+standard,[9수03-16],[12기하03-03],prereq,,curated
+standard,[12기하03-02],[12기하03-04],prereq,,curated
+standard,[10공수2-01-02],[12기하03-04],prereq,,curated
+standard,[12기하03-03],[12기하03-05],prereq,,curated
+standard,[12기하03-04],[12기하03-05],prereq,,curated
+standard,[12기하02-05],[12기하03-05],prereq,,curated
+standard,[12대수03-01],[12미적Ⅱ-01-01],prereq,,curated
+standard,[12미적Ⅰ-01-01],[12미적Ⅱ-01-01],prereq,,curated
+standard,[12미적Ⅱ-01-01],[12미적Ⅱ-01-02],prereq,,curated
+standard,[12미적Ⅱ-01-02],[12미적Ⅱ-01-03],prereq,,curated
+standard,[12대수03-03],[12미적Ⅱ-01-03],prereq,,curated
+standard,[12미적Ⅱ-01-02],[12미적Ⅱ-01-04],prereq,,curated
+standard,[12대수03-05],[12미적Ⅱ-01-04],prereq,,curated
+standard,[12미적Ⅱ-01-04],[12미적Ⅱ-01-05],prereq,,curated
+standard,[12미적Ⅱ-01-03],[12미적Ⅱ-01-05],prereq,,curated
+standard,[12대수01-07],[12미적Ⅱ-02-01],prereq,,curated
+standard,[12미적Ⅰ-02-04],[12미적Ⅱ-02-01],prereq,,curated
+standard,[12대수02-02],[12미적Ⅱ-02-02],prereq,,curated
+standard,[9수03-16],[12미적Ⅱ-02-02],prereq,,curated
+standard,[12미적Ⅱ-02-02],[12미적Ⅱ-02-03],prereq,,curated
+standard,[12미적Ⅰ-02-04],[12미적Ⅱ-02-03],prereq,,curated
+standard,[12미적Ⅰ-01-02],[12미적Ⅱ-02-03],prereq,,curated
+standard,[12미적Ⅰ-02-04],[12미적Ⅱ-02-04],prereq,,curated
+standard,[12미적Ⅱ-02-04],[12미적Ⅱ-02-05],prereq,,curated
+standard,[10공수2-03-02],[12미적Ⅱ-02-05],prereq,,curated
+standard,[12미적Ⅱ-02-05],[12미적Ⅱ-02-06],prereq,,curated
+standard,[12미적Ⅱ-02-05],[12미적Ⅱ-02-07],prereq,,curated
+standard,[10공수2-03-03],[12미적Ⅱ-02-07],prereq,,curated
+standard,[12미적Ⅱ-02-06],[12미적Ⅱ-02-08],prereq,,curated
+standard,[12미적Ⅱ-02-07],[12미적Ⅱ-02-08],prereq,,curated
+standard,[12미적Ⅰ-02-05],[12미적Ⅱ-02-08],prereq,,curated
+standard,[12미적Ⅱ-02-05],[12미적Ⅱ-02-09],prereq,,curated
+standard,[12미적Ⅰ-02-08],[12미적Ⅱ-02-09],prereq,,curated
+standard,[12미적Ⅱ-02-01],[12미적Ⅱ-02-09],prereq,,curated
+standard,[12미적Ⅱ-02-03],[12미적Ⅱ-02-09],prereq,,curated
+standard,[12미적Ⅱ-02-09],[12미적Ⅱ-02-10],prereq,,curated
+standard,[12미적Ⅰ-02-09],[12미적Ⅱ-02-10],prereq,,curated
+standard,[12미적Ⅱ-02-06],[12미적Ⅱ-02-11],prereq,,curated
+standard,[12미적Ⅰ-02-10],[12미적Ⅱ-02-11],prereq,,curated
+standard,[12미적Ⅰ-03-04],[12미적Ⅱ-03-01],prereq,,curated
+standard,[12미적Ⅱ-02-01],[12미적Ⅱ-03-01],prereq,,curated
+standard,[12미적Ⅱ-02-03],[12미적Ⅱ-03-01],prereq,,curated
+standard,[12미적Ⅱ-03-01],[12미적Ⅱ-03-02],prereq,,curated
+standard,[12미적Ⅱ-02-05],[12미적Ⅱ-03-02],prereq,,curated
+standard,[12미적Ⅱ-03-01],[12미적Ⅱ-03-03],prereq,,curated
+standard,[12미적Ⅰ-02-04],[12미적Ⅱ-03-03],prereq,,curated
+standard,[12미적Ⅱ-01-04],[12미적Ⅱ-03-04],prereq,,curated
+standard,[12미적Ⅰ-03-03],[12미적Ⅱ-03-04],prereq,,curated
+standard,[12대수03-04],[12미적Ⅱ-03-04],prereq,,curated
+standard,[12미적Ⅱ-03-02],[12미적Ⅱ-03-05],prereq,,curated
+standard,[12미적Ⅱ-03-03],[12미적Ⅱ-03-05],prereq,,curated
+standard,[12미적Ⅰ-03-05],[12미적Ⅱ-03-05],prereq,,curated
+standard,[12미적Ⅱ-03-04],[12미적Ⅱ-03-06],prereq,,curated
+standard,[12미적Ⅱ-03-05],[12미적Ⅱ-03-06],prereq,,curated
+standard,[12미적Ⅱ-03-01],[12미적Ⅱ-03-07],prereq,,curated
+standard,[12미적Ⅰ-03-06],[12미적Ⅱ-03-07],prereq,,curated
+standard,[12미적Ⅱ-02-11],[12미적Ⅱ-03-07],prereq,,curated
