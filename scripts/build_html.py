@@ -563,14 +563,14 @@ def main():
         for u in unit_ids:
             sub_ids.add(U[u]["subject_id"])
         extra = {x for s in mine for x in s["leads_to_exam"]} - sub_ids
-        sub_list = sorted((S[x] for x in sub_ids), key=lambda s: (s["domain"] != did, s["stage_order"], order[s["id"]]))
+        sub_list = sorted((S[x] for x in sub_ids), key=lambda s: (s["domain"] != did, s["stage_order"], order[s["id"]], s["id"]))
         data = {
             "domain": {"id": did, "name": d["name"], "suneung": d["suneung"]},
             "dnames": dnames, "pages": pages, "blob": REPO_BLOB,
             "subjects": [subj_out(s, s["domain"] == did) | ({} if s["domain"] == did else {"pre": [], "next": [], "units": []})
                          for s in sub_list]
                         + [subj_out(S[x], False) | {"pre": [], "next": [], "units": [], "x": 1} for x in sorted(extra)],
-            "units": [unit_out(U[u], u in my_units) for u in sorted(unit_ids, key=lambda x: (order[U[x]["subject_id"]], U[x]["index"]))],
+            "units": [unit_out(U[u], u in my_units) for u in sorted(unit_ids, key=lambda x: (order[U[x]["subject_id"]], U[x]["index"], x))],
             "standards": [{"k": s["key"], "c": s["code"], "u": s["unit_id"], "t": s["content"], "ord": s["order"],
                            "pre": s["prerequisites"], "dep": s["dependents"], "g": s["typical_grade"]}
                           for s in stds if s["subject_id"] in mine_ids],
