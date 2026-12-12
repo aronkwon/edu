@@ -17,6 +17,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import curriculum_config as cfg  # noqa: E402
+import detail_config as dcfg  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_COMMIT = "817c725d96c68eb8afa33d6ac295b0eb3b7fb3f0"
@@ -335,6 +336,15 @@ def build_relations(subjects, units, standards, errors, warnings):
     return subj_edges, unit_edges, std_edges
 
 
+def track_units(subjects, units, track):
+    order = {sid: i for d in cfg.SUBJECTS for i, sid in enumerate(cfg.SUBJECTS[d])}
+    dom_rank = {d: i for i, d in enumerate(DOMAIN_ORDER)}
+    lst = [uid for uid, u in units.items() if track in u["tracks"]]
+    return sorted(lst, key=lambda uid: (subjects[units[uid]["subject_id"]]["stage_order"],
+                                        dom_rank[subjects[units[uid]["subject_id"]]["domain"]],
+                                        order[units[uid]["subject_id"]], units[uid]["index"]))
+
+
 def find_cycle(nodes, edges):
     g = collections.defaultdict(list)
     for a, b in edges:
@@ -440,6 +450,35 @@ def derive(subjects, units, standards, subj_edges, unit_edges, std_edges):
             s["file"] = f"curriculum/{DOMAIN[dom]['folder']}/{i:02d}_{s['stage']}_{safe_file(s['name'])}.md"
             s["order_in_domain"] = i
 
+    # 세부 분류(영역 아래 한 단계)와 핵심 내용
+    valid = {f"{d}/{t}" for d, lst in dcfg.TRACKS.items() for t, _ in lst}
+    errs = []
+    for uid, u in units.items():
+        sub = subjects[u["subject_id"]]
+        u["tracks"] = dcfg.tracks_for(u, sub)
+        for t in u["tracks"]:
+            if t not in valid:
+                errs.append(f"정의되지 않은 세부 분류 {t} ({uid})")
+        u["summary"] = dcfg.SUMMARY.get(uid, "")
+    for k in dcfg.SUMMARY:
+        if k not in units:
+            errs.append(f"핵심 내용의 단원 없음: {k}")
+    for k in dcfg.SUBJECT_SUMMARY:
+        if k not in subjects:
+            errs.append(f"과목 핵심 내용의 과목 없음: {k}")
+    for sid, s in subjects.items():
+        s["summary"] = dcfg.SUBJECT_SUMMARY.get(sid, "")
+    if errs:
+        print("\n".join("ERROR " + e for e in errs))
+        sys.exit(1)
+    for sid, s in subjects.items():
+        seen = []
+        for uid in s["units"]:
+            for t in units[uid]["tracks"]:
+                if t.startswith(s["domain"] + "/") and t.split("/", 1)[1] not in seen:
+                    seen.append(t.split("/", 1)[1])
+        s["tracks"] = seen
+
     for e in subj_edges:
         subjects[e["from"]].setdefault("next", []).append((e["to"], e["type"]))
         subjects[e["to"]].setdefault("prev", []).append((e["from"], e["type"]))
@@ -512,6 +551,10 @@ def render_subject(subjects, units, std_by_key, sid, out=None):
     L.append(f"| 2028 수능 | {BADGE[s['suneung_2028']]} |")
     if s["leads_to_exam"] and s["suneung_2028"] != "출제":
         L.append(f"| 이어지는 수능 출제과목 | " + ", ".join(subj_link(subjects, x, f) for x in s["leads_to_exam"]) + " |")
+    if s.get("summary"):
+        L.append(f"| 과목 핵심 내용 | {esc(s['summary'])} |")
+    if s.get("tracks"):
+        L.append(f"| 세부 분류 | {', '.join(s['tracks'])} |")
     L.append(f"| 참고 이수 시기 | {s['typical_grade']} |")
     L.append(f"| 근거 문서 | {s['source_doc']} |")
     L.append("")
@@ -525,16 +568,21 @@ def render_subject(subjects, units, std_by_key, sid, out=None):
             L.append("- **뒤 과목**: " + ", ".join(f"{subj_link(subjects, x, f)}" + (f" _({TYPE_LABEL[t]})_" if t != "prereq" else "") for x, t in nxt))
         L.append("")
     L.append("## 단원(영역) 목차\n")
-    L.append("| # | 단원(영역) | 성취기준 | 계통 |\n|---|---|---|---|")
+    L.append("| # | 단원(영역) | 핵심 내용 | 성취기준 |\n|---|---|---|---|")
     for uid in s["units"]:
         u = units[uid]
-        L.append(f"| {u['index']:02d} | [{u['name']}](#{u['anchor']}) | {len(u['standards'])} | {', '.join(u['strands'])} |")
+        L.append(f"| {u['index']:02d} | [{u['name']}](#{u['anchor']}) | {esc(u['summary'])} | {len(u['standards'])} |")
     L.append("")
     show_std_rel = s["domain"] == "MATH"
     for uid in s["units"]:
         u = units[uid]
         L.append(f"<a id=\"{u['anchor']}\"></a>\n")
         L.append(f"## {u['index']:02d}. {u['name']}\n")
+        L.append("- **세부 분류**: " + ", ".join(
+            (t.split("/", 1)[1] if t.startswith(s["domain"] + "/") else f"{t.split('/', 1)[1]} ({DOMAIN[t.split('/')[0]]['name']})")
+            for t in u["tracks"]))
+        if u["summary"]:
+            L.append(f"- **핵심 내용**: {esc(u['summary'])}")
         if u["strands"]:
             L.append(f"- **계통**: {', '.join(u['strands'])}")
         pv = [p for p in u.get("prev", [])]
@@ -669,12 +717,32 @@ def render_domain_readme(subjects, units, unit_edges, subj_edges, dom, stats):
     n_std = sum(len(subjects[x]["standards"]) for x in ids)
     L.append(f"과목 {len(ids)}개 · 단원(영역) {sum(len(subjects[x]['units']) for x in ids)}개 · 성취기준 {n_std}개\n")
     L.append("## 과목 목록\n")
-    L.append("| 학교급·구분 | 과목 | 2028 수능 | 참고 이수 시기 | 단원 | 성취기준 |\n|---|---|---|---|---|---|")
+    L.append("| 학교급·구분 | 과목 | 2028 수능 | 핵심 내용 | 단원 | 성취기준 |\n|---|---|---|---|---|---|")
     for sid in ids:
         s = subjects[sid]
+        brief = s["summary"] or ", ".join(units[u]["name"] for u in s["units"] if units[u]["name"] != s["name"])
+        if not brief and len(s["units"]) == 1:
+            brief = units[s["units"][0]]["summary"]
         L.append(f"| {s['stage'].replace('_', ' ')} | [{s['name']}]({rel(f, s['file'])}) | {BADGE[s['suneung_2028']]} | "
-                 f"{s['typical_grade']} | {len(s['units'])} | {len(s['standards'])} |")
+                 f"{esc(brief)} | {len(s['units'])} | {len(s['standards'])} |")
     L.append("")
+    L.append("## 세부 분류별 학년 흐름\n")
+    L.append("영역을 한 단계 더 나눈 세부 분류마다, 학년 단계가 올라가며 어떤 단원에서 무엇을 배우는지 순서대로 보여 줍니다. "
+             "'핵심 내용'은 이름이 같은 단원(예: 국어 '읽기')이 학년마다 어떻게 달라지는지 성취기준을 바탕으로 요약한 것입니다. "
+             "_(다른 영역)_ 표시는 다른 영역 과목의 단원이 이 세부 분류로 이어지는 경우입니다.\n")
+    for t, desc in dcfg.TRACKS[dom]:
+        tu = track_units(subjects, units, f"{dom}/{t}")
+        L.append(f"### {t}\n")
+        L.append(f"{desc}\n")
+        L.append("| 학년 단계 | 과목 · 단원 | 핵심 내용 | 성취기준 |\n|---|---|---|---|")
+        for uid in tu:
+            u = units[uid]
+            sub = subjects[u["subject_id"]]
+            other = "" if sub["domain"] == dom else " _(다른 영역)_"
+            badge = " 🎯" if sub["suneung_2028"] == "출제" and sub["domain"] == dom else ""
+            L.append(f"| {sub['stage'].replace('_', ' ')} | {unit_link(subjects, units, uid, f)}{badge}{other} | "
+                     f"{esc(u['summary'])} | {len(u['standards'])} |")
+        L.append("")
     L.append("## 과목 계통도\n")
     L.append("노란색 = 2028 수능 출제, 파란색 = 출제 과목으로 이어지는 기반 과목, 회색 = 심화·확장, 점선 상자 = 다른 영역 과목. "
              "실선 = 선수, 점선 화살표 = 대체 경로, 점선 = 교과 간 연계.\n")
@@ -768,6 +836,8 @@ def main():
     for d in DOMAIN_ORDER:
         ids = cfg.SUBJECTS[d]
         domains_out.append({**DOMAIN[d], "suneung_2028_subjects": cfg.SUNEUNG_2028.get(d, []),
+                            "tracks": [{"name": t, "desc": desc, "units": track_units(subjects, units, f"{d}/{t}")}
+                                       for t, desc in dcfg.TRACKS[d]],
                             "subjects": ids, "n_units": sum(len(subjects[x]["units"]) for x in ids),
                             "n_standards": sum(len(subjects[x]["standards"]) for x in ids)})
     (out / "data/domains.json").write_text(json.dumps(domains_out, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -778,7 +848,7 @@ def main():
             s = subjects[sid]
             subj_out.append({k: s[k] for k in ("id", "name", "domain", "subject_group", "level", "category",
                                                "category_source", "stage", "stage_order", "typical_grade",
-                                               "suneung_2028", "leads_to_exam", "file", "source_doc")}
+                                               "suneung_2028", "leads_to_exam", "tracks", "summary", "file", "source_doc")}
                             | {"prerequisites": [{"id": x, "type": t} for x, t in s.get("prev", [])],
                                "next": [{"id": x, "type": t} for x, t in s.get("next", [])],
                                "units": s["units"], "n_standards": len(s["standards"])})
@@ -790,7 +860,7 @@ def main():
             for uid in subjects[sid]["units"]:
                 u = units[uid]
                 units_out.append({"id": uid, "subject_id": sid, "domain": u["domain"], "name": u["name"],
-                                  "index": u["index"], "strands": u["strands"],
+                                  "index": u["index"], "tracks": u["tracks"], "summary": u["summary"], "strands": u["strands"],
                                   "prerequisites": u.get("prev", []), "next": u.get("next", []),
                                   "standards": u["standards"], "application_notes": u["application_notes"]})
     (out / "data/units.json").write_text(json.dumps(units_out, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -946,6 +1016,13 @@ def render_root_readme(out, subjects, stats, _):
     L.append("\n보는 방법: 저장소를 내려받아 `site/index.html`을 브라우저로 여세요(인터넷이 연결되어 있으면 IBM Plex Sans KR 글꼴을 불러옵니다). "
              "GitHub 화면에서는 HTML 소스만 보입니다. 저장소를 공개로 바꾸고 Settings → Pages에서 `main` 브랜치의 `/ (root)`를 선택하면 "
              "`https://aronkwon.github.io/edu/site/`에서 바로 볼 수 있습니다. HTML은 `build.py`가 `data/`에서 함께 다시 만듭니다.\n")
+    L.append("## 영역별 세부 분류\n")
+    L.append("각 영역을 한 단계 더 나눈 분류입니다. 영역 문서의 '세부 분류별 학년 흐름'에서 세부 분류마다 학년 단계별 단원과 핵심 내용을 볼 수 있습니다.\n")
+    L.append("| 영역 | 세부 분류 |\n|---|---|")
+    for d in DOMAIN_ORDER:
+        D = DOMAIN[d]
+        L.append(f"| [{D['name']}](curriculum/{D['folder']}/README.md) | " + ", ".join(t for t, _ in dcfg.TRACKS[d]) + " |")
+    L.append("")
     L.append("## 2028학년도 수능 영역과 출제 과목\n")
     L.append("| 영역 | 출제 과목 (2022 개정 교육과정) | 문항·시간 | 평가 |\n|---|---|---|---|")
     L.append("| 국어 | 화법과 언어, 독서와 작문, 문학 (선택과목 없이 공통 응시) | 45문항 · 80분 | 상대평가 |")
@@ -976,6 +1053,7 @@ def render_root_readme(out, subjects, stats, _):
     L.append("├── templates/                    ← 학습 콘텐츠 템플릿")
     L.append("└── scripts/")
     L.append("    ├── curriculum_config.py      ← 분류·관계를 사람이 관리하는 설정 파일")
+    L.append("    ├── detail_config.py          ← 세부 분류·단원별 핵심 내용 설정 파일")
     L.append("    ├── build.py                  ← 원천 데이터 + 설정 → curriculum/, data/, docs/04 생성")
     L.append("    ├── build_html.py             ← data/ → site/*.html (노선도)")
     L.append("    ├── validate.py               ← 참조 무결성·순환 검사")
@@ -991,7 +1069,7 @@ def render_root_readme(out, subjects, stats, _):
     L.append("")
     L.append("관계는 **학습 순서를 정하기 위한 설계안**입니다. 교육부 문서가 성취기준 사이의 선수 관계를 명시하지 않으므로, "
              "단원·성취기준 수준의 관계는 이 저장소의 판단이며 검토·수정 대상입니다. "
-             "수정은 `scripts/curriculum_config.py`만 고친 뒤 `python3 scripts/build.py`를 다시 실행하면 됩니다.\n")
+             "수정은 `scripts/curriculum_config.py`(세부 분류·핵심 내용은 `scripts/detail_config.py`)만 고친 뒤 `python3 scripts/build.py`를 다시 실행하면 됩니다.\n")
     L.append("## 데이터 사용 예\n")
     L.append("```python\nimport json\nstd = {s['key']: s for s in json.load(open('data/standards.json', encoding='utf-8'))}\n"
              "# 미적분Ⅰ '접선의 방정식' 성취기준의 선수 성취기준을 거슬러 올라가기\n"
@@ -1094,6 +1172,19 @@ def render_design_doc(out, subjects, units, subj_edges, unit_edges, std_edges, r
     L.append("| ➕ 심화·확장(비출제) | 수능 영역에 속하지만 출제 과목 뒤에 오거나 옆에 있는 선택 과목 (예: 기하, 미적분Ⅱ, 물리학) |")
     L.append("| · 수능 외 | 수능 영역이 없는 교과 |")
     L.append("")
+    L.append("## 2-1. 세부 분류 (영역 아래 한 단계)\n")
+    L.append("각 영역을 다시 나눈 분류입니다. 단원 하나는 여러 세부 분류에 속할 수 있고(예: 통합과학 '시스템과 상호작용' → 물리·지구과학·생명과학), "
+             "다른 영역의 세부 분류에 함께 속하기도 합니다(예: 초등 사회 '유적과 유물로 살펴본 옛 사람들의 생활' → 사회탐구 '역사', 한국사 '전근대 한국사'). "
+             "규칙은 `scripts/detail_config.py`의 `TRACKS`, `tracks_for()`에 있습니다.\n")
+    L.append("| 영역 | 세부 분류 | 기준 |\n|---|---|---|")
+    basis = {"BASE": "통합교과 과목", "KOR": "국어과 교육과정의 6개 영역", "MATH": "수학과 교육과정의 4개 영역 + 탐구·활용",
+             "ENG": "영어과 교육과정의 이해·표현 영역", "KHIS": "시대", "SOC": "사회과 내용 계열(지리·일반사회·윤리·역사)",
+             "SCI": "과학 내용 계열(물리·화학·생명과학·지구과학)", "VOC": "과목 1개", "FL": "언어", "ETC": "교과"}
+    for d in DOMAIN_ORDER:
+        L.append(f"| {DOMAIN[d]['name']} | " + ", ".join(t for t, _ in dcfg.TRACKS[d]) + f" | {basis[d]} |")
+    n_sum = sum(1 for u in units.values() if u["summary"])
+    L.append(f"\n**핵심 내용**: 학년 단계가 달라도 이름이 같은 단원(예: 국어 '읽기', 수학 '수와 연산', 영어 '이해') {n_sum}개에, "
+             "그 단계의 성취기준에서 달라지는 내용을 뽑아 짧게 적었습니다(`SUMMARY`). 이름만으로 내용이 드러나는 단원(예: 과학 '힘과 우리 생활')은 비워 두었습니다.\n")
     L.append("## 3. 식별자(ID) 규칙\n")
     L.append("| 대상 | 형식 | 예 |\n|---|---|---|")
     L.append("| 과목 | `과목명@학교급` (학교급: 초1-2·초3-4·초5-6·중·고) | `수학@중`, `미적분Ⅰ@고` |")

@@ -17,6 +17,10 @@
    "한국사1@고",
    "한국사2@고"
   ],
+  "tracks": [
+   "바른 생활"
+  ],
+  "summary": "",
   "file": "curriculum/00_기초_통합교과/01_초1-2_바른_생활.md",
   "source_doc": "[별책2] 초등학교 교육과정",
   "prerequisites": [],
@@ -58,6 +62,10 @@
    "한국사1@고",
    "한국사2@고"
   ],
+  "tracks": [
+   "슬기로운 생활"
+  ],
+  "summary": "",
   "file": "curriculum/00_기초_통합교과/02_초1-2_슬기로운_생활.md",
   "source_doc": "[별책2] 초등학교 교육과정",
   "prerequisites": [],
@@ -92,6 +100,10 @@
   "typical_grade": "초1-2",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "즐거운 생활"
+  ],
+  "summary": "",
   "file": "curriculum/00_기초_통합교과/03_초1-2_즐거운_생활.md",
   "source_doc": "[별책2] 초등학교 교육과정",
   "prerequisites": [],
@@ -134,6 +146,15 @@
    "문학@고",
    "화법과 언어@고"
   ],
+  "tracks": [
+   "듣기·말하기",
+   "읽기",
+   "쓰기",
+   "문법",
+   "문학",
+   "매체"
+  ],
+  "summary": "한글 익히기, 소리 내어 읽기, 겪은 일 쓰기, 말놀이",
   "file": "curriculum/01_국어/01_초1-2_국어.md",
   "source_doc": "[별책2] 초등학교 교육과정",
   "prerequisites": [],
@@ -170,6 +191,15 @@
    "문학@고",
    "화법과 언어@고"
   ],
+  "tracks": [
+   "듣기·말하기",
+   "읽기",
+   "쓰기",
+   "문법",
+   "문학",
+   "매체"
+  ],
+  "summary": "문단의 중심 생각, 사실과 의견, 의견 글, 토의, 국어사전",
   "file": "curriculum/01_국어/02_초3-4_국어.md",
   "source_doc": "[별책2] 초등학교 교육과정",
   "prerequisites": [
@@ -211,6 +241,15 @@
    "문학@고",
    "화법과 언어@고"
   ],
+  "tracks": [
+   "듣기·말하기",
+   "읽기",
+   "쓰기",
+   "문법",
+   "문학",
+   "매체"
+  ],
+  "summary": "글 구조와 요약, 근거 평가, 주장하는 글, 면담·토론, 문장 성분",
   "file": "curriculum/01_국어/03_초5-6_국어.md",
   "source_doc": "[별책2] 초등학교 교육과정",
   "prerequisites": [
@@ -252,6 +291,15 @@
    "문학@고",
    "화법과 언어@고"
   ],
+  "tracks": [
+   "듣기·말하기",
+   "읽기",
+   "쓰기",
+   "문법",
+   "문학",
+   "매체"
+  ],
+  "summary": "관점 추론, 설득·논증, 주제 통합적 읽기, 품사·문장, 운율·비유·상징",
   "file": "curriculum/01_국어/04_중1-3_국어.md",
   "source_doc": "[별책5] 국어과 교육과정",
   "prerequisites": [
@@ -293,6 +341,15 @@
    "문학@고",
    "화법과 언어@고"
   ],
+  "tracks": [
+   "듣기·말하기",
+   "읽기",
+   "쓰기",
+   "문법",
+   "문학",
+   "매체"
+  ],
+  "summary": "",
   "file": "curriculum/01_국어/05_고1_공통_공통국어1.md",
   "source_doc": "[별책5] 국어과 교육과정",
   "prerequisites": [
@@ -334,6 +391,15 @@
    "문학@고",
    "화법과 언어@고"
   ],
+  "tracks": [
+   "듣기·말하기",
+   "읽기",
+   "쓰기",
+   "문법",
+   "문학",
+   "매체"
+  ],
+  "summary": "",
   "file": "curriculum/01_국어/06_고1_공통_공통국어2.md",
   "source_doc": "[별책5] 국어과 교육과정",
   "prerequisites": [
@@ -383,6 +449,11 @@
   "typical_grade": "고2~3",
   "suneung_2028": "출제",
   "leads_to_exam": [],
+  "tracks": [
+   "듣기·말하기",
+   "문법"
+  ],
+  "summary": "",
   "file": "curriculum/01_국어/07_고_일반선택_화법과_언어.md",
   "source_doc": "[별책5] 국어과 교육과정",
   "prerequisites": [
@@ -419,6 +490,11 @@
   "typical_grade": "고2~3",
   "suneung_2028": "출제",
   "leads_to_exam": [],
+  "tracks": [
+   "읽기",
+   "쓰기"
+  ],
+  "summary": "",
   "file": "curriculum/01_국어/08_고_일반선택_독서와_작문.md",
   "source_doc": "[별책5] 국어과 교육과정",
   "prerequisites": [
@@ -463,6 +539,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "출제",
   "leads_to_exam": [],
+  "tracks": [
+   "문학"
+  ],
+  "summary": "",
   "file": "curriculum/01_국어/09_고_일반선택_문학.md",
   "source_doc": "[별책5] 국어과 교육과정",
   "prerequisites": [
@@ -495,6 +575,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "읽기"
+  ],
+  "summary": "",
   "file": "curriculum/01_국어/10_고_진로선택_주제_탐구_독서.md",
   "source_doc": "[별책5] 국어과 교육과정",
   "prerequisites": [
@@ -522,6 +606,11 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "문학",
+   "매체"
+  ],
+  "summary": "",
   "file": "curriculum/01_국어/11_고_진로선택_문학과_영상.md",
   "source_doc": "[별책5] 국어과 교육과정",
   "prerequisites": [
@@ -549,6 +638,11 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "듣기·말하기",
+   "쓰기"
+  ],
+  "summary": "",
   "file": "curriculum/01_국어/12_고_진로선택_직무_의사소통.md",
   "source_doc": "[별책5] 국어과 교육과정",
   "prerequisites": [
@@ -580,6 +674,12 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "읽기",
+   "쓰기",
+   "듣기·말하기"
+  ],
+  "summary": "",
   "file": "curriculum/01_국어/13_고_융합선택_독서_토론과_글쓰기.md",
   "source_doc": "[별책5] 국어과 교육과정",
   "prerequisites": [
@@ -607,6 +707,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "매체"
+  ],
+  "summary": "",
   "file": "curriculum/01_국어/14_고_융합선택_매체_의사소통.md",
   "source_doc": "[별책5] 국어과 교육과정",
   "prerequisites": [
@@ -634,6 +738,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "문법"
+  ],
+  "summary": "",
   "file": "curriculum/01_국어/15_고_융합선택_언어생활_탐구.md",
   "source_doc": "[별책5] 국어과 교육과정",
   "prerequisites": [
@@ -665,6 +773,13 @@
    "미적분Ⅰ@고",
    "확률과 통계@고"
   ],
+  "tracks": [
+   "수와 연산",
+   "변화와 관계",
+   "도형과 측정",
+   "자료와 가능성"
+  ],
+  "summary": "네 자리 이하의 수, 두 자리 덧셈·뺄셈, 곱셈구구, 시각, 길이",
   "file": "curriculum/02_수학/01_초1-2_수학.md",
   "source_doc": "[별책2] 초등학교 교육과정",
   "prerequisites": [],
@@ -699,6 +814,13 @@
    "미적분Ⅰ@고",
    "확률과 통계@고"
   ],
+  "tracks": [
+   "수와 연산",
+   "변화와 관계",
+   "도형과 측정",
+   "자료와 가능성"
+  ],
+  "summary": "큰 수, 곱셈·나눗셈, 분수와 소수, 각·삼각형·사각형, 막대·꺾은선그래프",
   "file": "curriculum/02_수학/02_초3-4_수학.md",
   "source_doc": "[별책2] 초등학교 교육과정",
   "prerequisites": [
@@ -738,6 +860,13 @@
    "미적분Ⅰ@고",
    "확률과 통계@고"
   ],
+  "tracks": [
+   "수와 연산",
+   "변화와 관계",
+   "도형과 측정",
+   "자료와 가능성"
+  ],
+  "summary": "약수와 배수, 분수·소수의 계산, 비와 비율, 넓이와 부피, 평균",
   "file": "curriculum/02_수학/03_초5-6_수학.md",
   "source_doc": "[별책2] 초등학교 교육과정",
   "prerequisites": [
@@ -777,6 +906,13 @@
    "미적분Ⅰ@고",
    "확률과 통계@고"
   ],
+  "tracks": [
+   "수와 연산",
+   "변화와 관계",
+   "도형과 측정",
+   "자료와 가능성"
+  ],
+  "summary": "실수, 방정식·부등식, 일차·이차함수, 도형의 성질·닮음·삼각비, 확률과 통계",
   "file": "curriculum/02_수학/04_중1-3_수학.md",
   "source_doc": "[별책8] 수학과 교육과정",
   "prerequisites": [
@@ -824,6 +960,12 @@
    "미적분Ⅰ@고",
    "확률과 통계@고"
   ],
+  "tracks": [
+   "변화와 관계",
+   "자료와 가능성",
+   "수와 연산"
+  ],
+  "summary": "",
   "file": "curriculum/02_수학/05_고1_공통_공통수학1.md",
   "source_doc": "[별책8] 수학과 교육과정",
   "prerequisites": [
@@ -875,6 +1017,11 @@
    "미적분Ⅰ@고",
    "확률과 통계@고"
   ],
+  "tracks": [
+   "도형과 측정",
+   "변화와 관계"
+  ],
+  "summary": "",
   "file": "curriculum/02_수학/06_고1_공통_공통수학2.md",
   "source_doc": "[별책8] 수학과 교육과정",
   "prerequisites": [
@@ -941,6 +1088,12 @@
    "미적분Ⅰ@고",
    "확률과 통계@고"
   ],
+  "tracks": [
+   "변화와 관계",
+   "자료와 가능성",
+   "수와 연산"
+  ],
+  "summary": "",
   "file": "curriculum/02_수학/07_고1_공통_기본수학1.md",
   "source_doc": "[별책8] 수학과 교육과정",
   "prerequisites": [
@@ -980,6 +1133,11 @@
    "미적분Ⅰ@고",
    "확률과 통계@고"
   ],
+  "tracks": [
+   "도형과 측정",
+   "변화와 관계"
+  ],
+  "summary": "",
   "file": "curriculum/02_수학/08_고1_공통_기본수학2.md",
   "source_doc": "[별책8] 수학과 교육과정",
   "prerequisites": [
@@ -1022,6 +1180,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "출제",
   "leads_to_exam": [],
+  "tracks": [
+   "변화와 관계"
+  ],
+  "summary": "",
   "file": "curriculum/02_수학/09_고_일반선택_대수.md",
   "source_doc": "[별책8] 수학과 교육과정",
   "prerequisites": [
@@ -1064,6 +1226,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "출제",
   "leads_to_exam": [],
+  "tracks": [
+   "변화와 관계"
+  ],
+  "summary": "",
   "file": "curriculum/02_수학/10_고_일반선택_미적분1.md",
   "source_doc": "[별책8] 수학과 교육과정",
   "prerequisites": [
@@ -1110,6 +1276,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "출제",
   "leads_to_exam": [],
+  "tracks": [
+   "자료와 가능성"
+  ],
+  "summary": "",
   "file": "curriculum/02_수학/11_고_일반선택_확률과_통계.md",
   "source_doc": "[별책8] 수학과 교육과정",
   "prerequisites": [
@@ -1156,6 +1326,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "도형과 측정"
+  ],
+  "summary": "",
   "file": "curriculum/02_수학/12_고_진로선택_기하.md",
   "source_doc": "[별책8] 수학과 교육과정",
   "prerequisites": [
@@ -1185,6 +1359,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "변화와 관계"
+  ],
+  "summary": "",
   "file": "curriculum/02_수학/13_고_진로선택_미적분2.md",
   "source_doc": "[별책8] 수학과 교육과정",
   "prerequisites": [
@@ -1218,6 +1396,11 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "수와 연산",
+   "변화와 관계"
+  ],
+  "summary": "",
   "file": "curriculum/02_수학/14_고_진로선택_경제_수학.md",
   "source_doc": "[별책8] 수학과 교육과정",
   "prerequisites": [
@@ -1252,6 +1435,13 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "자료와 가능성",
+   "수와 연산",
+   "변화와 관계",
+   "수학 탐구·활용"
+  ],
+  "summary": "",
   "file": "curriculum/02_수학/15_고_진로선택_인공지능_수학.md",
   "source_doc": "[별책8] 수학과 교육과정",
   "prerequisites": [
@@ -1295,6 +1485,13 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "수와 연산",
+   "변화와 관계",
+   "도형과 측정",
+   "자료와 가능성"
+  ],
+  "summary": "",
   "file": "curriculum/02_수학/16_고_진로선택_직무_수학.md",
   "source_doc": "[별책8] 수학과 교육과정",
   "prerequisites": [
@@ -1325,6 +1522,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "수학 탐구·활용"
+  ],
+  "summary": "",
   "file": "curriculum/02_수학/17_고_융합선택_수학과_문화.md",
   "source_doc": "[별책8] 수학과 교육과정",
   "prerequisites": [
@@ -1355,6 +1556,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "자료와 가능성"
+  ],
+  "summary": "",
   "file": "curriculum/02_수학/18_고_융합선택_실용_통계.md",
   "source_doc": "[별책8] 수학과 교육과정",
   "prerequisites": [
@@ -1389,6 +1594,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "수학 탐구·활용"
+  ],
+  "summary": "",
   "file": "curriculum/02_수학/19_고_융합선택_수학과제_탐구.md",
   "source_doc": "[별책8] 수학과 교육과정",
   "prerequisites": [
@@ -1421,6 +1630,11 @@
    "영어Ⅰ@고",
    "영어Ⅱ@고"
   ],
+  "tracks": [
+   "이해",
+   "표현"
+  ],
+  "summary": "알파벳과 소리, 쉬운 단어와 문장 말하기·쓰기",
   "file": "curriculum/03_영어/01_초3-4_영어.md",
   "source_doc": "[별책14] 영어과 교육과정",
   "prerequisites": [],
@@ -1452,6 +1666,11 @@
    "영어Ⅰ@고",
    "영어Ⅱ@고"
   ],
+  "tracks": [
+   "이해",
+   "표현"
+  ],
+  "summary": "일상 주제 글의 세부 정보·중심 내용, 간단한 문장으로 표현",
   "file": "curriculum/03_영어/02_초5-6_영어.md",
   "source_doc": "[별책14] 영어과 교육과정",
   "prerequisites": [
@@ -1488,6 +1707,11 @@
    "영어Ⅰ@고",
    "영어Ⅱ@고"
   ],
+  "tracks": [
+   "이해",
+   "표현"
+  ],
+  "summary": "친숙한 주제의 추론, 의견·경험 설명, 요약, 이메일 쓰기",
   "file": "curriculum/03_영어/03_중1-3_영어.md",
   "source_doc": "[별책14] 영어과 교육과정",
   "prerequisites": [
@@ -1528,6 +1752,11 @@
    "영어Ⅰ@고",
    "영어Ⅱ@고"
   ],
+  "tracks": [
+   "이해",
+   "표현"
+  ],
+  "summary": "",
   "file": "curriculum/03_영어/04_고1_공통_공통영어1.md",
   "source_doc": "[별책14] 영어과 교육과정",
   "prerequisites": [
@@ -1564,6 +1793,11 @@
    "영어Ⅰ@고",
    "영어Ⅱ@고"
   ],
+  "tracks": [
+   "이해",
+   "표현"
+  ],
+  "summary": "",
   "file": "curriculum/03_영어/05_고1_공통_공통영어2.md",
   "source_doc": "[별책14] 영어과 교육과정",
   "prerequisites": [
@@ -1616,6 +1850,11 @@
    "영어Ⅰ@고",
    "영어Ⅱ@고"
   ],
+  "tracks": [
+   "이해",
+   "표현"
+  ],
+  "summary": "",
   "file": "curriculum/03_영어/06_고1_공통_기본영어1.md",
   "source_doc": "[별책14] 영어과 교육과정",
   "prerequisites": [
@@ -1652,6 +1891,11 @@
    "영어Ⅰ@고",
    "영어Ⅱ@고"
   ],
+  "tracks": [
+   "이해",
+   "표현"
+  ],
+  "summary": "",
   "file": "curriculum/03_영어/07_고1_공통_기본영어2.md",
   "source_doc": "[별책14] 영어과 교육과정",
   "prerequisites": [
@@ -1687,6 +1931,11 @@
   "leads_to_exam": [
    "영어Ⅱ@고"
   ],
+  "tracks": [
+   "이해",
+   "표현"
+  ],
+  "summary": "",
   "file": "curriculum/03_영어/08_고_일반선택_영어1.md",
   "source_doc": "[별책14] 영어과 교육과정",
   "prerequisites": [
@@ -1740,6 +1989,11 @@
   "typical_grade": "고2~3",
   "suneung_2028": "출제",
   "leads_to_exam": [],
+  "tracks": [
+   "이해",
+   "표현"
+  ],
+  "summary": "",
   "file": "curriculum/03_영어/09_고_일반선택_영어2.md",
   "source_doc": "[별책14] 영어과 교육과정",
   "prerequisites": [
@@ -1768,6 +2022,11 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "이해",
+   "표현"
+  ],
+  "summary": "",
   "file": "curriculum/03_영어/10_고_일반선택_영어_독해와_작문.md",
   "source_doc": "[별책14] 영어과 교육과정",
   "prerequisites": [
@@ -1801,6 +2060,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "이해"
+  ],
+  "summary": "",
   "file": "curriculum/03_영어/11_고_진로선택_영미_문학_읽기.md",
   "source_doc": "[별책14] 영어과 교육과정",
   "prerequisites": [
@@ -1828,6 +2091,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "표현"
+  ],
+  "summary": "",
   "file": "curriculum/03_영어/12_고_진로선택_영어_발표와_토론.md",
   "source_doc": "[별책14] 영어과 교육과정",
   "prerequisites": [
@@ -1856,6 +2123,11 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "이해",
+   "표현"
+  ],
+  "summary": "",
   "file": "curriculum/03_영어/13_고_진로선택_심화_영어.md",
   "source_doc": "[별책14] 영어과 교육과정",
   "prerequisites": [
@@ -1884,6 +2156,11 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "이해",
+   "표현"
+  ],
+  "summary": "",
   "file": "curriculum/03_영어/14_고_진로선택_심화_영어_독해와_작문.md",
   "source_doc": "[별책14] 영어과 교육과정",
   "prerequisites": [
@@ -1912,6 +2189,11 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "이해",
+   "표현"
+  ],
+  "summary": "",
   "file": "curriculum/03_영어/15_고_진로선택_직무_영어.md",
   "source_doc": "[별책14] 영어과 교육과정",
   "prerequisites": [
@@ -1939,6 +2221,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "표현"
+  ],
+  "summary": "",
   "file": "curriculum/03_영어/16_고_융합선택_실생활_영어_회화.md",
   "source_doc": "[별책14] 영어과 교육과정",
   "prerequisites": [
@@ -1966,6 +2252,11 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "이해",
+   "표현"
+  ],
+  "summary": "",
   "file": "curriculum/03_영어/17_고_융합선택_미디어_영어.md",
   "source_doc": "[별책14] 영어과 교육과정",
   "prerequisites": [
@@ -1993,6 +2284,11 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "이해",
+   "표현"
+  ],
+  "summary": "",
   "file": "curriculum/03_영어/18_고_융합선택_세계_문화와_영어.md",
   "source_doc": "[별책14] 영어과 교육과정",
   "prerequisites": [
@@ -2023,6 +2319,15 @@
    "한국사1@고",
    "한국사2@고"
   ],
+  "tracks": [
+   "역사 탐구",
+   "세계사(중학교)",
+   "전근대 한국사",
+   "근대 한국사",
+   "일제 강점기",
+   "현대 한국사"
+  ],
+  "summary": "",
   "file": "curriculum/04_한국사/01_중1-3_역사.md",
   "source_doc": "[별책7] 사회과 교육과정",
   "prerequisites": [
@@ -2073,6 +2378,11 @@
   "leads_to_exam": [
    "한국사2@고"
   ],
+  "tracks": [
+   "전근대 한국사",
+   "근대 한국사"
+  ],
+  "summary": "",
   "file": "curriculum/04_한국사/02_고1_공통_한국사1.md",
   "source_doc": "[별책7] 사회과 교육과정",
   "prerequisites": [
@@ -2107,6 +2417,11 @@
   "typical_grade": "고1 (2학기)",
   "suneung_2028": "출제",
   "leads_to_exam": [],
+  "tracks": [
+   "일제 강점기",
+   "현대 한국사"
+  ],
+  "summary": "",
   "file": "curriculum/04_한국사/03_고1_공통_한국사2.md",
   "source_doc": "[별책7] 사회과 교육과정",
   "prerequisites": [
@@ -2150,6 +2465,14 @@
    "한국사1@고",
    "한국사2@고"
   ],
+  "tracks": [
+   "지리",
+   "역사",
+   "사회·문화",
+   "경제",
+   "정치·법"
+  ],
+  "summary": "우리 지역의 장소·역사·문화유산·경제·자치",
   "file": "curriculum/05_사회탐구/01_초3-4_사회.md",
   "source_doc": "[별책2] 초등학교 교육과정",
   "prerequisites": [
@@ -2200,6 +2523,14 @@
    "한국사1@고",
    "한국사2@고"
   ],
+  "tracks": [
+   "지리",
+   "정치·법",
+   "역사",
+   "경제",
+   "사회·문화"
+  ],
+  "summary": "국토와 지리, 법과 인권, 한국사의 흐름, 민주주의, 세계와 지구촌",
   "file": "curriculum/05_사회탐구/02_초5-6_사회.md",
   "source_doc": "[별책2] 초등학교 교육과정",
   "prerequisites": [
@@ -2250,6 +2581,10 @@
    "통합사회1@고",
    "통합사회2@고"
   ],
+  "tracks": [
+   "윤리"
+  ],
+  "summary": "정직·성실, 효와 우애, 배려와 공감, 공정, 생명 존중",
   "file": "curriculum/05_사회탐구/03_초3-4_도덕.md",
   "source_doc": "[별책2] 초등학교 교육과정",
   "prerequisites": [
@@ -2288,6 +2623,10 @@
    "통합사회1@고",
    "통합사회2@고"
   ],
+  "tracks": [
+   "윤리"
+  ],
+  "summary": "자주적 삶, 봉사와 다양성, 인권과 정의, 통일, 지속가능한 삶",
   "file": "curriculum/05_사회탐구/04_초5-6_도덕.md",
   "source_doc": "[별책2] 초등학교 교육과정",
   "prerequisites": [
@@ -2326,6 +2665,13 @@
    "통합사회1@고",
    "통합사회2@고"
   ],
+  "tracks": [
+   "사회·문화",
+   "정치·법",
+   "경제",
+   "지리"
+  ],
+  "summary": "세계와 우리나라 지리, 정치·법·경제·사회문화",
   "file": "curriculum/05_사회탐구/05_중1-3_사회.md",
   "source_doc": "[별책7] 사회과 교육과정",
   "prerequisites": [
@@ -2384,6 +2730,10 @@
    "통합사회1@고",
    "통합사회2@고"
   ],
+  "tracks": [
+   "윤리"
+  ],
+  "summary": "도덕적 인격과 행복, 관계 윤리, 인권과 정의, 통일, 과학기술·환경 윤리",
   "file": "curriculum/05_사회탐구/06_중1-3_도덕.md",
   "source_doc": "[별책6] 도덕과 교육과정",
   "prerequisites": [
@@ -2421,6 +2771,13 @@
   "leads_to_exam": [
    "통합사회2@고"
   ],
+  "tracks": [
+   "통합적 관점",
+   "윤리",
+   "지리",
+   "사회·문화"
+  ],
+  "summary": "",
   "file": "curriculum/05_사회탐구/07_고1_공통_통합사회1.md",
   "source_doc": "[별책7] 사회과 교육과정",
   "prerequisites": [
@@ -2465,6 +2822,15 @@
   "typical_grade": "고1 (2학기)",
   "suneung_2028": "출제",
   "leads_to_exam": [],
+  "tracks": [
+   "정치·법",
+   "윤리",
+   "사회·문화",
+   "경제",
+   "지리",
+   "통합적 관점"
+  ],
+  "summary": "",
   "file": "curriculum/05_사회탐구/08_고1_공통_통합사회2.md",
   "source_doc": "[별책7] 사회과 교육과정",
   "prerequisites": [
@@ -2541,6 +2907,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "지리"
+  ],
+  "summary": "",
   "file": "curriculum/05_사회탐구/09_고_일반선택_세계시민과_지리.md",
   "source_doc": "[별책7] 사회과 교육과정",
   "prerequisites": [
@@ -2588,6 +2958,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "역사"
+  ],
+  "summary": "",
   "file": "curriculum/05_사회탐구/10_고_일반선택_세계사.md",
   "source_doc": "[별책7] 사회과 교육과정",
   "prerequisites": [
@@ -2627,6 +3001,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "사회·문화"
+  ],
+  "summary": "",
   "file": "curriculum/05_사회탐구/11_고_일반선택_사회와_문화.md",
   "source_doc": "[별책7] 사회과 교육과정",
   "prerequisites": [
@@ -2662,6 +3040,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "윤리"
+  ],
+  "summary": "",
   "file": "curriculum/05_사회탐구/12_고_일반선택_현대사회와_윤리.md",
   "source_doc": "[별책6] 도덕과 교육과정",
   "prerequisites": [
@@ -2707,6 +3089,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "지리"
+  ],
+  "summary": "",
   "file": "curriculum/05_사회탐구/13_고_진로선택_한국지리_탐구.md",
   "source_doc": "[별책7] 사회과 교육과정",
   "prerequisites": [
@@ -2738,6 +3124,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "지리"
+  ],
+  "summary": "",
   "file": "curriculum/05_사회탐구/14_고_진로선택_도시의_미래_탐구.md",
   "source_doc": "[별책7] 사회과 교육과정",
   "prerequisites": [
@@ -2768,6 +3158,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "역사"
+  ],
+  "summary": "",
   "file": "curriculum/05_사회탐구/15_고_진로선택_동아시아_역사_기행.md",
   "source_doc": "[별책7] 사회과 교육과정",
   "prerequisites": [
@@ -2802,6 +3196,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "정치·법"
+  ],
+  "summary": "",
   "file": "curriculum/05_사회탐구/16_고_진로선택_정치.md",
   "source_doc": "[별책7] 사회과 교육과정",
   "prerequisites": [
@@ -2832,6 +3230,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "정치·법"
+  ],
+  "summary": "",
   "file": "curriculum/05_사회탐구/17_고_진로선택_법과_사회.md",
   "source_doc": "[별책7] 사회과 교육과정",
   "prerequisites": [
@@ -2862,6 +3264,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "경제"
+  ],
+  "summary": "",
   "file": "curriculum/05_사회탐구/18_고_진로선택_경제.md",
   "source_doc": "[별책7] 사회과 교육과정",
   "prerequisites": [
@@ -2892,6 +3298,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "윤리"
+  ],
+  "summary": "",
   "file": "curriculum/05_사회탐구/19_고_진로선택_윤리와_사상.md",
   "source_doc": "[별책6] 도덕과 교육과정",
   "prerequisites": [
@@ -2922,6 +3332,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "윤리"
+  ],
+  "summary": "",
   "file": "curriculum/05_사회탐구/20_고_진로선택_인문학과_윤리.md",
   "source_doc": "[별책6] 도덕과 교육과정",
   "prerequisites": [
@@ -2954,6 +3368,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "정치·법"
+  ],
+  "summary": "",
   "file": "curriculum/05_사회탐구/21_고_진로선택_국제_관계의_이해.md",
   "source_doc": "[별책7] 사회과 교육과정",
   "prerequisites": [
@@ -2984,6 +3402,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "지리"
+  ],
+  "summary": "",
   "file": "curriculum/05_사회탐구/22_고_융합선택_여행지리.md",
   "source_doc": "[별책7] 사회과 교육과정",
   "prerequisites": [
@@ -3014,6 +3436,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "역사"
+  ],
+  "summary": "",
   "file": "curriculum/05_사회탐구/23_고_융합선택_역사로_탐구하는_현대_세계.md",
   "source_doc": "[별책7] 사회과 교육과정",
   "prerequisites": [
@@ -3049,6 +3475,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "사회·문화"
+  ],
+  "summary": "",
   "file": "curriculum/05_사회탐구/24_고_융합선택_사회문제_탐구.md",
   "source_doc": "[별책7] 사회과 교육과정",
   "prerequisites": [
@@ -3079,6 +3509,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "경제"
+  ],
+  "summary": "",
   "file": "curriculum/05_사회탐구/25_고_융합선택_금융과_경제생활.md",
   "source_doc": "[별책7] 사회과 교육과정",
   "prerequisites": [
@@ -3109,6 +3543,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "윤리"
+  ],
+  "summary": "",
   "file": "curriculum/05_사회탐구/26_고_융합선택_윤리문제_탐구.md",
   "source_doc": "[별책6] 도덕과 교육과정",
   "prerequisites": [
@@ -3140,6 +3578,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "지리"
+  ],
+  "summary": "",
   "file": "curriculum/05_사회탐구/27_고_융합선택_기후변화와_지속가능한_세계.md",
   "source_doc": "[별책7] 사회과 교육과정",
   "prerequisites": [
@@ -3181,6 +3623,13 @@
    "통합과학1@고",
    "통합과학2@고"
   ],
+  "tracks": [
+   "물리",
+   "생명과학",
+   "화학",
+   "지구과학"
+  ],
+  "summary": "힘, 동식물의 생활, 물체와 물질, 소리·자석, 물의 상태 변화, 지구와 밤하늘",
   "file": "curriculum/06_과학탐구/01_초3-4_과학.md",
   "source_doc": "[별책2] 초등학교 교육과정",
   "prerequisites": [
@@ -3231,6 +3680,14 @@
    "통합과학1@고",
    "통합과학2@고"
   ],
+  "tracks": [
+   "지구과학",
+   "물리",
+   "화학",
+   "생명과학",
+   "과학 탐구·과학과 사회"
+  ],
+  "summary": "지층과 화석, 빛·열·전기, 용해와 산·염기, 몸과 식물의 구조, 날씨, 지구의 운동",
   "file": "curriculum/06_과학탐구/02_초5-6_과학.md",
   "source_doc": "[별책2] 초등학교 교육과정",
   "prerequisites": [
@@ -3281,6 +3738,14 @@
    "통합과학1@고",
    "통합과학2@고"
   ],
+  "tracks": [
+   "생명과학",
+   "과학 탐구·과학과 사회",
+   "물리",
+   "화학",
+   "지구과학"
+  ],
+  "summary": "힘과 운동, 물질의 구성과 화학 반응, 생물의 구성·생식과 유전, 지권·대기·우주",
   "file": "curriculum/06_과학탐구/03_중1-3_과학.md",
   "source_doc": "[별책9] 과학과 교육과정",
   "prerequisites": [
@@ -3345,6 +3810,14 @@
   "leads_to_exam": [
    "통합과학2@고"
   ],
+  "tracks": [
+   "과학 탐구·과학과 사회",
+   "물리",
+   "화학",
+   "지구과학",
+   "생명과학"
+  ],
+  "summary": "",
   "file": "curriculum/06_과학탐구/04_고1_공통_통합과학1.md",
   "source_doc": "[별책9] 과학과 교육과정",
   "prerequisites": [
@@ -3379,6 +3852,14 @@
   "typical_grade": "고1 (2학기)",
   "suneung_2028": "출제",
   "leads_to_exam": [],
+  "tracks": [
+   "지구과학",
+   "생명과학",
+   "화학",
+   "물리",
+   "과학 탐구·과학과 사회"
+  ],
+  "summary": "",
   "file": "curriculum/06_과학탐구/05_고1_공통_통합과학2.md",
   "source_doc": "[별책9] 과학과 교육과정",
   "prerequisites": [
@@ -3441,6 +3922,10 @@
   "typical_grade": "고1 (1학기)",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "과학 탐구·과학과 사회"
+  ],
+  "summary": "",
   "file": "curriculum/06_과학탐구/06_고1_공통_과학탐구실험1.md",
   "source_doc": "[별책9] 과학과 교육과정",
   "prerequisites": [
@@ -3474,6 +3959,10 @@
   "typical_grade": "고1 (2학기)",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "과학 탐구·과학과 사회"
+  ],
+  "summary": "",
   "file": "curriculum/06_과학탐구/07_고1_공통_과학탐구실험2.md",
   "source_doc": "[별책9] 과학과 교육과정",
   "prerequisites": [
@@ -3507,6 +3996,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "물리"
+  ],
+  "summary": "",
   "file": "curriculum/06_과학탐구/08_고_일반선택_물리학.md",
   "source_doc": "[별책9] 과학과 교육과정",
   "prerequisites": [
@@ -3549,6 +4042,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "화학"
+  ],
+  "summary": "",
   "file": "curriculum/06_과학탐구/09_고_일반선택_화학.md",
   "source_doc": "[별책9] 과학과 교육과정",
   "prerequisites": [
@@ -3588,6 +4085,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "생명과학"
+  ],
+  "summary": "",
   "file": "curriculum/06_과학탐구/10_고_일반선택_생명과학.md",
   "source_doc": "[별책9] 과학과 교육과정",
   "prerequisites": [
@@ -3626,6 +4127,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "지구과학"
+  ],
+  "summary": "",
   "file": "curriculum/06_과학탐구/11_고_일반선택_지구과학.md",
   "source_doc": "[별책9] 과학과 교육과정",
   "prerequisites": [
@@ -3664,6 +4169,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "물리"
+  ],
+  "summary": "",
   "file": "curriculum/06_과학탐구/12_고_진로선택_역학과_에너지.md",
   "source_doc": "[별책9] 과학과 교육과정",
   "prerequisites": [
@@ -3697,6 +4206,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "물리"
+  ],
+  "summary": "",
   "file": "curriculum/06_과학탐구/13_고_진로선택_전자기와_양자.md",
   "source_doc": "[별책9] 과학과 교육과정",
   "prerequisites": [
@@ -3726,6 +4239,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "화학"
+  ],
+  "summary": "",
   "file": "curriculum/06_과학탐구/14_고_진로선택_물질과_에너지.md",
   "source_doc": "[별책9] 과학과 교육과정",
   "prerequisites": [
@@ -3756,6 +4273,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "화학"
+  ],
+  "summary": "",
   "file": "curriculum/06_과학탐구/15_고_진로선택_화학_반응의_세계.md",
   "source_doc": "[별책9] 과학과 교육과정",
   "prerequisites": [
@@ -3785,6 +4306,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "생명과학"
+  ],
+  "summary": "",
   "file": "curriculum/06_과학탐구/16_고_진로선택_세포와_물질대사.md",
   "source_doc": "[별책9] 과학과 교육과정",
   "prerequisites": [
@@ -3814,6 +4339,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "생명과학"
+  ],
+  "summary": "",
   "file": "curriculum/06_과학탐구/17_고_진로선택_생물의_유전.md",
   "source_doc": "[별책9] 과학과 교육과정",
   "prerequisites": [
@@ -3843,6 +4372,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "지구과학"
+  ],
+  "summary": "",
   "file": "curriculum/06_과학탐구/18_고_진로선택_지구시스템과학.md",
   "source_doc": "[별책9] 과학과 교육과정",
   "prerequisites": [
@@ -3872,6 +4405,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "지구과학"
+  ],
+  "summary": "",
   "file": "curriculum/06_과학탐구/19_고_진로선택_행성우주과학.md",
   "source_doc": "[별책9] 과학과 교육과정",
   "prerequisites": [
@@ -3901,6 +4438,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "과학 탐구·과학과 사회"
+  ],
+  "summary": "",
   "file": "curriculum/06_과학탐구/20_고_융합선택_과학의_역사와_문화.md",
   "source_doc": "[별책9] 과학과 교육과정",
   "prerequisites": [
@@ -3930,6 +4471,11 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "생명과학",
+   "지구과학"
+  ],
+  "summary": "",
   "file": "curriculum/06_과학탐구/21_고_융합선택_기후변화와_환경생태.md",
   "source_doc": "[별책9] 과학과 교육과정",
   "prerequisites": [
@@ -3963,6 +4509,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "과학 탐구·과학과 사회"
+  ],
+  "summary": "",
   "file": "curriculum/06_과학탐구/22_고_융합선택_융합과학_탐구.md",
   "source_doc": "[별책9] 과학과 교육과정",
   "prerequisites": [
@@ -3996,6 +4546,10 @@
   "typical_grade": "고1~2(특성화고)",
   "suneung_2028": "출제",
   "leads_to_exam": [],
+  "tracks": [
+   "직업 생활"
+  ],
+  "summary": "",
   "file": "curriculum/07_직업탐구/01_고_전문공통_성공적인_직업_생활.md",
   "source_doc": "[별책23] 경영·금융 전문 교과 교육과정",
   "prerequisites": [
@@ -4034,6 +4588,10 @@
   "leads_to_exam": [
    "독일어@고"
   ],
+  "tracks": [
+   "독일어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/01_중_선택_생활_독일어.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [],
@@ -4067,6 +4625,10 @@
   "leads_to_exam": [
    "프랑스어@고"
   ],
+  "tracks": [
+   "프랑스어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/02_중_선택_생활_프랑스어.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [],
@@ -4100,6 +4662,10 @@
   "leads_to_exam": [
    "스페인어@고"
   ],
+  "tracks": [
+   "스페인어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/03_중_선택_생활_스페인어.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [],
@@ -4133,6 +4699,10 @@
   "leads_to_exam": [
    "중국어@고"
   ],
+  "tracks": [
+   "중국어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/04_중_선택_생활_중국어.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [],
@@ -4166,6 +4736,10 @@
   "leads_to_exam": [
    "일본어@고"
   ],
+  "tracks": [
+   "일본어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/05_중_선택_생활_일본어.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [],
@@ -4199,6 +4773,10 @@
   "leads_to_exam": [
    "러시아어@고"
   ],
+  "tracks": [
+   "러시아어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/06_중_선택_생활_러시아어.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [],
@@ -4232,6 +4810,10 @@
   "leads_to_exam": [
    "아랍어@고"
   ],
+  "tracks": [
+   "아랍어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/07_중_선택_생활_아랍어.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [],
@@ -4265,6 +4847,10 @@
   "leads_to_exam": [
    "베트남어@고"
   ],
+  "tracks": [
+   "베트남어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/08_중_선택_생활_베트남어.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [],
@@ -4298,6 +4884,10 @@
   "leads_to_exam": [
    "한문@고"
   ],
+  "tracks": [
+   "한문"
+  ],
+  "summary": "한자의 모양·음·뜻, 단어와 성어, 문장 구조와 풀이",
   "file": "curriculum/08_제2외국어_한문/09_중_선택_한문.md",
   "source_doc": "[별책17] 한문과 교육과정",
   "prerequisites": [],
@@ -4326,6 +4916,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "출제",
   "leads_to_exam": [],
+  "tracks": [
+   "독일어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/10_고_일반선택_독일어.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -4370,6 +4964,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "출제",
   "leads_to_exam": [],
+  "tracks": [
+   "프랑스어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/11_고_일반선택_프랑스어.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -4414,6 +5012,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "출제",
   "leads_to_exam": [],
+  "tracks": [
+   "스페인어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/12_고_일반선택_스페인어.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -4458,6 +5060,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "출제",
   "leads_to_exam": [],
+  "tracks": [
+   "중국어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/13_고_일반선택_중국어.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -4502,6 +5108,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "출제",
   "leads_to_exam": [],
+  "tracks": [
+   "일본어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/14_고_일반선택_일본어.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -4546,6 +5156,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "출제",
   "leads_to_exam": [],
+  "tracks": [
+   "러시아어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/15_고_일반선택_러시아어.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -4590,6 +5204,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "출제",
   "leads_to_exam": [],
+  "tracks": [
+   "아랍어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/16_고_일반선택_아랍어.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -4634,6 +5252,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "출제",
   "leads_to_exam": [],
+  "tracks": [
+   "베트남어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/17_고_일반선택_베트남어.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -4678,6 +5300,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "출제",
   "leads_to_exam": [],
+  "tracks": [
+   "한문"
+  ],
+  "summary": "실사와 허사, 성어의 유래, 문장 유형, 한시 감상",
   "file": "curriculum/08_제2외국어_한문/18_고_일반선택_한문.md",
   "source_doc": "[별책17] 한문과 교육과정",
   "prerequisites": [
@@ -4715,6 +5341,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "독일어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/19_고_진로선택_독일어_회화.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -4742,6 +5372,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "독일어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/20_고_진로선택_심화_독일어.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -4773,6 +5407,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "프랑스어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/21_고_진로선택_프랑스어_회화.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -4800,6 +5438,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "프랑스어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/22_고_진로선택_심화_프랑스어.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -4831,6 +5473,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "스페인어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/23_고_진로선택_스페인어_회화.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -4858,6 +5504,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "스페인어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/24_고_진로선택_심화_스페인어.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -4889,6 +5539,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "중국어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/25_고_진로선택_중국어_회화.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -4916,6 +5570,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "중국어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/26_고_진로선택_심화_중국어.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -4947,6 +5605,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "일본어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/27_고_진로선택_일본어_회화.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -4974,6 +5636,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "일본어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/28_고_진로선택_심화_일본어.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -5005,6 +5671,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "러시아어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/29_고_진로선택_러시아어_회화.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -5032,6 +5702,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "러시아어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/30_고_진로선택_심화_러시아어.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -5063,6 +5737,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "아랍어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/31_고_진로선택_아랍어_회화.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -5090,6 +5768,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "아랍어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/32_고_진로선택_심화_아랍어.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -5121,6 +5803,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "베트남어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/33_고_진로선택_베트남어_회화.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -5148,6 +5834,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "베트남어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/34_고_진로선택_심화_베트남어.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -5179,6 +5869,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "한문"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/35_고_진로선택_한문_고전_읽기.md",
   "source_doc": "[별책17] 한문과 교육과정",
   "prerequisites": [
@@ -5206,6 +5900,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "독일어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/36_고_융합선택_독일어권_문화.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -5233,6 +5931,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "프랑스어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/37_고_융합선택_프랑스어권_문화.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -5260,6 +5962,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "스페인어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/38_고_융합선택_스페인어권_문화.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -5287,6 +5993,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "중국어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/39_고_융합선택_중국_문화.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -5314,6 +6024,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "일본어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/40_고_융합선택_일본_문화.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -5341,6 +6055,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "러시아어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/41_고_융합선택_러시아_문화.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -5368,6 +6086,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "아랍어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/42_고_융합선택_아랍_문화.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -5395,6 +6117,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "베트남어"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/43_고_융합선택_베트남_문화.md",
   "source_doc": "[별책16] 제2외국어과 교육과정",
   "prerequisites": [
@@ -5422,6 +6148,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "확장(비출제)",
   "leads_to_exam": [],
+  "tracks": [
+   "한문"
+  ],
+  "summary": "",
   "file": "curriculum/08_제2외국어_한문/44_고_융합선택_언어생활과_한자.md",
   "source_doc": "[별책17] 한문과 교육과정",
   "prerequisites": [
@@ -5449,6 +6179,11 @@
   "typical_grade": "초5-6",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "실과·기술·가정",
+   "정보"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/01_초5-6_실과.md",
   "source_doc": "[별책10] 실과(기술·가정)/정보과 교육과정",
   "prerequisites": [],
@@ -5484,6 +6219,10 @@
   "typical_grade": "중1~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "실과·기술·가정"
+  ],
+  "summary": "청소년기 발달, 식사·의복·주거·소비, 기술적 문제 해결과 제작, 건설·전기·로봇·생명기술",
   "file": "curriculum/09_수능외_교과/02_중1-3_기술_가정.md",
   "source_doc": "[별책10] 실과(기술·가정)/정보과 교육과정",
   "prerequisites": [
@@ -5523,6 +6262,10 @@
   "typical_grade": "중1~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "정보"
+  ],
+  "summary": "피지컬 컴퓨팅, 데이터 구조화, 알고리즘과 프로그래밍 기초, 인공지능 개념",
   "file": "curriculum/09_수능외_교과/03_중1-3_정보.md",
   "source_doc": "[별책10] 실과(기술·가정)/정보과 교육과정",
   "prerequisites": [
@@ -5559,6 +6302,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "실과·기술·가정"
+  ],
+  "summary": "생활문화와 디지털 환경, 소비자와 생활복지, 인간관계, 공학의 기초와 혁신, 융합 공학",
   "file": "curriculum/09_수능외_교과/04_고_일반선택_기술_가정.md",
   "source_doc": "[별책10] 실과(기술·가정)/정보과 교육과정",
   "prerequisites": [
@@ -5612,6 +6359,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "실과·기술·가정"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/05_고_진로선택_로봇과_공학세계.md",
   "source_doc": "[별책10] 실과(기술·가정)/정보과 교육과정",
   "prerequisites": [
@@ -5646,6 +6397,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "실과·기술·가정"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/06_고_진로선택_생활과학_탐구.md",
   "source_doc": "[별책10] 실과(기술·가정)/정보과 교육과정",
   "prerequisites": [
@@ -5675,6 +6430,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "실과·기술·가정"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/07_고_융합선택_창의_공학_설계.md",
   "source_doc": "[별책10] 실과(기술·가정)/정보과 교육과정",
   "prerequisites": [
@@ -5703,6 +6462,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "실과·기술·가정"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/08_고_융합선택_지식_재산_일반.md",
   "source_doc": "[별책10] 실과(기술·가정)/정보과 교육과정",
   "prerequisites": [
@@ -5732,6 +6495,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "실과·기술·가정"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/09_고_융합선택_아동발달과_부모.md",
   "source_doc": "[별책10] 실과(기술·가정)/정보과 교육과정",
   "prerequisites": [
@@ -5760,6 +6527,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "실과·기술·가정"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/10_고_융합선택_생애_설계와_자립.md",
   "source_doc": "[별책10] 실과(기술·가정)/정보과 교육과정",
   "prerequisites": [
@@ -5789,6 +6560,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "정보"
+  ],
+  "summary": "네트워크·사물인터넷, 압축·암호화·빅데이터, 정렬·탐색과 객체, 기계학습",
   "file": "curriculum/09_수능외_교과/11_고_일반선택_정보.md",
   "source_doc": "[별책10] 실과(기술·가정)/정보과 교육과정",
   "prerequisites": [
@@ -5837,6 +6612,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "정보"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/12_고_진로선택_인공지능_기초.md",
   "source_doc": "[별책10] 실과(기술·가정)/정보과 교육과정",
   "prerequisites": [
@@ -5867,6 +6646,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "정보"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/13_고_진로선택_데이터_과학.md",
   "source_doc": "[별책10] 실과(기술·가정)/정보과 교육과정",
   "prerequisites": [
@@ -5901,6 +6684,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "정보"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/14_고_융합선택_소프트웨어와_생활.md",
   "source_doc": "[별책10] 실과(기술·가정)/정보과 교육과정",
   "prerequisites": [
@@ -5932,6 +6719,10 @@
   "typical_grade": "초3-4",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "체육"
+  ],
+  "summary": "기본 체력운동, 기본 움직임 기술, 모방·리듬 표현",
   "file": "curriculum/09_수능외_교과/15_초3-4_체육.md",
   "source_doc": "[별책11] 체육과 교육과정",
   "prerequisites": [
@@ -5966,6 +6757,10 @@
   "typical_grade": "초5-6",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "체육"
+  ],
+  "summary": "체력 측정, 기술형·전략형·생태형 스포츠, 전통·현대 표현",
   "file": "curriculum/09_수능외_교과/16_초5-6_체육.md",
   "source_doc": "[별책11] 체육과 교육과정",
   "prerequisites": [
@@ -6000,6 +6795,10 @@
   "typical_grade": "중1~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "체육"
+  ],
+  "summary": "체력 관리와 운동 처방, 유형별 스포츠의 원리와 경기, 표현의 역사와 원리",
   "file": "curriculum/09_수능외_교과/17_중1-3_체육.md",
   "source_doc": "[별책11] 체육과 교육과정",
   "prerequisites": [
@@ -6034,6 +6833,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "체육"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/18_고_일반선택_체육1.md",
   "source_doc": "[별책11] 체육과 교육과정",
   "prerequisites": [
@@ -6088,6 +6891,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "체육"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/19_고_일반선택_체육2.md",
   "source_doc": "[별책11] 체육과 교육과정",
   "prerequisites": [
@@ -6117,6 +6924,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "체육"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/20_고_진로선택_운동과_건강.md",
   "source_doc": "[별책11] 체육과 교육과정",
   "prerequisites": [
@@ -6145,6 +6956,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "체육"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/21_고_진로선택_스포츠_문화.md",
   "source_doc": "[별책11] 체육과 교육과정",
   "prerequisites": [
@@ -6173,6 +6988,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "체육"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/22_고_진로선택_스포츠_과학.md",
   "source_doc": "[별책11] 체육과 교육과정",
   "prerequisites": [
@@ -6201,6 +7020,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "체육"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/23_고_융합선택_스포츠_생활1.md",
   "source_doc": "[별책11] 체육과 교육과정",
   "prerequisites": [
@@ -6229,6 +7052,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "체육"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/24_고_융합선택_스포츠_생활2.md",
   "source_doc": "[별책11] 체육과 교육과정",
   "prerequisites": [
@@ -6257,6 +7084,10 @@
   "typical_grade": "초3-4",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "음악"
+  ],
+  "summary": "바른 자세와 주법, 기초 음악 요소, 즉흥 표현",
   "file": "curriculum/09_수능외_교과/25_초3-4_음악.md",
   "source_doc": "[별책12] 음악과 교육과정",
   "prerequisites": [
@@ -6291,6 +7122,10 @@
   "typical_grade": "초5-6",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "음악"
+  ],
+  "summary": "표현 기법, 다양한 문화권의 음악, 기초 기보",
   "file": "curriculum/09_수능외_교과/26_초5-6_음악.md",
   "source_doc": "[별책12] 음악과 교육과정",
   "prerequisites": [
@@ -6325,6 +7160,10 @@
   "typical_grade": "중1~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "음악"
+  ],
+  "summary": "다양한 시대·문화권의 음악, 오선보·정간보 창작",
   "file": "curriculum/09_수능외_교과/27_중1-3_음악.md",
   "source_doc": "[별책12] 음악과 교육과정",
   "prerequisites": [
@@ -6359,6 +7198,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "음악"
+  ],
+  "summary": "맥락을 고려한 연주, 음악 비평, 융합 창작",
   "file": "curriculum/09_수능외_교과/28_고_일반선택_음악.md",
   "source_doc": "[별책12] 음악과 교육과정",
   "prerequisites": [
@@ -6401,6 +7244,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "음악"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/29_고_진로선택_음악_연주와_창작.md",
   "source_doc": "[별책12] 음악과 교육과정",
   "prerequisites": [
@@ -6429,6 +7276,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "음악"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/30_고_진로선택_음악_감상과_비평.md",
   "source_doc": "[별책12] 음악과 교육과정",
   "prerequisites": [
@@ -6457,6 +7308,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "음악"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/31_고_융합선택_음악과_미디어.md",
   "source_doc": "[별책12] 음악과 교육과정",
   "prerequisites": [
@@ -6485,6 +7340,10 @@
   "typical_grade": "초3-4",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "미술"
+  ],
+  "summary": "대상 탐색, 기본 재료와 용구, 작품 자세히 보기",
   "file": "curriculum/09_수능외_교과/32_초3-4_미술.md",
   "source_doc": "[별책13] 미술과 교육과정",
   "prerequisites": [
@@ -6519,6 +7378,10 @@
   "typical_grade": "초5-6",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "미술"
+  ],
+  "summary": "다양한 감각과 매체, 디지털 표현, 작품의 맥락",
   "file": "curriculum/09_수능외_교과/33_초5-6_미술.md",
   "source_doc": "[별책13] 미술과 교육과정",
   "prerequisites": [
@@ -6553,6 +7416,10 @@
   "typical_grade": "중1~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "미술"
+  ],
+  "summary": "시각 문화, 주제 탐구와 조형 원리, 다양한 감상 관점",
   "file": "curriculum/09_수능외_교과/34_중1-3_미술.md",
   "source_doc": "[별책13] 미술과 교육과정",
   "prerequisites": [
@@ -6587,6 +7454,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "미술"
+  ],
+  "summary": "세계 지각과 이미지 소통, 주제 심화, 비평과 전시",
   "file": "curriculum/09_수능외_교과/35_고_일반선택_미술.md",
   "source_doc": "[별책13] 미술과 교육과정",
   "prerequisites": [
@@ -6629,6 +7500,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "미술"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/36_고_진로선택_미술_창작.md",
   "source_doc": "[별책13] 미술과 교육과정",
   "prerequisites": [
@@ -6657,6 +7532,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "미술"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/37_고_진로선택_미술_감상과_비평.md",
   "source_doc": "[별책13] 미술과 교육과정",
   "prerequisites": [
@@ -6685,6 +7564,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "미술"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/38_고_융합선택_미술과_매체.md",
   "source_doc": "[별책13] 미술과 교육과정",
   "prerequisites": [
@@ -6713,6 +7596,10 @@
   "typical_grade": "중1~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "교양"
+  ],
+  "summary": "진로 특성 탐색, 직업 세계와 고등학교 유형, 진로 계획",
   "file": "curriculum/09_수능외_교과/39_중_선택_진로와_직업.md",
   "source_doc": "[별책18] 중학교 선택 교과 교육과정",
   "prerequisites": [],
@@ -6746,6 +7633,10 @@
   "typical_grade": "중1~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "교양"
+  ],
+  "summary": "건강생활, 중독 예방, 성 건강, 응급처치, 건강권",
   "file": "curriculum/09_수능외_교과/40_중_선택_보건.md",
   "source_doc": "[별책18] 중학교 선택 교과 교육과정",
   "prerequisites": [],
@@ -6777,6 +7668,10 @@
   "typical_grade": "중1~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "교양"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/41_중_선택_환경.md",
   "source_doc": "[별책18] 중학교 선택 교과 교육과정",
   "prerequisites": [],
@@ -6808,6 +7703,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "교양"
+  ],
+  "summary": "진로 특성의 통합적 이해, 미래 직업과 요구 역량, 진학·취업 계획",
   "file": "curriculum/09_수능외_교과/42_고_일반선택_진로와_직업.md",
   "source_doc": "[별책19] 고등학교 교양 교과 교육과정",
   "prerequisites": [
@@ -6837,6 +7736,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "교양"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/43_고_일반선택_생태와_환경.md",
   "source_doc": "[별책19] 고등학교 교양 교과 교육과정",
   "prerequisites": [
@@ -6868,6 +7771,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "교양"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/44_고_진로선택_인간과_철학.md",
   "source_doc": "[별책19] 고등학교 교양 교과 교육과정",
   "prerequisites": [],
@@ -6893,6 +7800,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "교양"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/45_고_진로선택_논리와_사고.md",
   "source_doc": "[별책19] 고등학교 교양 교과 교육과정",
   "prerequisites": [],
@@ -6918,6 +7829,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "교양"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/46_고_진로선택_인간과_심리.md",
   "source_doc": "[별책19] 고등학교 교양 교과 교육과정",
   "prerequisites": [],
@@ -6943,6 +7858,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "교양"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/47_고_진로선택_교육의_이해.md",
   "source_doc": "[별책19] 고등학교 교양 교과 교육과정",
   "prerequisites": [],
@@ -6968,6 +7887,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "교양"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/48_고_진로선택_삶과_종교.md",
   "source_doc": "[별책19] 고등학교 교양 교과 교육과정",
   "prerequisites": [],
@@ -6993,6 +7916,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "교양"
+  ],
+  "summary": "생애주기별 건강관리, 중독과 정신건강, 성 건강 쟁점, 심폐소생술, 보건의료 제도",
   "file": "curriculum/09_수능외_교과/49_고_진로선택_보건.md",
   "source_doc": "[별책19] 고등학교 교양 교과 교육과정",
   "prerequisites": [
@@ -7024,6 +7951,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "교양"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/50_고_융합선택_인간과_경제활동.md",
   "source_doc": "[별책19] 고등학교 교양 교과 교육과정",
   "prerequisites": [],
@@ -7049,6 +7980,10 @@
   "typical_grade": "고2~3",
   "suneung_2028": "수능 외",
   "leads_to_exam": [],
+  "tracks": [
+   "교양"
+  ],
+  "summary": "",
   "file": "curriculum/09_수능외_교과/51_고_융합선택_논술.md",
   "source_doc": "[별책19] 고등학교 교양 교과 교육과정",
   "prerequisites": [

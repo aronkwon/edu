@@ -5,6 +5,10 @@
   "domain": "BASE",
   "name": "우리는 누구로 살아갈까",
   "index": 1,
+  "tracks": [
+   "BASE/바른 생활"
+  ],
+  "summary": "학교 생활·학습 습관, 나를 존중하기, 가족과 주변 사람 배려, 생태환경과 더불어 살기",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -22,6 +26,10 @@
   "domain": "BASE",
   "name": "우리는 어디서 살아갈까",
   "index": 2,
+  "tracks": [
+   "BASE/바른 생활"
+  ],
+  "summary": "공동체에서 할 일 실천, 우리나라 사랑, 차이와 다양성 존중, 새로운 활동에 도전",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -39,6 +47,10 @@
   "domain": "BASE",
   "name": "우리는 지금 어떻게 살아갈까",
   "index": 3,
+  "tracks": [
+   "BASE/바른 생활"
+  ],
+  "summary": "지금을 소중히 여기기, 계절 변화에 맞춘 생활, 공동체성, 지속가능한 삶 실천",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -56,6 +68,10 @@
   "domain": "BASE",
   "name": "우리는 무엇을 하며 살아갈까",
   "index": 4,
+  "tracks": [
+   "BASE/바른 생활"
+  ],
+  "summary": "모두를 위한 생활환경 만들기, 열린 태도, 함께 협력하기, 습관 되돌아보기",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -73,6 +89,10 @@
   "domain": "BASE",
   "name": "우리는 누구로 살아갈까",
   "index": 1,
+  "tracks": [
+   "BASE/슬기로운 생활"
+  ],
+  "summary": "학교 안팎 탐색, 나를 설명하기, 가족과 주변 사람 탐구, 사람과 자연이 어우러진 생태",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -90,6 +110,10 @@
   "domain": "BASE",
   "name": "우리는 어디서 살아갈까",
   "index": 2,
+  "tracks": [
+   "BASE/슬기로운 생활"
+  ],
+  "summary": "우리 마을의 모습, 우리나라의 모습과 문화 조사, 다른 나라 탐구, 매체로 세계 탐색",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -107,6 +131,10 @@
   "domain": "BASE",
   "name": "우리는 지금 어떻게 살아갈까",
   "index": 3,
+  "tracks": [
+   "BASE/슬기로운 생활"
+  ],
+  "summary": "하루의 변화, 계절과 생활, 과거·현재·미래, 지속가능성 사례",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -124,6 +152,10 @@
   "domain": "BASE",
   "name": "우리는 무엇을 하며 살아갈까",
   "index": 4,
+  "tracks": [
+   "BASE/슬기로운 생활"
+  ],
+  "summary": "생활도구 탐색, 상상을 매체와 재료로 구현, 주제를 정해 조사, 배움 연결하기",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -141,6 +173,10 @@
   "domain": "BASE",
   "name": "우리는 누구로 살아갈까",
   "index": 1,
+  "tracks": [
+   "BASE/즐거운 생활"
+  ],
+  "summary": "놀이와 건강·안전, 몸의 움직임과 감각, 가족과 어울리기, 자연의 아름다움 감상",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -158,6 +194,10 @@
   "domain": "BASE",
   "name": "우리는 어디서 살아갈까",
   "index": 2,
+  "tracks": [
+   "BASE/즐거운 생활"
+  ],
+  "summary": "문화 예술 향유, 우리나라와 다른 나라의 문화 예술, 다양한 세상 상상·표현",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -175,6 +215,10 @@
   "domain": "BASE",
   "name": "우리는 지금 어떻게 살아갈까",
   "index": 3,
+  "tracks": [
+   "BASE/즐거운 생활"
+  ],
+  "summary": "활기찬 하루, 자연의 변화를 느끼며 놀이, 전통문화 표현, 아동의 권리",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -192,6 +236,10 @@
   "domain": "BASE",
   "name": "우리는 무엇을 하며 살아갈까",
   "index": 4,
+  "tracks": [
+   "BASE/즐거운 생활"
+  ],
+  "summary": "놀잇감 만들기, 상상 놀이, 전시·공연 활동, 경험에 의미 부여",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -209,6 +257,10 @@
   "domain": "KOR",
   "name": "듣기·말하기",
   "index": 1,
+  "tracks": [
+   "KOR/듣기·말하기"
+  ],
+  "summary": "일의 순서를 생각하며 듣고 말하기, 고운 말로 감정 나누기, 말차례 지키기, 바른 자세로 발표",
   "strands": [
    "듣기·말하기"
   ],
@@ -231,6 +283,10 @@
   "domain": "KOR",
   "name": "읽기",
   "index": 2,
+  "tracks": [
+   "KOR/읽기"
+  ],
+  "summary": "글자·단어·문장 소리 내어 읽기, 띄어 읽기, 중심 내용 확인, 인물의 마음 짐작",
   "strands": [
    "읽기"
   ],
@@ -253,6 +309,10 @@
   "domain": "KOR",
   "name": "쓰기",
   "index": 3,
+  "tracks": [
+   "KOR/쓰기"
+  ],
+  "summary": "글자·단어 바르게 쓰기, 생각을 문장으로, 소개하는 글, 겪은 일 쓰기",
   "strands": [
    "쓰기"
   ],
@@ -274,6 +334,10 @@
   "domain": "KOR",
   "name": "문법",
   "index": 4,
+  "tracks": [
+   "KOR/문법"
+  ],
+  "summary": "한글 자모의 이름과 소릿값, 소리와 다른 표기, 문장 부호",
   "strands": [
    "문법"
   ],
@@ -294,6 +358,10 @@
   "domain": "KOR",
   "name": "문학",
   "index": 5,
+  "tracks": [
+   "KOR/문학"
+  ],
+  "summary": "말놀이·낭송, 작품 듣고 느낀 점 말하기, 인물을 상상해 시·노래·그림으로 표현",
   "strands": [
    "문학"
   ],
@@ -315,6 +383,10 @@
   "domain": "KOR",
   "name": "매체",
   "index": 6,
+  "tracks": [
+   "KOR/매체"
+  ],
+  "summary": "일상 매체에 관심 갖기, 경험을 글과 그림으로 표현",
   "strands": [
    "매체"
   ],
@@ -334,6 +406,10 @@
   "domain": "KOR",
   "name": "듣기·말하기",
   "index": 1,
+  "tracks": [
+   "KOR/듣기·말하기"
+  ],
+  "summary": "요약하며 듣기, 원인·결과로 예측, 준언어·비언어 표현, 예의 지켜 대화, 발표, 토의",
   "strands": [
    "듣기·말하기"
   ],
@@ -359,6 +435,10 @@
   "domain": "KOR",
   "name": "읽기",
   "index": 2,
+  "tracks": [
+   "KOR/읽기"
+  ],
+  "summary": "유창하게 읽기, 문단의 중심 생각 간추리기, 질문하며 읽기, 사실과 의견 구분, 출처 판단",
   "strands": [
    "읽기"
   ],
@@ -384,6 +464,10 @@
   "domain": "KOR",
   "name": "쓰기",
   "index": 3,
+  "tracks": [
+   "KOR/쓰기"
+  ],
+  "summary": "중심 문장과 뒷받침 문장으로 문단 쓰기, 보고하는 글, 의견을 밝히는 글, 마음을 전하는 글",
   "strands": [
    "쓰기"
   ],
@@ -408,6 +492,10 @@
   "domain": "KOR",
   "name": "문법",
   "index": 4,
+  "tracks": [
+   "KOR/문법"
+  ],
+  "summary": "단어의 의미 관계, 국어사전 활용, 기본 문장의 짜임, 높임·지시·접속 표현",
   "strands": [
    "문법"
   ],
@@ -432,6 +520,10 @@
   "domain": "KOR",
   "name": "문학",
   "index": 5,
+  "tracks": [
+   "KOR/문학"
+  ],
+  "summary": "인물과 이야기 흐름 따라 감상, 작품 세계와 현실 비교, 감각적 표현",
   "strands": [
    "문학"
   ],
@@ -456,6 +548,10 @@
   "domain": "KOR",
   "name": "매체",
   "index": 6,
+  "tracks": [
+   "KOR/매체"
+  ],
+  "summary": "인터넷 자료 탐색·선택, 간단한 발표 자료 만들기, 매체 소통 윤리",
   "strands": [
    "매체"
   ],
@@ -478,6 +574,10 @@
   "domain": "KOR",
   "name": "듣기·말하기",
   "index": 1,
+  "tracks": [
+   "KOR/듣기·말하기"
+  ],
+  "summary": "생략된 내용 추론, 근거의 타당성 평가하며 듣기, 면담, 매체 활용 발표, 토의·토론",
   "strands": [
    "듣기·말하기"
   ],
@@ -504,6 +604,10 @@
   "domain": "KOR",
   "name": "읽기",
   "index": 2,
+  "tracks": [
+   "KOR/읽기"
+  ],
+  "summary": "글 구조를 고려해 요약, 생략·함축 내용 추론, 타당성·적절성 평가, 다양한 관점의 글로 문제 해결",
   "strands": [
    "읽기"
   ],
@@ -528,6 +632,10 @@
   "domain": "KOR",
   "name": "쓰기",
   "index": 3,
+  "tracks": [
+   "KOR/쓰기"
+  ],
+  "summary": "설명하는 글, 근거와 출처를 밝혀 주장하는 글, 체험 감상문, 통일성 있게 고쳐 쓰기",
   "strands": [
    "쓰기"
   ],
@@ -553,6 +661,10 @@
   "domain": "KOR",
   "name": "문법",
   "index": 4,
+  "tracks": [
+   "KOR/문법"
+  ],
+  "summary": "음성·문자 언어의 특성, 표준어와 방언, 고유어·관용 표현, 문장 성분과 호응, 시간 표현",
   "strands": [
    "문법"
   ],
@@ -578,6 +690,10 @@
   "domain": "KOR",
   "name": "문학",
   "index": 5,
+  "tracks": [
+   "KOR/문학"
+  ],
+  "summary": "작가의 의도, 비유적 표현, 소설·극의 인물·사건·배경, 경험을 갈래에 맞게 표현",
   "strands": [
    "문학"
   ],
@@ -603,6 +719,10 @@
   "domain": "KOR",
   "name": "매체",
   "index": 6,
+  "tracks": [
+   "KOR/매체"
+  ],
+  "summary": "정보 검색, 뉴스·정보 매체의 신뢰성 평가, 복합양식 매체 자료 제작",
   "strands": [
    "매체"
   ],
@@ -626,6 +746,10 @@
   "domain": "KOR",
   "name": "듣기·말하기",
   "index": 1,
+  "tracks": [
+   "KOR/듣기·말하기"
+  ],
+  "summary": "의도·관점 추론, 설득 전략 비판, 공감하며 대화, 면담·발표, 토의, 반론을 고려한 토론, 갈등 조정",
   "strands": [
    "듣기·말하기"
   ],
@@ -656,6 +780,10 @@
   "domain": "KOR",
   "name": "읽기",
   "index": 2,
+  "tracks": [
+   "KOR/읽기"
+  ],
+  "summary": "사회적 독서, 구조를 고려한 요약, 숨은 의도·관점 추론, 복합양식 자료 평가, 설명·논증 방법, 주제 통합적 읽기",
   "strands": [
    "읽기"
   ],
@@ -683,6 +811,10 @@
   "domain": "KOR",
   "name": "쓰기",
   "index": 3,
+  "tracks": [
+   "KOR/쓰기"
+  ],
+  "summary": "설명 방법을 활용한 글, 복수 자료로 정보 전달, 근거를 갖춘 주장하는 글, 정서 표현, 쓰기 과정 점검",
   "strands": [
    "쓰기"
   ],
@@ -711,6 +843,10 @@
   "domain": "KOR",
   "name": "문법",
   "index": 4,
+  "tracks": [
+   "KOR/문법"
+  ],
+  "summary": "음운·문자 체계, 단어의 짜임과 새말, 품사, 문장의 짜임, 피동·인용 표현, 한글 맞춤법",
   "strands": [
    "문법"
   ],
@@ -738,6 +874,10 @@
   "domain": "KOR",
   "name": "문학",
   "index": 5,
+  "tracks": [
+   "KOR/문학"
+  ],
+  "summary": "운율·비유·상징, 갈등의 전개, 보는 이·말하는 이, 사회·문화적 상황, 해석의 비교·평가",
   "strands": [
    "문학"
   ],
@@ -766,6 +906,10 @@
   "domain": "KOR",
   "name": "매체",
   "index": 6,
+  "tracks": [
+   "KOR/매체"
+  ],
+  "summary": "대중매체와 인터넷 방송 비교, 상호작용 매체 분석, 영상 제작, 재현 방식·광고 분석, 공정성 평가",
   "strands": [
    "매체"
   ],
@@ -791,6 +935,10 @@
   "domain": "KOR",
   "name": "듣기·말하기",
   "index": 1,
+  "tracks": [
+   "KOR/듣기·말하기"
+  ],
+  "summary": "대화의 원리, 담화 관습 성찰, 필수 쟁점별 논증을 구성하는 토론",
   "strands": [
    "듣기·말하기"
   ],
@@ -812,6 +960,10 @@
   "domain": "KOR",
   "name": "읽기",
   "index": 2,
+  "tracks": [
+   "KOR/읽기"
+  ],
+  "summary": "논증의 타당성 평가와 재구성, 진로 관련 자료의 주제 통합적 읽기",
   "strands": [
    "읽기"
   ],
@@ -833,6 +985,10 @@
   "domain": "KOR",
   "name": "쓰기",
   "index": 3,
+  "tracks": [
+   "KOR/쓰기"
+  ],
+  "summary": "사회적 쟁점에 대한 견해를 밝히는 글, 필자의 개성이 드러나는 글",
   "strands": [
    "쓰기"
   ],
@@ -854,6 +1010,10 @@
   "domain": "KOR",
   "name": "문법",
   "index": 4,
+  "tracks": [
+   "KOR/문법"
+  ],
+  "summary": "언어 실천 양상, 음운 변동, 문법 요소·어휘의 표현 효과",
   "strands": [
    "문법"
   ],
@@ -876,6 +1036,10 @@
   "domain": "KOR",
   "name": "문학",
   "index": 5,
+  "tracks": [
+   "KOR/문학"
+  ],
+  "summary": "문학 소통, 갈래별 형상화 방법, 작품 구성 요소의 유기적 관계",
   "strands": [
    "문학"
   ],
@@ -898,6 +1062,10 @@
   "domain": "KOR",
   "name": "매체",
   "index": 6,
+  "tracks": [
+   "KOR/매체"
+  ],
+  "summary": "사회적 의제를 다룬 매체 비판적 분석, 목적에 맞는 매체 자료 제작",
   "strands": [
    "매체"
   ],
@@ -919,6 +1087,10 @@
   "domain": "KOR",
   "name": "듣기·말하기",
   "index": 1,
+  "tracks": [
+   "KOR/듣기·말하기"
+  ],
+  "summary": "청중을 고려한 발표와 답변, 협상, 말의 영향력을 고려한 책임 있는 말하기",
   "strands": [
    "듣기·말하기"
   ],
@@ -941,6 +1113,10 @@
   "domain": "KOR",
   "name": "읽기",
   "index": 2,
+  "tracks": [
+   "KOR/읽기"
+  ],
+  "summary": "복합양식 글의 관점·표현 평가, 동일 화제의 주제 통합적 읽기, 사회적 독서 활동",
   "strands": [
    "읽기"
   ],
@@ -963,6 +1139,10 @@
   "domain": "KOR",
   "name": "쓰기",
   "index": 3,
+  "tracks": [
+   "KOR/쓰기"
+  ],
+  "summary": "작문 관습 이해, 논증하는 글, 복합양식 자료를 포함한 공동 보고서",
   "strands": [
    "쓰기"
   ],
@@ -985,6 +1165,10 @@
   "domain": "KOR",
   "name": "문법",
   "index": 4,
+  "tracks": [
+   "KOR/문법"
+  ],
+  "summary": "국어의 변화와 국어문화 발전, 한글 맞춤법의 원리",
   "strands": [
    "문법"
   ],
@@ -1006,6 +1190,10 @@
   "domain": "KOR",
   "name": "문학",
   "index": 5,
+  "tracks": [
+   "KOR/문학"
+  ],
+  "summary": "한국 문학사의 흐름, 주체적 해석과 평가",
   "strands": [
    "문학"
   ],
@@ -1027,6 +1215,10 @@
   "domain": "KOR",
   "name": "매체",
   "index": 6,
+  "tracks": [
+   "KOR/매체"
+  ],
+  "summary": "매체 비평 자료의 수용과 제작, 매체 변화가 소통 문화에 끼치는 영향",
   "strands": [
    "매체"
   ],
@@ -1049,6 +1241,11 @@
   "domain": "KOR",
   "name": "화법과 언어",
   "index": 1,
+  "tracks": [
+   "KOR/듣기·말하기",
+   "KOR/문법"
+  ],
+  "summary": "국어의 변화, 표준 발음, 품사·문장 구조, 어휘와 담화, 언어의 공공성, 연설·토의·논증 평가·협상",
   "strands": [
    "듣기·말하기",
    "문법"
@@ -1086,6 +1283,11 @@
   "domain": "KOR",
   "name": "독서와 작문",
   "index": 1,
+  "tracks": [
+   "KOR/읽기",
+   "KOR/쓰기"
+  ],
+  "summary": "추론하며 읽기, 관점·의도 평가, 인문·예술·사회·과학 분야의 글 읽고 쓰기, 정보 전달·논증·정서 표현의 글",
   "strands": [
    "읽기",
    "쓰기"
@@ -1124,6 +1326,10 @@
   "domain": "KOR",
   "name": "문학",
   "index": 1,
+  "tracks": [
+   "KOR/문학"
+  ],
+  "summary": "문학의 갈래와 맥락, 한국 문학의 범위와 변화, 한국·외국 작품 비교, 비평과 재구성·창작",
   "strands": [
    "문학"
   ],
@@ -1155,6 +1361,10 @@
   "domain": "KOR",
   "name": "주제 탐구 독서",
   "index": 1,
+  "tracks": [
+   "KOR/읽기"
+  ],
+  "summary": "진로·학업 주제 선정, 관련 책과 자료의 신뢰성 판단, 종합적 읽기로 관점 형성, 결과 공유",
   "strands": [
    "읽기"
   ],
@@ -1179,6 +1389,11 @@
   "domain": "KOR",
   "name": "문학과 영상",
   "index": 1,
+  "tracks": [
+   "KOR/문학",
+   "KOR/매체"
+  ],
+  "summary": "문학과 영상의 형상화 방법, 작품과 영상물의 영향 관계, 비교·통합적 수용, 창작과 윤리적 책임",
   "strands": [
    "문학",
    "매체"
@@ -1208,6 +1423,11 @@
   "domain": "KOR",
   "name": "직무 의사소통",
   "index": 1,
+  "tracks": [
+   "KOR/듣기·말하기",
+   "KOR/쓰기"
+  ],
+  "summary": "직무 상황의 자기소개, 정보 수집·관리·표현, 의사소통 갈등 해결, 협업과 의사 결정",
   "strands": [
    "듣기·말하기",
    "쓰기"
@@ -1237,6 +1457,12 @@
   "domain": "KOR",
   "name": "독서 토론과 글쓰기",
   "index": 1,
+  "tracks": [
+   "KOR/읽기",
+   "KOR/쓰기",
+   "KOR/듣기·말하기"
+  ],
+  "summary": "책 선정과 질문 생성, 대화·토의·토론으로 관점 나누기, 토론을 바탕으로 한 글쓰기",
   "strands": [
    "읽기",
    "쓰기"
@@ -1262,6 +1488,10 @@
   "domain": "KOR",
   "name": "매체 의사소통",
   "index": 1,
+  "tracks": [
+   "KOR/매체"
+  ],
+  "summary": "시대별 매체 환경, 디지털 매체와 청소년 문화, 영화·게임·웹툰의 재현 방식, 신뢰성 평가, 설득 매체 제작",
   "strands": [
    "매체"
   ],
@@ -1286,6 +1516,10 @@
   "domain": "KOR",
   "name": "언어생활 탐구",
   "index": 1,
+  "tracks": [
+   "KOR/문법"
+  ],
+  "summary": "언어생활 탐구 주제 발견과 절차, 교과 언어 자료, 정체성과 관계 형성, 사회적 담론, 공공 언어",
   "strands": [
    "문법"
   ],
@@ -1310,6 +1544,10 @@
   "domain": "MATH",
   "name": "수와 연산",
   "index": 1,
+  "tracks": [
+   "MATH/수와 연산"
+  ],
+  "summary": "네 자리 이하의 수, 가르기와 모으기, 두 자리 수의 덧셈·뺄셈, 곱셈구구",
   "strands": [
    "수와 연산"
   ],
@@ -1339,6 +1577,10 @@
   "domain": "MATH",
   "name": "변화와 관계",
   "index": 2,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "물체·무늬·수의 배열에서 규칙 찾고 만들기",
   "strands": [
    "변화와 관계"
   ],
@@ -1358,6 +1600,10 @@
   "domain": "MATH",
   "name": "도형과 측정",
   "index": 3,
+  "tracks": [
+   "MATH/도형과 측정"
+  ],
+  "summary": "입체·평면 모양, 길이·들이·무게·넓이 비교, 시각과 시간, cm와 m",
   "strands": [
    "도형과 측정"
   ],
@@ -1389,6 +1635,10 @@
   "domain": "MATH",
   "name": "자료와 가능성",
   "index": 4,
+  "tracks": [
+   "MATH/자료와 가능성"
+  ],
+  "summary": "기준에 따라 분류하기, 표와 ○·×·/ 그래프",
   "strands": [
    "자료와 가능성"
   ],
@@ -1409,6 +1659,10 @@
   "domain": "MATH",
   "name": "수와 연산",
   "index": 1,
+  "tracks": [
+   "MATH/수와 연산"
+  ],
+  "summary": "다섯 자리 이상의 수, 세 자리 수의 덧셈·뺄셈, 곱셈과 나눗셈, 분수와 소수, 분모가 같은 분수·소수의 덧셈·뺄셈",
   "strands": [
    "수와 연산"
   ],
@@ -1447,6 +1701,10 @@
   "domain": "MATH",
   "name": "변화와 관계",
   "index": 2,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "규칙을 수나 식으로 나타내기, 계산식의 배열, 등호로 두 양의 관계 나타내기",
   "strands": [
    "변화와 관계"
   ],
@@ -1472,6 +1730,10 @@
   "domain": "MATH",
   "name": "도형과 측정",
   "index": 3,
+  "tracks": [
+   "MATH/도형과 측정"
+  ],
+  "summary": "직선·각·수직과 평행, 원, 여러 가지 삼각형·사각형, 다각형, 평면도형의 이동, mm·km·L·g·각도",
   "strands": [
    "도형과 측정"
   ],
@@ -1518,6 +1780,10 @@
   "domain": "MATH",
   "name": "자료와 가능성",
   "index": 4,
+  "tracks": [
+   "MATH/자료와 가능성"
+  ],
+  "summary": "그림그래프, 막대그래프, 꺾은선그래프",
   "strands": [
    "자료와 가능성"
   ],
@@ -1542,6 +1808,10 @@
   "domain": "MATH",
   "name": "수와 연산",
   "index": 1,
+  "tracks": [
+   "MATH/수와 연산"
+  ],
+  "summary": "혼합 계산, 수의 범위와 어림, 약수와 배수, 약분과 통분, 분수·소수의 사칙계산",
   "strands": [
    "수와 연산"
   ],
@@ -1577,6 +1847,10 @@
   "domain": "MATH",
   "name": "변화와 관계",
   "index": 2,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "대응 관계, 비와 비율(백분율), 비례식과 비례배분",
   "strands": [
    "변화와 관계"
   ],
@@ -1604,6 +1878,10 @@
   "domain": "MATH",
   "name": "도형과 측정",
   "index": 3,
+  "tracks": [
+   "MATH/도형과 측정"
+  ],
+  "summary": "합동과 대칭, 직육면체·각기둥·각뿔·원기둥·원뿔·구, 쌓기나무, 둘레와 넓이, 원주율, 겉넓이와 부피",
   "strands": [
    "도형과 측정"
   ],
@@ -1646,6 +1924,10 @@
   "domain": "MATH",
   "name": "자료와 가능성",
   "index": 4,
+  "tracks": [
+   "MATH/자료와 가능성"
+  ],
+  "summary": "평균, 띠그래프와 원그래프, 사건이 일어날 가능성",
   "strands": [
    "자료와 가능성"
   ],
@@ -1672,6 +1954,10 @@
   "domain": "MATH",
   "name": "수와 연산",
   "index": 1,
+  "tracks": [
+   "MATH/수와 연산"
+  ],
+  "summary": "소인수분해, 정수와 유리수, 순환소수, 제곱근과 실수, 근호를 포함한 계산",
   "strands": [
    "수와 연산"
   ],
@@ -1710,6 +1996,10 @@
   "domain": "MATH",
   "name": "변화와 관계",
   "index": 2,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "문자와 식, 일차방정식·부등식, 연립방정식, 정비례·반비례, 일차함수, 인수분해, 이차방정식, 이차함수",
   "strands": [
    "변화와 관계"
   ],
@@ -1768,6 +2058,10 @@
   "domain": "MATH",
   "name": "도형과 측정",
   "index": 3,
+  "tracks": [
+   "MATH/도형과 측정"
+  ],
+  "summary": "기본 도형과 작도, 합동, 다면체와 회전체, 삼각형·사각형의 성질, 닮음, 피타고라스 정리, 삼각비, 원의 성질",
   "strands": [
    "도형과 측정"
   ],
@@ -1814,6 +2108,10 @@
   "domain": "MATH",
   "name": "자료와 가능성",
   "index": 4,
+  "tracks": [
+   "MATH/자료와 가능성"
+  ],
+  "summary": "대푯값, 도수분포와 상대도수, 경우의 수와 확률, 분산과 표준편차, 상자그림, 산점도와 상관관계",
   "strands": [
    "자료와 가능성"
   ],
@@ -1850,6 +2148,10 @@
   "domain": "MATH",
   "name": "다항식",
   "index": 1,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "다항식의 사칙연산, 항등식과 나머지정리, 인수분해",
   "strands": [
    "변화와 관계"
   ],
@@ -1875,6 +2177,10 @@
   "domain": "MATH",
   "name": "방정식과 부등식",
   "index": 2,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "복소수, 판별식과 근과 계수의 관계, 이차방정식과 이차함수, 삼·사차방정식, 연립·이차부등식",
   "strands": [
    "변화와 관계"
   ],
@@ -1910,6 +2216,10 @@
   "domain": "MATH",
   "name": "경우의 수",
   "index": 3,
+  "tracks": [
+   "MATH/자료와 가능성"
+  ],
+  "summary": "합의 법칙과 곱의 법칙, 순열, 조합",
   "strands": [
    "자료와 가능성"
   ],
@@ -1934,6 +2244,10 @@
   "domain": "MATH",
   "name": "행렬",
   "index": 4,
+  "tracks": [
+   "MATH/수와 연산"
+  ],
+  "summary": "행렬의 뜻, 행렬의 연산",
   "strands": [
    "수와 연산"
   ],
@@ -1957,6 +2271,10 @@
   "domain": "MATH",
   "name": "도형의 방정식",
   "index": 1,
+  "tracks": [
+   "MATH/도형과 측정"
+  ],
+  "summary": "내분점, 두 직선의 평행·수직, 점과 직선 사이의 거리, 원의 방정식, 평행이동과 대칭이동",
   "strands": [
    "도형과 측정"
   ],
@@ -1991,6 +2309,10 @@
   "domain": "MATH",
   "name": "집합과 명제",
   "index": 2,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "집합과 연산, 명제와 조건, 역과 대우, 충분·필요조건, 귀류법, 절대부등식",
   "strands": [
    "변화와 관계"
   ],
@@ -2020,6 +2342,10 @@
   "domain": "MATH",
   "name": "함수와 그래프",
   "index": 3,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "함수, 합성함수와 역함수, 유리함수, 무리함수",
   "strands": [
    "변화와 관계"
   ],
@@ -2053,6 +2379,10 @@
   "domain": "MATH",
   "name": "다항식",
   "index": 1,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "공통수학1 '다항식'과 같은 주제를 기초 수준으로",
   "strands": [
    "변화와 관계"
   ],
@@ -2078,6 +2408,10 @@
   "domain": "MATH",
   "name": "방정식과 부등식",
   "index": 2,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "공통수학1 '방정식과 부등식'과 같은 주제를 기초 수준으로",
   "strands": [
    "변화와 관계"
   ],
@@ -2111,6 +2445,10 @@
   "domain": "MATH",
   "name": "경우의 수",
   "index": 3,
+  "tracks": [
+   "MATH/자료와 가능성"
+  ],
+  "summary": "공통수학1 '경우의 수'와 같은 주제를 기초 수준으로",
   "strands": [
    "자료와 가능성"
   ],
@@ -2135,6 +2473,10 @@
   "domain": "MATH",
   "name": "행렬",
   "index": 4,
+  "tracks": [
+   "MATH/수와 연산"
+  ],
+  "summary": "공통수학1 '행렬'과 같은 주제를 기초 수준으로",
   "strands": [
    "수와 연산"
   ],
@@ -2158,6 +2500,10 @@
   "domain": "MATH",
   "name": "도형의 방정식",
   "index": 1,
+  "tracks": [
+   "MATH/도형과 측정"
+  ],
+  "summary": "공통수학2 '도형의 방정식'과 같은 주제를 기초 수준으로",
   "strands": [
    "도형과 측정"
   ],
@@ -2192,6 +2538,10 @@
   "domain": "MATH",
   "name": "집합과 명제",
   "index": 2,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "공통수학2 '집합과 명제'와 같은 주제를 기초 수준으로",
   "strands": [
    "변화와 관계"
   ],
@@ -2218,6 +2568,10 @@
   "domain": "MATH",
   "name": "함수와 그래프",
   "index": 3,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "공통수학2 '함수와 그래프'와 같은 주제를 기초 수준으로",
   "strands": [
    "변화와 관계"
   ],
@@ -2251,6 +2605,10 @@
   "domain": "MATH",
   "name": "지수함수와 로그함수",
   "index": 1,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "",
   "strands": [
    "변화와 관계"
   ],
@@ -2286,6 +2644,10 @@
   "domain": "MATH",
   "name": "삼각함수",
   "index": 2,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "",
   "strands": [
    "변화와 관계"
   ],
@@ -2312,6 +2674,10 @@
   "domain": "MATH",
   "name": "수열",
   "index": 3,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "",
   "strands": [
    "변화와 관계"
   ],
@@ -2344,6 +2710,10 @@
   "domain": "MATH",
   "name": "함수의 극한과 연속",
   "index": 1,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "",
   "strands": [
    "변화와 관계"
   ],
@@ -2371,6 +2741,10 @@
   "domain": "MATH",
   "name": "미분",
   "index": 2,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "",
   "strands": [
    "변화와 관계"
   ],
@@ -2408,6 +2782,10 @@
   "domain": "MATH",
   "name": "적분",
   "index": 3,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "",
   "strands": [
    "변화와 관계"
   ],
@@ -2434,6 +2812,10 @@
   "domain": "MATH",
   "name": "경우의 수",
   "index": 1,
+  "tracks": [
+   "MATH/자료와 가능성"
+  ],
+  "summary": "중복순열, 같은 것이 있는 순열, 중복조합, 이항정리",
   "strands": [
    "자료와 가능성"
   ],
@@ -2457,6 +2839,10 @@
   "domain": "MATH",
   "name": "확률",
   "index": 2,
+  "tracks": [
+   "MATH/자료와 가능성"
+  ],
+  "summary": "",
   "strands": [
    "자료와 가능성"
   ],
@@ -2484,6 +2870,10 @@
   "domain": "MATH",
   "name": "통계",
   "index": 3,
+  "tracks": [
+   "MATH/자료와 가능성"
+  ],
+  "summary": "",
   "strands": [
    "자료와 가능성"
   ],
@@ -2512,6 +2902,10 @@
   "domain": "MATH",
   "name": "이차곡선",
   "index": 1,
+  "tracks": [
+   "MATH/도형과 측정"
+  ],
+  "summary": "",
   "strands": [
    "도형과 측정"
   ],
@@ -2537,6 +2931,10 @@
   "domain": "MATH",
   "name": "공간도형과 공간좌표",
   "index": 2,
+  "tracks": [
+   "MATH/도형과 측정"
+  ],
+  "summary": "",
   "strands": [
    "도형과 측정"
   ],
@@ -2561,6 +2959,10 @@
   "domain": "MATH",
   "name": "벡터",
   "index": 3,
+  "tracks": [
+   "MATH/도형과 측정"
+  ],
+  "summary": "",
   "strands": [
    "도형과 측정"
   ],
@@ -2585,6 +2987,10 @@
   "domain": "MATH",
   "name": "수열의 극한",
   "index": 1,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "",
   "strands": [
    "변화와 관계"
   ],
@@ -2608,6 +3014,10 @@
   "domain": "MATH",
   "name": "미분법",
   "index": 2,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "",
   "strands": [
    "변화와 관계"
   ],
@@ -2642,6 +3052,10 @@
   "domain": "MATH",
   "name": "적분법",
   "index": 3,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "",
   "strands": [
    "변화와 관계"
   ],
@@ -2668,6 +3082,11 @@
   "domain": "MATH",
   "name": "수와 경제",
   "index": 1,
+  "tracks": [
+   "MATH/수와 연산",
+   "MATH/변화와 관계"
+  ],
+  "summary": "",
   "strands": [
    "변화와 관계",
    "수와 경제"
@@ -2692,6 +3111,10 @@
   "domain": "MATH",
   "name": "함수와 경제",
   "index": 2,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "",
   "strands": [
    "변화와 관계",
    "함수와 경제"
@@ -2717,6 +3140,10 @@
   "domain": "MATH",
   "name": "행렬과 경제",
   "index": 3,
+  "tracks": [
+   "MATH/수와 연산"
+  ],
+  "summary": "",
   "strands": [
    "수와 연산",
    "행렬과 경제"
@@ -2739,6 +3166,10 @@
   "domain": "MATH",
   "name": "미분과 경제",
   "index": 4,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "",
   "strands": [
    "변화와 관계",
    "미분과 경제"
@@ -2761,6 +3192,10 @@
   "domain": "MATH",
   "name": "인공지능과 빅데이터",
   "index": 1,
+  "tracks": [
+   "MATH/자료와 가능성"
+  ],
+  "summary": "",
   "strands": [
    "자료와 가능성",
    "인공지능과 빅데이터"
@@ -2783,6 +3218,10 @@
   "domain": "MATH",
   "name": "텍스트 데이터 처리",
   "index": 2,
+  "tracks": [
+   "MATH/수와 연산"
+  ],
+  "summary": "",
   "strands": [
    "수와 연산",
    "텍스트 데이터 처리"
@@ -2805,6 +3244,10 @@
   "domain": "MATH",
   "name": "이미지 데이터 처리",
   "index": 3,
+  "tracks": [
+   "MATH/수와 연산"
+  ],
+  "summary": "",
   "strands": [
    "수와 연산",
    "이미지 데이터 처리"
@@ -2827,6 +3270,10 @@
   "domain": "MATH",
   "name": "예측과 최적화",
   "index": 4,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "",
   "strands": [
    "변화와 관계",
    "예측과 최적화"
@@ -2850,6 +3297,10 @@
   "domain": "MATH",
   "name": "인공지능과 수학 탐구",
   "index": 5,
+  "tracks": [
+   "MATH/수학 탐구·활용"
+  ],
+  "summary": "",
   "strands": [
    "인공지능과 수학 탐구"
   ],
@@ -2867,6 +3318,10 @@
   "domain": "MATH",
   "name": "수와 연산",
   "index": 1,
+  "tracks": [
+   "MATH/수와 연산"
+  ],
+  "summary": "직무 상황의 사칙연산, 어림, 단위 환산",
   "strands": [
    "수와 연산"
   ],
@@ -2887,6 +3342,10 @@
   "domain": "MATH",
   "name": "변화와 관계",
   "index": 2,
+  "tracks": [
+   "MATH/변화와 관계"
+  ],
+  "summary": "직무 상황의 비와 비율, 대응 관계, 그래프 해석, 일차방정식·부등식 활용",
   "strands": [
    "변화와 관계"
   ],
@@ -2909,6 +3368,10 @@
   "domain": "MATH",
   "name": "도형과 측정",
   "index": 3,
+  "tracks": [
+   "MATH/도형과 측정"
+  ],
+  "summary": "겨냥도와 전개도, 도형의 이동·합동·닮음, 둘레·넓이·겉넓이·부피",
   "strands": [
    "도형과 측정"
   ],
@@ -2931,6 +3394,10 @@
   "domain": "MATH",
   "name": "자료와 가능성",
   "index": 4,
+  "tracks": [
+   "MATH/자료와 가능성"
+  ],
+  "summary": "경우의 수, 가능성의 수치화, 표와 그래프로 정리·해석",
   "strands": [
    "자료와 가능성"
   ],
@@ -2953,6 +3420,10 @@
   "domain": "MATH",
   "name": "예술과 수학",
   "index": 1,
+  "tracks": [
+   "MATH/수학 탐구·활용"
+  ],
+  "summary": "",
   "strands": [
    "예술과 수학"
   ],
@@ -2972,6 +3443,10 @@
   "domain": "MATH",
   "name": "생활과 수학",
   "index": 2,
+  "tracks": [
+   "MATH/수학 탐구·활용"
+  ],
+  "summary": "",
   "strands": [
    "생활과 수학"
   ],
@@ -2991,6 +3466,10 @@
   "domain": "MATH",
   "name": "사회와 수학",
   "index": 3,
+  "tracks": [
+   "MATH/수학 탐구·활용"
+  ],
+  "summary": "",
   "strands": [
    "사회와 수학"
   ],
@@ -3010,6 +3489,10 @@
   "domain": "MATH",
   "name": "환경과 수학",
   "index": 4,
+  "tracks": [
+   "MATH/수학 탐구·활용"
+  ],
+  "summary": "",
   "strands": [
    "환경과 수학"
   ],
@@ -3029,6 +3512,10 @@
   "domain": "MATH",
   "name": "통계와 통계적 문제",
   "index": 1,
+  "tracks": [
+   "MATH/자료와 가능성"
+  ],
+  "summary": "",
   "strands": [
    "자료와 가능성",
    "통계와 통계적 문제"
@@ -3052,6 +3539,10 @@
   "domain": "MATH",
   "name": "자료의 수집과 정리",
   "index": 2,
+  "tracks": [
+   "MATH/자료와 가능성"
+  ],
+  "summary": "",
   "strands": [
    "자료의 수집과 정리"
   ],
@@ -3071,6 +3562,10 @@
   "domain": "MATH",
   "name": "자료의 분석",
   "index": 3,
+  "tracks": [
+   "MATH/자료와 가능성"
+  ],
+  "summary": "",
   "strands": [
    "자료의 분석"
   ],
@@ -3090,6 +3585,10 @@
   "domain": "MATH",
   "name": "통계적 탐구",
   "index": 4,
+  "tracks": [
+   "MATH/자료와 가능성"
+  ],
+  "summary": "",
   "strands": [
    "통계적 탐구"
   ],
@@ -3107,6 +3606,10 @@
   "domain": "MATH",
   "name": "과제 탐구의 이해",
   "index": 1,
+  "tracks": [
+   "MATH/수학 탐구·활용"
+  ],
+  "summary": "",
   "strands": [
    "과제 탐구의 이해"
   ],
@@ -3124,6 +3627,10 @@
   "domain": "MATH",
   "name": "과제 탐구의 방법과 절차",
   "index": 2,
+  "tracks": [
+   "MATH/수학 탐구·활용"
+  ],
+  "summary": "",
   "strands": [
    "과제 탐구의 방법과 절차"
   ],
@@ -3143,6 +3650,10 @@
   "domain": "MATH",
   "name": "과제 탐구의 실행 및 평가",
   "index": 3,
+  "tracks": [
+   "MATH/수학 탐구·활용"
+  ],
+  "summary": "",
   "strands": [
    "과제 탐구의 실행 및 평가"
   ],
@@ -3162,6 +3673,10 @@
   "domain": "ENG",
   "name": "이해",
   "index": 1,
+  "tracks": [
+   "ENG/이해"
+  ],
+  "summary": "알파벳과 쉬운 단어의 소리, 대소문자 읽기, 강세·리듬·억양, 소리와 철자, 자기 주변 주제의 주요 정보",
   "strands": [
    "이해"
   ],
@@ -3189,6 +3704,10 @@
   "domain": "ENG",
   "name": "표현",
   "index": 2,
+  "tracks": [
+   "ENG/표현"
+  ],
+  "summary": "강세·리듬에 맞춰 따라 말하기, 대소문자와 쉬운 단어 쓰기, 자신·주변 소개, 감정 표현, 묻고 답하기",
   "strands": [
    "표현"
   ],
@@ -3216,6 +3735,10 @@
   "domain": "ENG",
   "name": "이해",
   "index": 1,
+  "tracks": [
+   "ENG/이해"
+  ],
+  "summary": "간단한 문장 소리 내어 읽기, 일상생활 주제의 세부 정보·중심 내용·사건 순서 파악",
   "strands": [
    "이해"
   ],
@@ -3245,6 +3768,10 @@
   "domain": "ENG",
   "name": "표현",
   "index": 2,
+  "tracks": [
+   "ENG/표현"
+  ],
+  "summary": "간단한 문장으로 소개·묘사, 장소·순서 설명, 감정·의견·경험 표현, 예시문을 참고한 짧은 글",
   "strands": [
    "표현"
   ],
@@ -3274,6 +3801,10 @@
   "domain": "ENG",
   "name": "이해",
   "index": 1,
+  "tracks": [
+   "ENG/이해"
+  ],
+  "summary": "연음·축약, 친숙한 주제의 세부 정보·중심 내용, 논리적 관계, 감정·의도·함축 의미 추론",
   "strands": [
    "이해"
   ],
@@ -3304,6 +3835,10 @@
   "domain": "ENG",
   "name": "표현",
   "index": 2,
+  "tracks": [
+   "ENG/표현"
+  ],
+  "summary": "감정 묘사, 사실·경험·계획 설명, 의견 주장, 요약, 일기·편지·이메일 쓰기",
   "strands": [
    "표현"
   ],
@@ -3335,6 +3870,10 @@
   "domain": "ENG",
   "name": "이해",
   "index": 1,
+  "tracks": [
+   "ENG/이해"
+  ],
+  "summary": "세부 정보, 주제·요지, 분위기·심정·의도 추론, 논리적 관계, 함축 의미, 전개 방식",
   "strands": [
    "이해"
   ],
@@ -3362,6 +3901,10 @@
   "domain": "ENG",
   "name": "표현",
   "index": 2,
+  "tracks": [
+   "ENG/표현"
+  ],
+  "summary": "도표·사진으로 설명, 사실·경험·계획 전달, 생각·감상 표현, 요약, 표현 점검",
   "strands": [
    "표현"
   ],
@@ -3389,6 +3932,10 @@
   "domain": "ENG",
   "name": "이해",
   "index": 1,
+  "tracks": [
+   "ENG/이해"
+  ],
+  "summary": "공통영어1의 이해 활동을 심화하고, 다양한 매체의 말이나 글을 비판적으로 이해",
   "strands": [
    "이해"
   ],
@@ -3419,6 +3966,10 @@
   "domain": "ENG",
   "name": "표현",
   "index": 2,
+  "tracks": [
+   "ENG/표현"
+  ],
+  "summary": "공통영어1의 표현 활동을 심화하고, 소통 목적에 맞는 표현과 협력적 문제 해결",
   "strands": [
    "표현"
   ],
@@ -3449,6 +4000,10 @@
   "domain": "ENG",
   "name": "이해",
   "index": 1,
+  "tracks": [
+   "ENG/이해"
+  ],
+  "summary": "세부 정보, 주제·요지, 의도·목적과 심정, 절차·순서, 전개 구조 (기초 수준)",
   "strands": [
    "이해"
   ],
@@ -3476,6 +4031,10 @@
   "domain": "ENG",
   "name": "표현",
   "index": 2,
+  "tracks": [
+   "ENG/표현"
+  ],
+  "summary": "사실 정보 설명, 경험 묘사, 의견·감정 표현, 서식에 맞게 쓰기 (기초 수준)",
   "strands": [
    "표현"
   ],
@@ -3503,6 +4062,10 @@
   "domain": "ENG",
   "name": "이해",
   "index": 1,
+  "tracks": [
+   "ENG/이해"
+  ],
+  "summary": "기본영어1을 심화: 근거를 찾아 의도·심정 파악, 전개 구조와 논리적 관계",
   "strands": [
    "이해"
   ],
@@ -3530,6 +4093,10 @@
   "domain": "ENG",
   "name": "표현",
   "index": 2,
+  "tracks": [
+   "ENG/표현"
+  ],
+  "summary": "기본영어1을 심화: 근거를 들어 의견 표현, 서식을 활용해 쓰기",
   "strands": [
    "표현"
   ],
@@ -3557,6 +4124,10 @@
   "domain": "ENG",
   "name": "이해",
   "index": 1,
+  "tracks": [
+   "ENG/이해"
+  ],
+  "summary": "세부 정보, 주제·요지, 심정·의도, 논리적 관계, 함축 의미, 전개 방식·구조",
   "strands": [
    "이해"
   ],
@@ -3588,6 +4159,10 @@
   "domain": "ENG",
   "name": "표현",
   "index": 2,
+  "tracks": [
+   "ENG/표현"
+  ],
+  "summary": "사실·경험 설명, 의견·감정 표현, 요약, 서신·신청서·지원서 작성, 고쳐 쓰기",
   "strands": [
    "표현"
   ],
@@ -3620,6 +4195,10 @@
   "domain": "ENG",
   "name": "이해",
   "index": 1,
+  "tracks": [
+   "ENG/이해"
+  ],
+  "summary": "다양한 주제·유형의 글: 주제·요지, 심정·의도, 논리적 관계 추론, 함축 의미, 전개 구조",
   "strands": [
    "이해"
   ],
@@ -3645,6 +4224,10 @@
   "domain": "ENG",
   "name": "표현",
   "index": 2,
+  "tracks": [
+   "ENG/표현"
+  ],
+  "summary": "감상 표현, 의견·주장 제시, 재구성 요약, 논리적 설득, 자기소개서·이력서·보고서 작성",
   "strands": [
    "표현"
   ],
@@ -3671,6 +4254,10 @@
   "domain": "ENG",
   "name": "독해",
   "index": 1,
+  "tracks": [
+   "ENG/이해"
+  ],
+  "summary": "글의 세부 정보·주제·요지, 심정·의도, 논리적 관계, 함축 의미, 전개 방식",
   "strands": [
    "이해",
    "독해"
@@ -3700,6 +4287,10 @@
   "domain": "ENG",
   "name": "작문",
   "index": 2,
+  "tracks": [
+   "ENG/표현"
+  ],
+  "summary": "사실·경험 설명, 의견 제시, 요약, 자기소개서·이력서·이메일 작성",
   "strands": [
    "표현",
    "작문"
@@ -3728,6 +4319,10 @@
   "domain": "ENG",
   "name": "영미 문학 읽기",
   "index": 1,
+  "tracks": [
+   "ENG/이해"
+  ],
+  "summary": "다양한 장르의 영미 문학 요약, 인물의 의도, 작품 구조, 시의 비유 표현, 비평과 감상",
   "strands": [
    "이해"
   ],
@@ -3753,6 +4348,10 @@
   "domain": "ENG",
   "name": "발표",
   "index": 1,
+  "tracks": [
+   "ENG/표현"
+  ],
+  "summary": "",
   "strands": [
    "표현"
   ],
@@ -3778,6 +4377,10 @@
   "domain": "ENG",
   "name": "토론",
   "index": 2,
+  "tracks": [
+   "ENG/표현"
+  ],
+  "summary": "",
   "strands": [
    "표현"
   ],
@@ -3803,6 +4406,10 @@
   "domain": "ENG",
   "name": "이해",
   "index": 1,
+  "tracks": [
+   "ENG/이해"
+  ],
+  "summary": "기초 학문 분야 주제, 다양한 장르, 이어질 내용 예측, 의견·주장의 비판적 평가",
   "strands": [
    "이해"
   ],
@@ -3828,6 +4435,10 @@
   "domain": "ENG",
   "name": "표현",
   "index": 2,
+  "tracks": [
+   "ENG/표현"
+  ],
+  "summary": "사실 기술, 감상 표현, 토의, 비교·대조, 매체 정보를 재구성한 발표",
   "strands": [
    "표현"
   ],
@@ -3853,6 +4464,10 @@
   "domain": "ENG",
   "name": "독해",
   "index": 1,
+  "tracks": [
+   "ENG/이해"
+  ],
+  "summary": "기초 학문 주제의 글, 서사·운문·문학 작품, 글 구조 비교·분석, 비판적 읽기",
   "strands": [
    "독해"
   ],
@@ -3879,6 +4494,10 @@
   "domain": "ENG",
   "name": "작문",
   "index": 2,
+  "tracks": [
+   "ENG/표현"
+  ],
+  "summary": "기초 학문 주제의 설명문, 감상문, 설득하는 글, 매체 정보 분석·종합·비평",
   "strands": [
    "작문"
   ],
@@ -3904,6 +4523,11 @@
   "domain": "ENG",
   "name": "직무 영어",
   "index": 1,
+  "tracks": [
+   "ENG/이해",
+   "ENG/표현"
+  ],
+  "summary": "진로·직무 관련 말과 글의 주요 내용, 절차와 순서, 직무 정보 묻고 답하기, 직무 서식 작성",
   "strands": [
    "이해",
    "표현"
@@ -3931,6 +4555,10 @@
   "domain": "ENG",
   "name": "실생활 영어 회화",
   "index": 1,
+  "tracks": [
+   "ENG/표현"
+  ],
+  "summary": "실생활 대화의 핵심 정보와 의도, 소개·묘사·절차 설명, 상황에 맞게 대화 이어 가기",
   "strands": [
    "표현"
   ],
@@ -3957,6 +4585,11 @@
   "domain": "ENG",
   "name": "미디어 영어",
   "index": 1,
+  "tracks": [
+   "ENG/이해",
+   "ENG/표현"
+  ],
+  "summary": "영어 검색 엔진 활용, 미디어 정보 요약·비판적 분석, 콘텐츠 제작, 출처 확인",
   "strands": [
    "이해"
   ],
@@ -3984,6 +4617,11 @@
   "domain": "ENG",
   "name": "세계 문화와 영어",
   "index": 1,
+  "tracks": [
+   "ENG/이해",
+   "ENG/표현"
+  ],
+  "summary": "문화 정보 이해, 문화의 보편성과 특수성, 다른 문화권의 관습과 가치, 세계 영어, 문화 콘텐츠 제작",
   "strands": [
    "이해"
   ],
@@ -4011,6 +4649,11 @@
   "domain": "KHIS",
   "name": "역사 학습의 기초",
   "index": 1,
+  "tracks": [
+   "KHIS/역사 탐구",
+   "SOC/역사"
+  ],
+  "summary": "",
   "strands": [
    "역사 탐구의 기초",
    "통합적 관점",
@@ -4036,6 +4679,11 @@
   "domain": "KHIS",
   "name": "문명의 발생과 고대 세계의 형성",
   "index": 2,
+  "tracks": [
+   "KHIS/세계사(중학교)",
+   "SOC/역사"
+  ],
+  "summary": "",
   "strands": [
    "역사 탐구의 기초",
    "세계사"
@@ -4060,6 +4708,11 @@
   "domain": "KHIS",
   "name": "세계 종교의 확산과 지역 문화의 발전",
   "index": 3,
+  "tracks": [
+   "KHIS/세계사(중학교)",
+   "SOC/역사"
+  ],
+  "summary": "",
   "strands": [
    "세계사"
   ],
@@ -4083,6 +4736,11 @@
   "domain": "KHIS",
   "name": "지역 세계의 교류와 변화",
   "index": 4,
+  "tracks": [
+   "KHIS/세계사(중학교)",
+   "SOC/역사"
+  ],
+  "summary": "",
   "strands": [
    "세계사"
   ],
@@ -4106,6 +4764,11 @@
   "domain": "KHIS",
   "name": "제국주의와 국민 국가 건설 운동",
   "index": 5,
+  "tracks": [
+   "KHIS/세계사(중학교)",
+   "SOC/역사"
+  ],
+  "summary": "",
   "strands": [
    "세계사"
   ],
@@ -4130,6 +4793,11 @@
   "domain": "KHIS",
   "name": "세계 대전과 사회 변동",
   "index": 6,
+  "tracks": [
+   "KHIS/세계사(중학교)",
+   "SOC/역사"
+  ],
+  "summary": "",
   "strands": [
    "세계사"
   ],
@@ -4153,6 +4821,11 @@
   "domain": "KHIS",
   "name": "현대 세계의 전개와 과제",
   "index": 7,
+  "tracks": [
+   "KHIS/세계사(중학교)",
+   "SOC/역사"
+  ],
+  "summary": "",
   "strands": [
    "세계사"
   ],
@@ -4175,6 +4848,10 @@
   "domain": "KHIS",
   "name": "국가의 형성과 발전",
   "index": 8,
+  "tracks": [
+   "KHIS/전근대 한국사"
+  ],
+  "summary": "",
   "strands": [
    "역사 탐구의 기초",
    "선사·고대",
@@ -4200,6 +4877,10 @@
   "domain": "KHIS",
   "name": "통일신라와 발해",
   "index": 9,
+  "tracks": [
+   "KHIS/전근대 한국사"
+  ],
+  "summary": "",
   "strands": [
    "선사·고대",
    "한국사 흐름"
@@ -4224,6 +4905,10 @@
   "domain": "KHIS",
   "name": "고려의 성립과 변천",
   "index": 10,
+  "tracks": [
+   "KHIS/전근대 한국사"
+  ],
+  "summary": "",
   "strands": [
    "고려·조선",
    "한국사 흐름"
@@ -4250,6 +4935,10 @@
   "domain": "KHIS",
   "name": "조선의 성립과 발전",
   "index": 11,
+  "tracks": [
+   "KHIS/전근대 한국사"
+  ],
+  "summary": "",
   "strands": [
    "고려·조선",
    "한국사 흐름"
@@ -4273,6 +4962,10 @@
   "domain": "KHIS",
   "name": "조선 사회의 변동",
   "index": 12,
+  "tracks": [
+   "KHIS/전근대 한국사"
+  ],
+  "summary": "",
   "strands": [
    "고려·조선",
    "근대",
@@ -4299,6 +4992,12 @@
   "domain": "KHIS",
   "name": "근·현대 사회로의 전환",
   "index": 13,
+  "tracks": [
+   "KHIS/근대 한국사",
+   "KHIS/일제 강점기",
+   "KHIS/현대 한국사"
+  ],
+  "summary": "",
   "strands": [
    "근대",
    "일제 강점기",
@@ -4329,6 +5028,10 @@
   "domain": "KHIS",
   "name": "근대 이전 한국사의 이해",
   "index": 1,
+  "tracks": [
+   "KHIS/전근대 한국사"
+  ],
+  "summary": "",
   "strands": [
    "선사·고대",
    "고려·조선",
@@ -4355,6 +5058,10 @@
   "domain": "KHIS",
   "name": "근대 이전 한국사의 탐구",
   "index": 2,
+  "tracks": [
+   "KHIS/전근대 한국사"
+  ],
+  "summary": "",
   "strands": [
    "선사·고대",
    "고려·조선",
@@ -4385,6 +5092,10 @@
   "domain": "KHIS",
   "name": "근대 국가 수립의 노력",
   "index": 3,
+  "tracks": [
+   "KHIS/근대 한국사"
+  ],
+  "summary": "",
   "strands": [
    "근대",
    "한국사 흐름"
@@ -4410,6 +5121,10 @@
   "domain": "KHIS",
   "name": "일제 식민 통치와 민족운동",
   "index": 1,
+  "tracks": [
+   "KHIS/일제 강점기"
+  ],
+  "summary": "",
   "strands": [
    "근대",
    "일제 강점기",
@@ -4439,6 +5154,10 @@
   "domain": "KHIS",
   "name": "대한민국의 발전",
   "index": 2,
+  "tracks": [
+   "KHIS/현대 한국사"
+  ],
+  "summary": "",
   "strands": [
    "현대",
    "한국사 흐름",
@@ -4468,6 +5187,10 @@
   "domain": "KHIS",
   "name": "오늘날의 대한민국",
   "index": 3,
+  "tracks": [
+   "KHIS/현대 한국사"
+  ],
+  "summary": "",
   "strands": [
    "현대",
    "한국사 흐름",
@@ -4492,6 +5215,10 @@
   "domain": "SOC",
   "name": "우리가 사는 곳",
   "index": 1,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-국토와 지역"
   ],
@@ -4512,6 +5239,11 @@
   "domain": "SOC",
   "name": "일상에서 만나는 과거",
   "index": 2,
+  "tracks": [
+   "SOC/역사",
+   "KHIS/역사 탐구"
+  ],
+  "summary": "",
   "strands": [
    "역사 탐구의 기초",
    "선사·고대"
@@ -4534,6 +5266,10 @@
   "domain": "SOC",
   "name": "사회 변화와 다양한 문화",
   "index": 3,
+  "tracks": [
+   "SOC/사회·문화"
+  ],
+  "summary": "",
   "strands": [
    "사회·문화"
   ],
@@ -4553,6 +5289,11 @@
   "domain": "SOC",
   "name": "옛날과 오늘날의 생활 모습",
   "index": 4,
+  "tracks": [
+   "SOC/역사",
+   "KHIS/역사 탐구"
+  ],
+  "summary": "",
   "strands": [
    "고려·조선"
   ],
@@ -4574,6 +5315,10 @@
   "domain": "SOC",
   "name": "지도로 만나는 우리 지역",
   "index": 5,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-국토와 지역"
   ],
@@ -4594,6 +5339,11 @@
   "domain": "SOC",
   "name": "우리 지역의 문화유산",
   "index": 6,
+  "tracks": [
+   "SOC/역사",
+   "KHIS/역사 탐구"
+  ],
+  "summary": "",
   "strands": [
    "선사·고대"
   ],
@@ -4613,6 +5363,10 @@
   "domain": "SOC",
   "name": "경제활동과 지역 간 교류",
   "index": 7,
+  "tracks": [
+   "SOC/경제"
+  ],
+  "summary": "",
   "strands": [
    "경제"
   ],
@@ -4632,6 +5386,10 @@
   "domain": "SOC",
   "name": "민주주의와 자치",
   "index": 8,
+  "tracks": [
+   "SOC/정치·법"
+  ],
+  "summary": "",
   "strands": [
    "정치·민주주의",
    "법·인권"
@@ -4653,6 +5411,10 @@
   "domain": "SOC",
   "name": "지역문제를 해결하고 지역을 알리는 노력",
   "index": 9,
+  "tracks": [
+   "SOC/정치·법"
+  ],
+  "summary": "",
   "strands": [
    "정치·민주주의"
   ],
@@ -4672,6 +5434,10 @@
   "domain": "SOC",
   "name": "다양한 환경과 삶의 모습",
   "index": 10,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-세계",
    "환경·지속가능발전"
@@ -4694,6 +5460,10 @@
   "domain": "SOC",
   "name": "우리나라 국토 여행",
   "index": 1,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-국토와 지역"
   ],
@@ -4717,6 +5487,10 @@
   "domain": "SOC",
   "name": "우리나라 지리 탐구",
   "index": 2,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-국토와 지역"
   ],
@@ -4740,6 +5514,10 @@
   "domain": "SOC",
   "name": "법과 인권의 보장",
   "index": 3,
+  "tracks": [
+   "SOC/정치·법"
+  ],
+  "summary": "",
   "strands": [
    "법·인권"
   ],
@@ -4762,6 +5540,11 @@
   "domain": "SOC",
   "name": "유적과 유물로 살펴본 옛 사람들의 생활",
   "index": 4,
+  "tracks": [
+   "SOC/역사",
+   "KHIS/전근대 한국사"
+  ],
+  "summary": "",
   "strands": [
    "선사·고대",
    "고려·조선",
@@ -4790,6 +5573,12 @@
   "domain": "SOC",
   "name": "달라지는 시대, 변화하는 생활 모습",
   "index": 5,
+  "tracks": [
+   "SOC/역사",
+   "KHIS/전근대 한국사",
+   "KHIS/근대 한국사"
+  ],
+  "summary": "",
   "strands": [
    "고려·조선",
    "근대",
@@ -4816,6 +5605,12 @@
   "domain": "SOC",
   "name": "식민 통치와 저항, 전쟁이 바꾼 사회와 생활",
   "index": 6,
+  "tracks": [
+   "SOC/역사",
+   "KHIS/일제 강점기",
+   "KHIS/현대 한국사"
+  ],
+  "summary": "",
   "strands": [
    "일제 강점기",
    "현대",
@@ -4840,6 +5635,11 @@
   "domain": "SOC",
   "name": "평화 통일을 위한 노력, 민주화와 산업화",
   "index": 7,
+  "tracks": [
+   "SOC/역사",
+   "KHIS/현대 한국사"
+  ],
+  "summary": "",
   "strands": [
    "현대",
    "국제 관계·평화",
@@ -4864,6 +5664,10 @@
   "domain": "SOC",
   "name": "민주주의와 시민 참여",
   "index": 8,
+  "tracks": [
+   "SOC/정치·법"
+  ],
+  "summary": "",
   "strands": [
    "정치·민주주의"
   ],
@@ -4887,6 +5691,10 @@
   "domain": "SOC",
   "name": "지구, 대륙 그리고 국가들",
   "index": 9,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-세계"
   ],
@@ -4908,6 +5716,10 @@
   "domain": "SOC",
   "name": "세계의 자연환경",
   "index": 10,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-세계",
    "환경·지속가능발전"
@@ -4931,6 +5743,10 @@
   "domain": "SOC",
   "name": "시장경제와 국가 간 거래",
   "index": 11,
+  "tracks": [
+   "SOC/경제"
+  ],
+  "summary": "",
   "strands": [
    "경제"
   ],
@@ -4953,6 +5769,11 @@
   "domain": "SOC",
   "name": "지구촌 사람들",
   "index": 12,
+  "tracks": [
+   "SOC/사회·문화",
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-세계",
    "사회·문화",
@@ -4980,6 +5801,10 @@
   "domain": "SOC",
   "name": "자신과의 관계",
   "index": 1,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "감정 존중과 자기 탐구, 정직, 성실과 시간 관리, 도덕규범 내면화",
   "strands": [
    "윤리-자신과의 관계",
    "자신과의 관계"
@@ -5002,6 +5827,10 @@
   "domain": "SOC",
   "name": "타인과의 관계",
   "index": 2,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "효와 우애, 친구 사이의 배려, 공감",
   "strands": [
    "윤리-타인과의 관계",
    "타인과의 관계"
@@ -5023,6 +5852,10 @@
   "domain": "SOC",
   "name": "사회·공동체와의 관계",
   "index": 3,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "공정, 디지털 사회의 정보통신 윤리, 통일 감수성",
   "strands": [
    "윤리-사회·공동체와의 관계",
    "사회·공동체와의 관계"
@@ -5044,6 +5877,10 @@
   "domain": "SOC",
   "name": "자연과의 관계",
   "index": 4,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "생명의 소중함, 인간과 자연의 공생",
   "strands": [
    "윤리-자연과의 관계",
    "자연과의 관계"
@@ -5064,6 +5901,10 @@
   "domain": "SOC",
   "name": "자신과의 관계",
   "index": 1,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "자주적인 삶과 생활계획, 생활 습관 성찰, 특기와 적성 탐색",
   "strands": [
    "윤리-자신과의 관계",
    "자신과의 관계"
@@ -5087,6 +5928,10 @@
   "domain": "SOC",
   "name": "타인과의 관계",
   "index": 2,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "봉사, 편견 극복과 다양성 존중, 인간과 인공지능 로봇의 관계",
   "strands": [
    "윤리-타인과의 관계",
    "타인과의 관계"
@@ -5110,6 +5955,10 @@
   "domain": "SOC",
   "name": "사회·공동체와의 관계",
   "index": 3,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "인권 감수성, 정의와 공정한 규칙, 통일 이후의 사회, 인류애",
   "strands": [
    "윤리-사회·공동체와의 관계",
    "사회·공동체와의 관계"
@@ -5134,6 +5983,10 @@
   "domain": "SOC",
   "name": "자연과의 관계",
   "index": 4,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "지구 환경 위기 극복, 지속가능한 삶과 미래 세대에 대한 책임",
   "strands": [
    "윤리-자연과의 관계",
    "자연과의 관계"
@@ -5156,6 +6009,10 @@
   "domain": "SOC",
   "name": "인간과 사회생활",
   "index": 1,
+  "tracks": [
+   "SOC/사회·문화"
+  ],
+  "summary": "",
   "strands": [
    "사회·문화",
    "통합적 관점"
@@ -5180,6 +6037,10 @@
   "domain": "SOC",
   "name": "다양한 문화의 이해",
   "index": 2,
+  "tracks": [
+   "SOC/사회·문화"
+  ],
+  "summary": "",
   "strands": [
    "사회·문화"
   ],
@@ -5202,6 +6063,10 @@
   "domain": "SOC",
   "name": "민주주의와 시민",
   "index": 3,
+  "tracks": [
+   "SOC/정치·법"
+  ],
+  "summary": "",
   "strands": [
    "정치·민주주의"
   ],
@@ -5224,6 +6089,10 @@
   "domain": "SOC",
   "name": "정치과정과 시민 참여",
   "index": 4,
+  "tracks": [
+   "SOC/정치·법"
+  ],
+  "summary": "",
   "strands": [
    "정치·민주주의"
   ],
@@ -5247,6 +6116,10 @@
   "domain": "SOC",
   "name": "일상생활과 법",
   "index": 5,
+  "tracks": [
+   "SOC/정치·법"
+  ],
+  "summary": "",
   "strands": [
    "법·인권"
   ],
@@ -5270,6 +6143,10 @@
   "domain": "SOC",
   "name": "인권과 기본권",
   "index": 6,
+  "tracks": [
+   "SOC/정치·법"
+  ],
+  "summary": "",
   "strands": [
    "법·인권"
   ],
@@ -5293,6 +6170,10 @@
   "domain": "SOC",
   "name": "헌법과 국가기관",
   "index": 7,
+  "tracks": [
+   "SOC/정치·법"
+  ],
+  "summary": "",
   "strands": [
    "법·인권",
    "정치·민주주의"
@@ -5319,6 +6200,10 @@
   "domain": "SOC",
   "name": "경제생활과 선택",
   "index": 8,
+  "tracks": [
+   "SOC/경제"
+  ],
+  "summary": "",
   "strands": [
    "경제"
   ],
@@ -5341,6 +6226,10 @@
   "domain": "SOC",
   "name": "시장과 가격",
   "index": 9,
+  "tracks": [
+   "SOC/경제"
+  ],
+  "summary": "",
   "strands": [
    "경제"
   ],
@@ -5364,6 +6253,10 @@
   "domain": "SOC",
   "name": "우리나라 경제와 세계화",
   "index": 10,
+  "tracks": [
+   "SOC/경제"
+  ],
+  "summary": "",
   "strands": [
    "경제"
   ],
@@ -5387,6 +6280,10 @@
   "domain": "SOC",
   "name": "국제 사회와 한반도",
   "index": 11,
+  "tracks": [
+   "SOC/정치·법"
+  ],
+  "summary": "",
   "strands": [
    "국제 관계·평화"
   ],
@@ -5410,6 +6307,10 @@
   "domain": "SOC",
   "name": "사회 변동과 사회문제",
   "index": 12,
+  "tracks": [
+   "SOC/사회·문화"
+  ],
+  "summary": "",
   "strands": [
    "사회·문화"
   ],
@@ -5435,6 +6336,10 @@
   "domain": "SOC",
   "name": "세계화 시대, 지리의 힘",
   "index": 13,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-세계",
    "통합적 관점"
@@ -5465,6 +6370,10 @@
   "domain": "SOC",
   "name": "아시아",
   "index": 14,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-세계"
   ],
@@ -5490,6 +6399,10 @@
   "domain": "SOC",
   "name": "유럽",
   "index": 15,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-세계"
   ],
@@ -5514,6 +6427,10 @@
   "domain": "SOC",
   "name": "아프리카",
   "index": 16,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-세계"
   ],
@@ -5538,6 +6455,10 @@
   "domain": "SOC",
   "name": "아메리카",
   "index": 17,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-세계"
   ],
@@ -5562,6 +6483,10 @@
   "domain": "SOC",
   "name": "오세아니아와 극지방",
   "index": 18,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-세계"
   ],
@@ -5586,6 +6511,10 @@
   "domain": "SOC",
   "name": "대한민국, 우리가 살아가는 곳",
   "index": 19,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-국토와 지역"
   ],
@@ -5611,6 +6540,10 @@
   "domain": "SOC",
   "name": "우리나라의 자연환경과 인간 생활",
   "index": 20,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-국토와 지역"
   ],
@@ -5637,6 +6570,10 @@
   "domain": "SOC",
   "name": "중부 지역",
   "index": 21,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-국토와 지역"
   ],
@@ -5662,6 +6599,10 @@
   "domain": "SOC",
   "name": "남부 지역",
   "index": 22,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-국토와 지역"
   ],
@@ -5686,6 +6627,10 @@
   "domain": "SOC",
   "name": "북부 지역",
   "index": 23,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-국토와 지역"
   ],
@@ -5710,6 +6655,10 @@
   "domain": "SOC",
   "name": "지속가능한 세계와 글로컬 시민",
   "index": 24,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "환경·지속가능발전"
   ],
@@ -5733,6 +6682,10 @@
   "domain": "SOC",
   "name": "자신과의 관계",
   "index": 1,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "삶과 도덕, 도덕적 인격, 행복의 의미, 도덕적 기준, 삶의 유한함, 마음의 평온, 직업윤리",
   "strands": [
    "통합적 관점",
    "윤리-자신과의 관계",
@@ -5762,6 +6715,10 @@
   "domain": "SOC",
   "name": "타인과의 관계",
   "index": 2,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "가정의 갈등, 친구 관계, 가상공간의 도덕 문제, 관계의 덕목, 평화적 갈등 해결과 폭력, 성윤리",
   "strands": [
    "윤리-타인과의 관계",
    "타인과의 관계"
@@ -5788,6 +6745,10 @@
   "domain": "SOC",
   "name": "사회·공동체와의 관계",
   "index": 3,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "인권, 편견과 타문화 존중, 북한 이해와 통일, 정의로운 사회, 국가와 시민, 지구적 도덕 문제, 과학기술 윤리",
   "strands": [
    "윤리-사회·공동체와의 관계",
    "윤리-과학·디지털",
@@ -5818,6 +6779,10 @@
   "domain": "SOC",
   "name": "자연과의 관계",
   "index": 4,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "인간 이외 생명체의 도덕적 고려, 동서양의 자연관과 환경 윤리",
   "strands": [
    "윤리-자연과의 관계",
    "자연과의 관계"
@@ -5840,6 +6805,10 @@
   "domain": "SOC",
   "name": "통합적 관점",
   "index": 1,
+  "tracks": [
+   "SOC/통합적 관점"
+  ],
+  "summary": "",
   "strands": [
    "통합적 관점"
   ],
@@ -5864,6 +6833,11 @@
   "domain": "SOC",
   "name": "인간, 사회, 환경과 행복",
   "index": 2,
+  "tracks": [
+   "SOC/윤리",
+   "SOC/통합적 관점"
+  ],
+  "summary": "",
   "strands": [
    "통합적 관점",
    "윤리-자신과의 관계",
@@ -5890,6 +6864,11 @@
   "domain": "SOC",
   "name": "자연환경과 인간",
   "index": 3,
+  "tracks": [
+   "SOC/지리",
+   "SOC/윤리"
+  ],
+  "summary": "",
   "strands": [
    "지리-국토와 지역",
    "환경·지속가능발전",
@@ -5925,6 +6904,11 @@
   "domain": "SOC",
   "name": "문화와 다양성",
   "index": 4,
+  "tracks": [
+   "SOC/사회·문화",
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-세계",
    "사회·문화",
@@ -5959,6 +6943,10 @@
   "domain": "SOC",
   "name": "생활공간과 사회",
   "index": 5,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-국토와 지역"
   ],
@@ -5989,6 +6977,10 @@
   "domain": "SOC",
   "name": "인권보장과 헌법",
   "index": 1,
+  "tracks": [
+   "SOC/정치·법"
+  ],
+  "summary": "",
   "strands": [
    "정치·민주주의",
    "법·인권",
@@ -6019,6 +7011,11 @@
   "domain": "SOC",
   "name": "사회정의와 불평등",
   "index": 2,
+  "tracks": [
+   "SOC/윤리",
+   "SOC/사회·문화"
+  ],
+  "summary": "",
   "strands": [
    "사회·문화",
    "윤리-사회·공동체와의 관계",
@@ -6050,6 +7047,10 @@
   "domain": "SOC",
   "name": "시장경제와 지속가능발전",
   "index": 3,
+  "tracks": [
+   "SOC/경제"
+  ],
+  "summary": "",
   "strands": [
    "경제"
   ],
@@ -6078,6 +7079,11 @@
   "domain": "SOC",
   "name": "세계화와 평화",
   "index": 4,
+  "tracks": [
+   "SOC/정치·법",
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-세계",
    "국제 관계·평화",
@@ -6123,6 +7129,11 @@
   "domain": "SOC",
   "name": "미래와 지속가능한 삶",
   "index": 5,
+  "tracks": [
+   "SOC/지리",
+   "SOC/통합적 관점"
+  ],
+  "summary": "",
   "strands": [
    "환경·지속가능발전",
    "세계사",
@@ -6151,6 +7162,10 @@
   "domain": "SOC",
   "name": "세계시민, 세계화와 지역 이해",
   "index": 1,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-세계"
   ],
@@ -6174,6 +7189,10 @@
   "domain": "SOC",
   "name": "모자이크 세계, 세계의 다양한 자연환경과 문화",
   "index": 2,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-세계"
   ],
@@ -6202,6 +7221,10 @@
   "domain": "SOC",
   "name": "네트워크 세계, 세계의 인구와 경제 공간",
   "index": 3,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-세계"
   ],
@@ -6223,6 +7246,10 @@
   "domain": "SOC",
   "name": "지속가능한 세계, 세계의 환경 문제와 평화",
   "index": 4,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "환경·지속가능발전"
   ],
@@ -6244,6 +7271,10 @@
   "domain": "SOC",
   "name": "지역 세계의 형성",
   "index": 1,
+  "tracks": [
+   "SOC/역사"
+  ],
+  "summary": "",
   "strands": [
    "세계사"
   ],
@@ -6265,6 +7296,10 @@
   "domain": "SOC",
   "name": "교역망의 확대",
   "index": 2,
+  "tracks": [
+   "SOC/역사"
+  ],
+  "summary": "",
   "strands": [
    "세계사"
   ],
@@ -6287,6 +7322,10 @@
   "domain": "SOC",
   "name": "국민 국가의 형성",
   "index": 3,
+  "tracks": [
+   "SOC/역사"
+  ],
+  "summary": "",
   "strands": [
    "세계사"
   ],
@@ -6309,6 +7348,10 @@
   "domain": "SOC",
   "name": "현대 세계의 과제",
   "index": 4,
+  "tracks": [
+   "SOC/역사"
+  ],
+  "summary": "",
   "strands": [
    "세계사"
   ],
@@ -6333,6 +7376,10 @@
   "domain": "SOC",
   "name": "사회현상의 이해와 탐구",
   "index": 1,
+  "tracks": [
+   "SOC/사회·문화"
+  ],
+  "summary": "",
   "strands": [
    "사회·문화"
   ],
@@ -6358,6 +7405,10 @@
   "domain": "SOC",
   "name": "사회 구조와 사회 변동",
   "index": 2,
+  "tracks": [
+   "SOC/사회·문화"
+  ],
+  "summary": "",
   "strands": [
    "사회·문화"
   ],
@@ -6382,6 +7433,10 @@
   "domain": "SOC",
   "name": "일상 문화와 문화 변동",
   "index": 3,
+  "tracks": [
+   "SOC/사회·문화"
+  ],
+  "summary": "",
   "strands": [
    "사회·문화"
   ],
@@ -6403,6 +7458,10 @@
   "domain": "SOC",
   "name": "사회 불평등과 사회 복지",
   "index": 4,
+  "tracks": [
+   "SOC/사회·문화"
+  ],
+  "summary": "",
   "strands": [
    "사회·문화"
   ],
@@ -6423,6 +7482,10 @@
   "domain": "SOC",
   "name": "현대 생활과 윤리",
   "index": 1,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "",
   "strands": [
    "윤리-자신과의 관계",
    "윤리-타인과의 관계"
@@ -6450,6 +7513,10 @@
   "domain": "SOC",
   "name": "생명윤리와 생태윤리",
   "index": 2,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "",
   "strands": [
    "윤리-자연과의 관계"
   ],
@@ -6473,6 +7540,10 @@
   "domain": "SOC",
   "name": "과학과 디지털 학습 환경 윤리",
   "index": 3,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "",
   "strands": [
    "윤리-과학·디지털"
   ],
@@ -6495,6 +7566,10 @@
   "domain": "SOC",
   "name": "민주시민과 윤리",
   "index": 4,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "",
   "strands": [
    "윤리-사회·공동체와의 관계"
   ],
@@ -6519,6 +7594,10 @@
   "domain": "SOC",
   "name": "문화와 경제생활의 윤리",
   "index": 5,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "",
   "strands": [
    "윤리-사회·공동체와의 관계"
   ],
@@ -6543,6 +7622,10 @@
   "domain": "SOC",
   "name": "평화와 공존의 윤리",
   "index": 6,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "",
   "strands": [
    "윤리-사회·공동체와의 관계"
   ],
@@ -6567,6 +7650,10 @@
   "domain": "SOC",
   "name": "공간정보와 지리 탐구",
   "index": 1,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-국토와 지역"
   ],
@@ -6587,6 +7674,10 @@
   "domain": "SOC",
   "name": "생활 속 지리 탐구",
   "index": 2,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-국토와 지역"
   ],
@@ -6608,6 +7699,10 @@
   "domain": "SOC",
   "name": "국토의 변화와 균형 발전 탐구",
   "index": 3,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-국토와 지역"
   ],
@@ -6629,6 +7724,10 @@
   "domain": "SOC",
   "name": "환경과 지속가능성 탐구",
   "index": 4,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "환경·지속가능발전"
   ],
@@ -6650,6 +7749,10 @@
   "domain": "SOC",
   "name": "동아시아 갈등과 공존 탐구",
   "index": 5,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "국제 관계·평화"
   ],
@@ -6669,6 +7772,10 @@
   "domain": "SOC",
   "name": "삶의 공간, 도시",
   "index": 1,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-국토와 지역"
   ],
@@ -6690,6 +7797,10 @@
   "domain": "SOC",
   "name": "변화하는 도시",
   "index": 2,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-국토와 지역"
   ],
@@ -6711,6 +7822,10 @@
   "domain": "SOC",
   "name": "도시 문제와 공간 정의",
   "index": 3,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-국토와 지역"
   ],
@@ -6731,6 +7846,10 @@
   "domain": "SOC",
   "name": "도시의 미래",
   "index": 4,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-국토와 지역"
   ],
@@ -6750,6 +7869,10 @@
   "domain": "SOC",
   "name": "동아시아로 떠나는 역사 기행",
   "index": 1,
+  "tracks": [
+   "SOC/역사"
+  ],
+  "summary": "",
   "strands": [
    "세계사"
   ],
@@ -6770,6 +7893,10 @@
   "domain": "SOC",
   "name": "교류와 갈등의 현장에서 만난 역사",
   "index": 2,
+  "tracks": [
+   "SOC/역사"
+  ],
+  "summary": "",
   "strands": [
    "동아시아사"
   ],
@@ -6791,6 +7918,10 @@
   "domain": "SOC",
   "name": "침략과 저항의 현장에서 만난 역사",
   "index": 3,
+  "tracks": [
+   "SOC/역사"
+  ],
+  "summary": "",
   "strands": [
    "동아시아사"
   ],
@@ -6811,6 +7942,10 @@
   "domain": "SOC",
   "name": "평화와 공존의 현장에서 만난 역사",
   "index": 4,
+  "tracks": [
+   "SOC/역사"
+  ],
+  "summary": "",
   "strands": [
    "동아시아사"
   ],
@@ -6832,6 +7967,10 @@
   "domain": "SOC",
   "name": "시민 생활과 정치",
   "index": 1,
+  "tracks": [
+   "SOC/정치·법"
+  ],
+  "summary": "",
   "strands": [
    "정치·민주주의"
   ],
@@ -6853,6 +7992,10 @@
   "domain": "SOC",
   "name": "정치과정과 참여",
   "index": 2,
+  "tracks": [
+   "SOC/정치·법"
+  ],
+  "summary": "",
   "strands": [
    "정치·민주주의"
   ],
@@ -6874,6 +8017,10 @@
   "domain": "SOC",
   "name": "민주 국가의 정부 형태",
   "index": 3,
+  "tracks": [
+   "SOC/정치·법"
+  ],
+  "summary": "",
   "strands": [
    "정치·민주주의"
   ],
@@ -6895,6 +8042,10 @@
   "domain": "SOC",
   "name": "국제 사회와 정치",
   "index": 4,
+  "tracks": [
+   "SOC/정치·법"
+  ],
+  "summary": "",
   "strands": [
    "국제 관계·평화"
   ],
@@ -6916,6 +8067,10 @@
   "domain": "SOC",
   "name": "개인 생활과 법",
   "index": 1,
+  "tracks": [
+   "SOC/정치·법"
+  ],
+  "summary": "",
   "strands": [
    "법·인권"
   ],
@@ -6936,6 +8091,10 @@
   "domain": "SOC",
   "name": "국가 생활과 법",
   "index": 2,
+  "tracks": [
+   "SOC/정치·법"
+  ],
+  "summary": "",
   "strands": [
    "정치·민주주의"
   ],
@@ -6957,6 +8116,10 @@
   "domain": "SOC",
   "name": "사회생활과 법",
   "index": 3,
+  "tracks": [
+   "SOC/정치·법"
+  ],
+  "summary": "",
   "strands": [
    "법·인권"
   ],
@@ -6977,6 +8140,10 @@
   "domain": "SOC",
   "name": "학교생활과 법",
   "index": 4,
+  "tracks": [
+   "SOC/정치·법"
+  ],
+  "summary": "",
   "strands": [
    "법·인권"
   ],
@@ -6998,6 +8165,10 @@
   "domain": "SOC",
   "name": "경제학과 경제 문제",
   "index": 1,
+  "tracks": [
+   "SOC/경제"
+  ],
+  "summary": "",
   "strands": [
    "경제"
   ],
@@ -7018,6 +8189,10 @@
   "domain": "SOC",
   "name": "미시 경제",
   "index": 2,
+  "tracks": [
+   "SOC/경제"
+  ],
+  "summary": "",
   "strands": [
    "경제"
   ],
@@ -7038,6 +8213,10 @@
   "domain": "SOC",
   "name": "거시 경제",
   "index": 3,
+  "tracks": [
+   "SOC/경제"
+  ],
+  "summary": "",
   "strands": [
    "경제"
   ],
@@ -7058,6 +8237,10 @@
   "domain": "SOC",
   "name": "국제 경제",
   "index": 4,
+  "tracks": [
+   "SOC/경제"
+  ],
+  "summary": "",
   "strands": [
    "경제"
   ],
@@ -7078,6 +8261,10 @@
   "domain": "SOC",
   "name": "동양 윤리사상",
   "index": 1,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "",
   "strands": [
    "윤리-자신과의 관계"
   ],
@@ -7098,6 +8285,10 @@
   "domain": "SOC",
   "name": "한국 윤리사상",
   "index": 2,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "",
   "strands": [
    "윤리-자신과의 관계"
   ],
@@ -7118,6 +8309,10 @@
   "domain": "SOC",
   "name": "서양 윤리사상",
   "index": 3,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "",
   "strands": [
    "윤리-자신과의 관계"
   ],
@@ -7140,6 +8335,10 @@
   "domain": "SOC",
   "name": "사회사상",
   "index": 4,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "",
   "strands": [
    "윤리-사회·공동체와의 관계"
   ],
@@ -7163,6 +8362,10 @@
   "domain": "SOC",
   "name": "성찰 대상으로서 나",
   "index": 1,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "",
   "strands": [
    "윤리-자신과의 관계"
   ],
@@ -7182,6 +8385,10 @@
   "domain": "SOC",
   "name": "타인과 관계 맺기",
   "index": 2,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "",
   "strands": [
    "윤리-자신과의 관계"
   ],
@@ -7201,6 +8408,10 @@
   "domain": "SOC",
   "name": "자유와 평등",
   "index": 3,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "",
   "strands": [
    "윤리-사회·공동체와의 관계"
   ],
@@ -7221,6 +8432,10 @@
   "domain": "SOC",
   "name": "다양성과 포용성",
   "index": 4,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "",
   "strands": [
    "윤리-사회·공동체와의 관계"
   ],
@@ -7240,6 +8455,10 @@
   "domain": "SOC",
   "name": "공존과 지속가능성",
   "index": 5,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "",
   "strands": [
    "윤리-자연과의 관계"
   ],
@@ -7259,6 +8478,10 @@
   "domain": "SOC",
   "name": "삶의 의미에 대한 물음",
   "index": 6,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "",
   "strands": [
    "윤리-자신과의 관계"
   ],
@@ -7278,6 +8501,10 @@
   "domain": "SOC",
   "name": "국제 관계의 특징",
   "index": 1,
+  "tracks": [
+   "SOC/정치·법"
+  ],
+  "summary": "",
   "strands": [
    "국제 관계·평화"
   ],
@@ -7298,6 +8525,10 @@
   "domain": "SOC",
   "name": "균형 발전과 상생",
   "index": 2,
+  "tracks": [
+   "SOC/정치·법"
+  ],
+  "summary": "",
   "strands": [
    "국제 관계·평화"
   ],
@@ -7318,6 +8549,10 @@
   "domain": "SOC",
   "name": "평화와 안전의 보장",
   "index": 3,
+  "tracks": [
+   "SOC/정치·법"
+  ],
+  "summary": "",
   "strands": [
    "국제 관계·평화"
   ],
@@ -7338,6 +8573,10 @@
   "domain": "SOC",
   "name": "국제 분쟁의 해결",
   "index": 4,
+  "tracks": [
+   "SOC/정치·법"
+  ],
+  "summary": "",
   "strands": [
    "국제 관계·평화"
   ],
@@ -7358,6 +8597,10 @@
   "domain": "SOC",
   "name": "행복하고 안전한 여행",
   "index": 1,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-세계"
   ],
@@ -7377,6 +8620,10 @@
   "domain": "SOC",
   "name": "문화와 자연을 찾아가는 여행",
   "index": 2,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-세계"
   ],
@@ -7398,6 +8645,10 @@
   "domain": "SOC",
   "name": "성찰과 공존을 위한 여행",
   "index": 3,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "국제 관계·평화"
   ],
@@ -7419,6 +8670,10 @@
   "domain": "SOC",
   "name": "미래 사회와 여행",
   "index": 4,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "지리-국토와 지역"
   ],
@@ -7438,6 +8693,10 @@
   "domain": "SOC",
   "name": "현대 세계와 역사 탐구",
   "index": 1,
+  "tracks": [
+   "SOC/역사"
+  ],
+  "summary": "",
   "strands": [
    "세계사"
   ],
@@ -7457,6 +8716,10 @@
   "domain": "SOC",
   "name": "냉전과 열전",
   "index": 2,
+  "tracks": [
+   "SOC/역사"
+  ],
+  "summary": "",
   "strands": [
    "세계사"
   ],
@@ -7478,6 +8741,10 @@
   "domain": "SOC",
   "name": "성장의 풍요와 생태환경",
   "index": 3,
+  "tracks": [
+   "SOC/역사"
+  ],
+  "summary": "",
   "strands": [
    "세계사"
   ],
@@ -7499,6 +8766,10 @@
   "domain": "SOC",
   "name": "분쟁과 갈등, 화해의 역사",
   "index": 4,
+  "tracks": [
+   "SOC/역사"
+  ],
+  "summary": "",
   "strands": [
    "세계사"
   ],
@@ -7519,6 +8790,10 @@
   "domain": "SOC",
   "name": "도전받는 현대 세계",
   "index": 5,
+  "tracks": [
+   "SOC/역사"
+  ],
+  "summary": "",
   "strands": [
    "세계사"
   ],
@@ -7539,6 +8814,10 @@
   "domain": "SOC",
   "name": "사회문제의 이해와 탐구",
   "index": 1,
+  "tracks": [
+   "SOC/사회·문화"
+  ],
+  "summary": "",
   "strands": [
    "사회·문화"
   ],
@@ -7560,6 +8839,10 @@
   "domain": "SOC",
   "name": "일상생활과 사회문제",
   "index": 2,
+  "tracks": [
+   "SOC/사회·문화"
+  ],
+  "summary": "",
   "strands": [
    "사회·문화"
   ],
@@ -7579,6 +8862,10 @@
   "domain": "SOC",
   "name": "변화하는 세계와 사회문제",
   "index": 3,
+  "tracks": [
+   "SOC/사회·문화"
+  ],
+  "summary": "",
   "strands": [
    "사회·문화"
   ],
@@ -7598,6 +8885,10 @@
   "domain": "SOC",
   "name": "사회문제 사례 연구",
   "index": 4,
+  "tracks": [
+   "SOC/사회·문화"
+  ],
+  "summary": "",
   "strands": [
    "사회·문화"
   ],
@@ -7619,6 +8910,10 @@
   "domain": "SOC",
   "name": "행복하고 안전한 금융 생활",
   "index": 1,
+  "tracks": [
+   "SOC/경제"
+  ],
+  "summary": "",
   "strands": [
    "경제"
   ],
@@ -7639,6 +8934,10 @@
   "domain": "SOC",
   "name": "수입과 지출",
   "index": 2,
+  "tracks": [
+   "SOC/경제"
+  ],
+  "summary": "",
   "strands": [
    "경제"
   ],
@@ -7659,6 +8958,10 @@
   "domain": "SOC",
   "name": "저축과 투자",
   "index": 3,
+  "tracks": [
+   "SOC/경제"
+  ],
+  "summary": "",
   "strands": [
    "경제"
   ],
@@ -7679,6 +8982,10 @@
   "domain": "SOC",
   "name": "신용과 위험 관리",
   "index": 4,
+  "tracks": [
+   "SOC/경제"
+  ],
+  "summary": "",
   "strands": [
    "경제"
   ],
@@ -7699,6 +9006,10 @@
   "domain": "SOC",
   "name": "윤리문제 탐구의 이해",
   "index": 1,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "",
   "strands": [
    "윤리-자신과의 관계"
   ],
@@ -7718,6 +9029,10 @@
   "domain": "SOC",
   "name": "시민의 삶과 윤리적 탐구",
   "index": 2,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "",
   "strands": [
    "윤리-사회·공동체와의 관계"
   ],
@@ -7743,6 +9058,10 @@
   "domain": "SOC",
   "name": "인공지능 시대의 삶과 윤리적 탐구",
   "index": 3,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "",
   "strands": [
    "윤리-과학·디지털",
    "윤리-사회·공동체와의 관계"
@@ -7766,6 +9085,10 @@
   "domain": "SOC",
   "name": "생태적 삶과 윤리적 탐구",
   "index": 4,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "",
   "strands": [
    "윤리-자연과의 관계",
    "윤리-사회·공동체와의 관계"
@@ -7788,6 +9111,10 @@
   "domain": "SOC",
   "name": "윤리문제 탐구의 적용",
   "index": 5,
+  "tracks": [
+   "SOC/윤리"
+  ],
+  "summary": "",
   "strands": [
    "윤리-사회·공동체와의 관계"
   ],
@@ -7809,6 +9136,10 @@
   "domain": "SOC",
   "name": "인간과 기후변화",
   "index": 1,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "환경·지속가능발전"
   ],
@@ -7830,6 +9161,10 @@
   "domain": "SOC",
   "name": "기후정의와 지역문제",
   "index": 2,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "환경·지속가능발전"
   ],
@@ -7850,6 +9185,10 @@
   "domain": "SOC",
   "name": "지속가능한 세계를 위한 생태전환",
   "index": 3,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "환경·지속가능발전"
   ],
@@ -7871,6 +9210,10 @@
   "domain": "SOC",
   "name": "공존의 세계와 생태시민",
   "index": 4,
+  "tracks": [
+   "SOC/지리"
+  ],
+  "summary": "",
   "strands": [
    "환경·지속가능발전"
   ],
@@ -7891,6 +9234,10 @@
   "domain": "SCI",
   "name": "힘과 우리 생활",
   "index": 1,
+  "tracks": [
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "물리-힘과 운동"
   ],
@@ -7912,6 +9259,10 @@
   "domain": "SCI",
   "name": "동물의 생활",
   "index": 2,
+  "tracks": [
+   "SCI/생명과학"
+  ],
+  "summary": "",
   "strands": [
    "생명-다양성과 진화",
    "생명-구조·기능과 항상성"
@@ -7934,6 +9285,10 @@
   "domain": "SCI",
   "name": "식물의 생활",
   "index": 3,
+  "tracks": [
+   "SCI/생명과학"
+  ],
+  "summary": "",
   "strands": [
    "생명-다양성과 진화",
    "생명-구조·기능과 항상성"
@@ -7956,6 +9311,10 @@
   "domain": "SCI",
   "name": "생물의 한살이",
   "index": 4,
+  "tracks": [
+   "SCI/생명과학"
+  ],
+  "summary": "",
   "strands": [
    "생명-생식과 유전",
    "생명-구조·기능과 항상성"
@@ -7978,6 +9337,10 @@
   "domain": "SCI",
   "name": "물체와 물질",
   "index": 5,
+  "tracks": [
+   "SCI/화학"
+  ],
+  "summary": "",
   "strands": [
    "화학-물질의 성질과 용액",
    "화학-산·염기와 산화·환원"
@@ -8001,6 +9364,10 @@
   "domain": "SCI",
   "name": "지구와 바다",
   "index": 6,
+  "tracks": [
+   "SCI/지구과학"
+  ],
+  "summary": "",
   "strands": [
    "지구-지권과 지구의 역사",
    "지구-대기와 해양"
@@ -8023,6 +9390,10 @@
   "domain": "SCI",
   "name": "소리의 성질",
   "index": 7,
+  "tracks": [
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "물리-파동과 빛"
   ],
@@ -8043,6 +9414,10 @@
   "domain": "SCI",
   "name": "감염병과 건강한 생활",
   "index": 8,
+  "tracks": [
+   "SCI/생명과학"
+  ],
+  "summary": "",
   "strands": [
    "생명-건강과 감염병"
   ],
@@ -8063,6 +9438,10 @@
   "domain": "SCI",
   "name": "자석의 이용",
   "index": 9,
+  "tracks": [
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "물리-전기와 자기"
   ],
@@ -8083,6 +9462,11 @@
   "domain": "SCI",
   "name": "물의 상태 변화",
   "index": 10,
+  "tracks": [
+   "SCI/화학",
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "화학-물질의 상태 변화",
    "물리-열과 에너지"
@@ -8105,6 +9489,10 @@
   "domain": "SCI",
   "name": "땅의 변화",
   "index": 11,
+  "tracks": [
+   "SCI/지구과학"
+  ],
+  "summary": "",
   "strands": [
    "지구-지권과 지구의 역사"
   ],
@@ -8126,6 +9514,10 @@
   "domain": "SCI",
   "name": "다양한 생물과 우리 생활",
   "index": 12,
+  "tracks": [
+   "SCI/생명과학"
+  ],
+  "summary": "",
   "strands": [
    "생명-다양성과 진화"
   ],
@@ -8146,6 +9538,10 @@
   "domain": "SCI",
   "name": "밤하늘 관찰",
   "index": 13,
+  "tracks": [
+   "SCI/지구과학"
+  ],
+  "summary": "",
   "strands": [
    "지구-천체와 우주"
   ],
@@ -8167,6 +9563,10 @@
   "domain": "SCI",
   "name": "생물과 환경",
   "index": 14,
+  "tracks": [
+   "SCI/생명과학"
+  ],
+  "summary": "",
   "strands": [
    "생명-생태와 환경"
   ],
@@ -8187,6 +9587,10 @@
   "domain": "SCI",
   "name": "여러 가지 기체",
   "index": 15,
+  "tracks": [
+   "SCI/화학"
+  ],
+  "summary": "",
   "strands": [
    "화학-기체",
    "화학-화학 반응"
@@ -8210,6 +9614,11 @@
   "domain": "SCI",
   "name": "기후변화와 우리 생활",
   "index": 16,
+  "tracks": [
+   "SCI/지구과학",
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "지구-기후변화",
    "물리-열과 에너지"
@@ -8232,6 +9641,10 @@
   "domain": "SCI",
   "name": "지층과 화석",
   "index": 1,
+  "tracks": [
+   "SCI/지구과학"
+  ],
+  "summary": "",
   "strands": [
    "지구-지권과 지구의 역사"
   ],
@@ -8256,6 +9669,10 @@
   "domain": "SCI",
   "name": "빛의 성질",
   "index": 2,
+  "tracks": [
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "물리-파동과 빛"
   ],
@@ -8278,6 +9695,10 @@
   "domain": "SCI",
   "name": "용해와 용액",
   "index": 3,
+  "tracks": [
+   "SCI/화학"
+  ],
+  "summary": "",
   "strands": [
    "화학-물질의 성질과 용액",
    "화학-물질의 구성과 결합"
@@ -8302,6 +9723,10 @@
   "domain": "SCI",
   "name": "우리 몸의 구조와 기능",
   "index": 4,
+  "tracks": [
+   "SCI/생명과학"
+  ],
+  "summary": "",
   "strands": [
    "생명-구조·기능과 항상성"
   ],
@@ -8326,6 +9751,10 @@
   "domain": "SCI",
   "name": "혼합물의 분리",
   "index": 5,
+  "tracks": [
+   "SCI/화학"
+  ],
+  "summary": "",
   "strands": [
    "화학-물질의 성질과 용액"
   ],
@@ -8348,6 +9777,10 @@
   "domain": "SCI",
   "name": "날씨와 우리 생활",
   "index": 6,
+  "tracks": [
+   "SCI/지구과학"
+  ],
+  "summary": "",
   "strands": [
    "지구-대기와 해양"
   ],
@@ -8371,6 +9804,10 @@
   "domain": "SCI",
   "name": "열과 우리 생활",
   "index": 7,
+  "tracks": [
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "물리-열과 에너지"
   ],
@@ -8395,6 +9832,10 @@
   "domain": "SCI",
   "name": "자원과 에너지",
   "index": 8,
+  "tracks": [
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "물리-열과 에너지"
   ],
@@ -8418,6 +9859,10 @@
   "domain": "SCI",
   "name": "산과 염기",
   "index": 9,
+  "tracks": [
+   "SCI/화학"
+  ],
+  "summary": "",
   "strands": [
    "화학-산·염기와 산화·환원"
   ],
@@ -8441,6 +9886,10 @@
   "domain": "SCI",
   "name": "물체의 운동",
   "index": 10,
+  "tracks": [
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "물리-힘과 운동"
   ],
@@ -8463,6 +9912,10 @@
   "domain": "SCI",
   "name": "식물의 구조와 기능",
   "index": 11,
+  "tracks": [
+   "SCI/생명과학"
+  ],
+  "summary": "",
   "strands": [
    "생명-구조·기능과 항상성"
   ],
@@ -8488,6 +9941,10 @@
   "domain": "SCI",
   "name": "지구의 운동",
   "index": 12,
+  "tracks": [
+   "SCI/지구과학"
+  ],
+  "summary": "",
   "strands": [
    "지구-천체와 우주"
   ],
@@ -8510,6 +9967,10 @@
   "domain": "SCI",
   "name": "계절의 변화",
   "index": 13,
+  "tracks": [
+   "SCI/지구과학"
+  ],
+  "summary": "",
   "strands": [
    "지구-천체와 우주"
   ],
@@ -8532,6 +9993,10 @@
   "domain": "SCI",
   "name": "물질의 연소",
   "index": 14,
+  "tracks": [
+   "SCI/화학"
+  ],
+  "summary": "",
   "strands": [
    "화학-화학 반응",
    "화학-산·염기와 산화·환원"
@@ -8556,6 +10021,10 @@
   "domain": "SCI",
   "name": "전기의 이용",
   "index": 15,
+  "tracks": [
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "물리-전기와 자기"
   ],
@@ -8579,6 +10048,10 @@
   "domain": "SCI",
   "name": "과학과 나의 진로",
   "index": 16,
+  "tracks": [
+   "SCI/과학 탐구·과학과 사회"
+  ],
+  "summary": "",
   "strands": [
    "과학과 사회·진로"
   ],
@@ -8600,6 +10073,11 @@
   "domain": "SCI",
   "name": "과학과 인류의 지속가능한 삶",
   "index": 1,
+  "tracks": [
+   "SCI/생명과학",
+   "SCI/과학 탐구·과학과 사회"
+  ],
+  "summary": "",
   "strands": [
    "생명-생태와 환경",
    "과학과 사회·진로"
@@ -8626,6 +10104,10 @@
   "domain": "SCI",
   "name": "생물의 구성과 다양성",
   "index": 2,
+  "tracks": [
+   "SCI/생명과학"
+  ],
+  "summary": "",
   "strands": [
    "생명-다양성과 진화"
   ],
@@ -8652,6 +10134,10 @@
   "domain": "SCI",
   "name": "열",
   "index": 3,
+  "tracks": [
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "물리-열과 에너지"
   ],
@@ -8675,6 +10161,10 @@
   "domain": "SCI",
   "name": "물질의 상태 변화",
   "index": 4,
+  "tracks": [
+   "SCI/화학"
+  ],
+  "summary": "",
   "strands": [
    "화학-물질의 상태 변화"
   ],
@@ -8698,6 +10188,10 @@
   "domain": "SCI",
   "name": "힘의 작용",
   "index": 5,
+  "tracks": [
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "물리-힘과 운동"
   ],
@@ -8721,6 +10215,10 @@
   "domain": "SCI",
   "name": "기체의 성질",
   "index": 6,
+  "tracks": [
+   "SCI/화학"
+  ],
+  "summary": "",
   "strands": [
    "화학-기체"
   ],
@@ -8743,6 +10241,10 @@
   "domain": "SCI",
   "name": "태양계",
   "index": 7,
+  "tracks": [
+   "SCI/지구과학"
+  ],
+  "summary": "",
   "strands": [
    "지구-천체와 우주"
   ],
@@ -8767,6 +10269,10 @@
   "domain": "SCI",
   "name": "물질의 특성",
   "index": 8,
+  "tracks": [
+   "SCI/화학"
+  ],
+  "summary": "",
   "strands": [
    "화학-물질의 성질과 용액"
   ],
@@ -8790,6 +10296,10 @@
   "domain": "SCI",
   "name": "지권의 변화",
   "index": 9,
+  "tracks": [
+   "SCI/지구과학"
+  ],
+  "summary": "",
   "strands": [
    "지구-지권과 지구의 역사"
   ],
@@ -8814,6 +10324,10 @@
   "domain": "SCI",
   "name": "빛과 파동",
   "index": 10,
+  "tracks": [
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "물리-파동과 빛"
   ],
@@ -8837,6 +10351,10 @@
   "domain": "SCI",
   "name": "물질의 구성",
   "index": 11,
+  "tracks": [
+   "SCI/화학"
+  ],
+  "summary": "",
   "strands": [
    "화학-물질의 구성과 결합"
   ],
@@ -8860,6 +10378,10 @@
   "domain": "SCI",
   "name": "식물과 에너지",
   "index": 12,
+  "tracks": [
+   "SCI/생명과학"
+  ],
+  "summary": "",
   "strands": [
    "생명-구조·기능과 항상성"
   ],
@@ -8883,6 +10405,10 @@
   "domain": "SCI",
   "name": "동물과 에너지",
   "index": 13,
+  "tracks": [
+   "SCI/생명과학"
+  ],
+  "summary": "",
   "strands": [
    "생명-구조·기능과 항상성"
   ],
@@ -8908,6 +10434,10 @@
   "domain": "SCI",
   "name": "전기와 자기",
   "index": 14,
+  "tracks": [
+   "SCI/물리"
+  ],
+  "summary": "마찰 전기와 정전기 유도, 전류·전압·저항(옴의 법칙), 직렬·병렬 연결과 소비 전력, 전동기",
   "strands": [
    "물리-전기와 자기"
   ],
@@ -8932,6 +10462,10 @@
   "domain": "SCI",
   "name": "별과 우주",
   "index": 15,
+  "tracks": [
+   "SCI/지구과학"
+  ],
+  "summary": "",
   "strands": [
    "지구-천체와 우주"
   ],
@@ -8955,6 +10489,10 @@
   "domain": "SCI",
   "name": "화학 반응의 규칙성",
   "index": 16,
+  "tracks": [
+   "SCI/화학"
+  ],
+  "summary": "",
   "strands": [
    "화학-화학 반응",
    "화학-산·염기와 산화·환원"
@@ -8983,6 +10521,10 @@
   "domain": "SCI",
   "name": "날씨와 기후변화",
   "index": 17,
+  "tracks": [
+   "SCI/지구과학"
+  ],
+  "summary": "",
   "strands": [
    "지구-대기와 해양",
    "지구-기후변화"
@@ -9009,6 +10551,10 @@
   "domain": "SCI",
   "name": "수권과 해수의 순환",
   "index": 18,
+  "tracks": [
+   "SCI/지구과학"
+  ],
+  "summary": "",
   "strands": [
    "지구-대기와 해양"
   ],
@@ -9032,6 +10578,10 @@
   "domain": "SCI",
   "name": "운동과 에너지",
   "index": 19,
+  "tracks": [
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "물리-힘과 운동",
    "물리-열과 에너지"
@@ -9059,6 +10609,10 @@
   "domain": "SCI",
   "name": "자극과 반응",
   "index": 20,
+  "tracks": [
+   "SCI/생명과학"
+  ],
+  "summary": "",
   "strands": [
    "생명-구조·기능과 항상성"
   ],
@@ -9082,6 +10636,10 @@
   "domain": "SCI",
   "name": "생식과 유전",
   "index": 21,
+  "tracks": [
+   "SCI/생명과학"
+  ],
+  "summary": "",
   "strands": [
    "생명-생식과 유전"
   ],
@@ -9106,6 +10664,10 @@
   "domain": "SCI",
   "name": "재해·재난과 안전",
   "index": 22,
+  "tracks": [
+   "SCI/과학 탐구·과학과 사회"
+  ],
+  "summary": "",
   "strands": [
    "과학과 사회·진로"
   ],
@@ -9128,6 +10690,10 @@
   "domain": "SCI",
   "name": "과학과 나의 미래",
   "index": 23,
+  "tracks": [
+   "SCI/과학 탐구·과학과 사회"
+  ],
+  "summary": "",
   "strands": [
    "과학과 사회·진로",
    "과학 탐구 실험"
@@ -9152,6 +10718,11 @@
   "domain": "SCI",
   "name": "과학의 기초",
   "index": 1,
+  "tracks": [
+   "SCI/과학 탐구·과학과 사회",
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "과학과 사회·진로"
   ],
@@ -9179,6 +10750,12 @@
   "domain": "SCI",
   "name": "물질과 규칙성",
   "index": 2,
+  "tracks": [
+   "SCI/화학",
+   "SCI/지구과학",
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "물리-전기와 자기",
    "화학-물질의 구성과 결합",
@@ -9210,6 +10787,12 @@
   "domain": "SCI",
   "name": "시스템과 상호작용",
   "index": 3,
+  "tracks": [
+   "SCI/물리",
+   "SCI/지구과학",
+   "SCI/생명과학"
+  ],
+  "summary": "",
   "strands": [
    "물리-힘과 운동",
    "생명-구조·기능과 항상성",
@@ -9251,6 +10834,12 @@
   "domain": "SCI",
   "name": "변화와 다양성",
   "index": 1,
+  "tracks": [
+   "SCI/지구과학",
+   "SCI/생명과학",
+   "SCI/화학"
+  ],
+  "summary": "",
   "strands": [
    "화학-산·염기와 산화·환원",
    "생명-다양성과 진화",
@@ -9281,6 +10870,12 @@
   "domain": "SCI",
   "name": "환경과 에너지",
   "index": 2,
+  "tracks": [
+   "SCI/생명과학",
+   "SCI/지구과학",
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "물리-열과 에너지",
    "물리-전기와 자기",
@@ -9322,6 +10917,10 @@
   "domain": "SCI",
   "name": "과학과 미래 사회",
   "index": 3,
+  "tracks": [
+   "SCI/과학 탐구·과학과 사회"
+  ],
+  "summary": "",
   "strands": [
    "생명-건강과 감염병",
    "과학과 사회·진로"
@@ -9353,6 +10952,10 @@
   "domain": "SCI",
   "name": "과학의 본성과 역사 속의 과학 탐구",
   "index": 1,
+  "tracks": [
+   "SCI/과학 탐구·과학과 사회"
+  ],
+  "summary": "",
   "strands": [
    "과학 탐구 실험"
   ],
@@ -9374,6 +10977,10 @@
   "domain": "SCI",
   "name": "과학 탐구의 과정과 절차",
   "index": 2,
+  "tracks": [
+   "SCI/과학 탐구·과학과 사회"
+  ],
+  "summary": "",
   "strands": [
    "과학 탐구 실험"
   ],
@@ -9398,6 +11005,10 @@
   "domain": "SCI",
   "name": "생활 속의 과학 탐구",
   "index": 1,
+  "tracks": [
+   "SCI/과학 탐구·과학과 사회"
+  ],
+  "summary": "",
   "strands": [
    "과학 탐구 실험"
   ],
@@ -9420,6 +11031,10 @@
   "domain": "SCI",
   "name": "미래 사회와 첨단 과학 탐구",
   "index": 2,
+  "tracks": [
+   "SCI/과학 탐구·과학과 사회"
+  ],
+  "summary": "",
   "strands": [
    "과학 탐구 실험"
   ],
@@ -9442,6 +11057,10 @@
   "domain": "SCI",
   "name": "힘과 에너지",
   "index": 1,
+  "tracks": [
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "물리-힘과 운동",
    "물리-열과 에너지"
@@ -9470,6 +11089,10 @@
   "domain": "SCI",
   "name": "전기와 자기",
   "index": 2,
+  "tracks": [
+   "SCI/물리"
+  ],
+  "summary": "전기장과 전위차, 소비 전력, 축전기, 자성체, 전류의 자기 작용과 전동기·스피커, 전자기 유도",
   "strands": [
    "물리-전기와 자기"
   ],
@@ -9496,6 +11119,10 @@
   "domain": "SCI",
   "name": "빛과 물질",
   "index": 3,
+  "tracks": [
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "물리-파동과 빛"
   ],
@@ -9523,6 +11150,10 @@
   "domain": "SCI",
   "name": "화학의 언어",
   "index": 1,
+  "tracks": [
+   "SCI/화학"
+  ],
+  "summary": "",
   "strands": [
    "화학-물질의 구성과 결합",
    "화학-화학 반응"
@@ -9548,6 +11179,10 @@
   "domain": "SCI",
   "name": "물질의 구조와 성질",
   "index": 2,
+  "tracks": [
+   "SCI/화학"
+  ],
+  "summary": "",
   "strands": [
    "화학-물질의 구성과 결합"
   ],
@@ -9571,6 +11206,10 @@
   "domain": "SCI",
   "name": "화학 평형",
   "index": 3,
+  "tracks": [
+   "SCI/화학"
+  ],
+  "summary": "",
   "strands": [
    "화학-산·염기와 산화·환원"
   ],
@@ -9595,6 +11234,10 @@
   "domain": "SCI",
   "name": "역동적인 화학 반응",
   "index": 4,
+  "tracks": [
+   "SCI/화학"
+  ],
+  "summary": "",
   "strands": [
    "화학-화학 반응",
    "화학-산·염기와 산화·환원"
@@ -9623,6 +11266,10 @@
   "domain": "SCI",
   "name": "생명 시스템의 구성",
   "index": 1,
+  "tracks": [
+   "SCI/생명과학"
+  ],
+  "summary": "",
   "strands": [
    "생명-구조·기능과 항상성"
   ],
@@ -9649,6 +11296,10 @@
   "domain": "SCI",
   "name": "항상성과 몸의 조절",
   "index": 2,
+  "tracks": [
+   "SCI/생명과학"
+  ],
+  "summary": "",
   "strands": [
    "생명-구조·기능과 항상성",
    "생명-건강과 감염병"
@@ -9677,6 +11328,10 @@
   "domain": "SCI",
   "name": "생명의 연속성과 다양성",
   "index": 3,
+  "tracks": [
+   "SCI/생명과학"
+  ],
+  "summary": "",
   "strands": [
    "생명-다양성과 진화",
    "생명-생식과 유전"
@@ -9703,6 +11358,10 @@
   "domain": "SCI",
   "name": "대기와 해양의 상호작용",
   "index": 1,
+  "tracks": [
+   "SCI/지구과학"
+  ],
+  "summary": "",
   "strands": [
    "지구-대기와 해양"
   ],
@@ -9730,6 +11389,10 @@
   "domain": "SCI",
   "name": "지구의 역사와 한반도의 암석",
   "index": 2,
+  "tracks": [
+   "SCI/지구과학"
+  ],
+  "summary": "",
   "strands": [
    "지구-지권과 지구의 역사"
   ],
@@ -9754,6 +11417,10 @@
   "domain": "SCI",
   "name": "태양계 천체와 별과 우주의 진화",
   "index": 3,
+  "tracks": [
+   "SCI/지구과학"
+  ],
+  "summary": "",
   "strands": [
    "지구-천체와 우주"
   ],
@@ -9780,6 +11447,10 @@
   "domain": "SCI",
   "name": "시공간과 운동",
   "index": 1,
+  "tracks": [
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "물리-힘과 운동"
   ],
@@ -9803,6 +11474,10 @@
   "domain": "SCI",
   "name": "열과 에너지",
   "index": 2,
+  "tracks": [
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "물리-열과 에너지"
   ],
@@ -9825,6 +11500,10 @@
   "domain": "SCI",
   "name": "탄성파와 소리",
   "index": 3,
+  "tracks": [
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "물리-파동과 빛"
   ],
@@ -9847,6 +11526,10 @@
   "domain": "SCI",
   "name": "전자기적 상호작용",
   "index": 1,
+  "tracks": [
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "물리-전기와 자기"
   ],
@@ -9871,6 +11554,10 @@
   "domain": "SCI",
   "name": "빛과 정보 통신",
   "index": 2,
+  "tracks": [
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "물리-파동과 빛"
   ],
@@ -9893,6 +11580,10 @@
   "domain": "SCI",
   "name": "양자와 미시세계",
   "index": 3,
+  "tracks": [
+   "SCI/물리"
+  ],
+  "summary": "",
   "strands": [
    "물리-파동과 빛"
   ],
@@ -9915,6 +11606,10 @@
   "domain": "SCI",
   "name": "물질의 세 가지 상태",
   "index": 1,
+  "tracks": [
+   "SCI/화학"
+  ],
+  "summary": "",
   "strands": [
    "화학-물질의 상태 변화",
    "화학-기체"
@@ -9938,6 +11633,10 @@
   "domain": "SCI",
   "name": "용액의 성질",
   "index": 2,
+  "tracks": [
+   "SCI/화학"
+  ],
+  "summary": "",
   "strands": [
    "화학-물질의 성질과 용액"
   ],
@@ -9958,6 +11657,10 @@
   "domain": "SCI",
   "name": "화학 변화의 자발성",
   "index": 3,
+  "tracks": [
+   "SCI/화학"
+  ],
+  "summary": "",
   "strands": [
    "화학-화학 반응"
   ],
@@ -9978,6 +11681,10 @@
   "domain": "SCI",
   "name": "반응 속도",
   "index": 4,
+  "tracks": [
+   "SCI/화학"
+  ],
+  "summary": "",
   "strands": [
    "화학-화학 반응"
   ],
@@ -9999,6 +11706,10 @@
   "domain": "SCI",
   "name": "산 염기 평형",
   "index": 1,
+  "tracks": [
+   "SCI/화학"
+  ],
+  "summary": "",
   "strands": [
    "화학-산·염기와 산화·환원"
   ],
@@ -10022,6 +11733,10 @@
   "domain": "SCI",
   "name": "산화·환원 반응",
   "index": 2,
+  "tracks": [
+   "SCI/화학"
+  ],
+  "summary": "",
   "strands": [
    "화학-산·염기와 산화·환원"
   ],
@@ -10045,6 +11760,10 @@
   "domain": "SCI",
   "name": "탄소 화합물과 반응",
   "index": 3,
+  "tracks": [
+   "SCI/화학"
+  ],
+  "summary": "",
   "strands": [
    "화학-물질의 구성과 결합"
   ],
@@ -10066,6 +11785,10 @@
   "domain": "SCI",
   "name": "세포",
   "index": 1,
+  "tracks": [
+   "SCI/생명과학"
+  ],
+  "summary": "",
   "strands": [
    "생명-구조·기능과 항상성"
   ],
@@ -10091,6 +11814,10 @@
   "domain": "SCI",
   "name": "물질대사와 에너지",
   "index": 2,
+  "tracks": [
+   "SCI/생명과학"
+  ],
+  "summary": "",
   "strands": [
    "생명-구조·기능과 항상성"
   ],
@@ -10115,6 +11842,10 @@
   "domain": "SCI",
   "name": "세포호흡과 광합성",
   "index": 3,
+  "tracks": [
+   "SCI/생명과학"
+  ],
+  "summary": "",
   "strands": [
    "생명-구조·기능과 항상성"
   ],
@@ -10140,6 +11871,10 @@
   "domain": "SCI",
   "name": "유전자와 유전물질",
   "index": 1,
+  "tracks": [
+   "SCI/생명과학"
+  ],
+  "summary": "",
   "strands": [
    "생명-생식과 유전"
   ],
@@ -10166,6 +11901,10 @@
   "domain": "SCI",
   "name": "유전자의 발현",
   "index": 2,
+  "tracks": [
+   "SCI/생명과학"
+  ],
+  "summary": "",
   "strands": [
    "생명-생식과 유전"
   ],
@@ -10190,6 +11929,10 @@
   "domain": "SCI",
   "name": "생명공학기술",
   "index": 3,
+  "tracks": [
+   "SCI/생명과학"
+  ],
+  "summary": "",
   "strands": [
    "생명-생식과 유전"
   ],
@@ -10212,6 +11955,10 @@
   "domain": "SCI",
   "name": "지구 탄생과 생동하는 지구",
   "index": 1,
+  "tracks": [
+   "SCI/지구과학"
+  ],
+  "summary": "",
   "strands": [
    "지구-지권과 지구의 역사"
   ],
@@ -10234,6 +11981,10 @@
   "domain": "SCI",
   "name": "해수의 운동",
   "index": 2,
+  "tracks": [
+   "SCI/지구과학"
+  ],
+  "summary": "",
   "strands": [
    "지구-대기와 해양"
   ],
@@ -10255,6 +12006,10 @@
   "domain": "SCI",
   "name": "강수 과정과 대기의 운동",
   "index": 3,
+  "tracks": [
+   "SCI/지구과학"
+  ],
+  "summary": "",
   "strands": [
    "지구-대기와 해양"
   ],
@@ -10278,6 +12033,10 @@
   "domain": "SCI",
   "name": "우주탐사와 행성계",
   "index": 1,
+  "tracks": [
+   "SCI/지구과학"
+  ],
+  "summary": "",
   "strands": [
    "지구-천체와 우주"
   ],
@@ -10300,6 +12059,10 @@
   "domain": "SCI",
   "name": "태양과 별의 관측",
   "index": 2,
+  "tracks": [
+   "SCI/지구과학"
+  ],
+  "summary": "",
   "strands": [
    "지구-천체와 우주"
   ],
@@ -10322,6 +12085,10 @@
   "domain": "SCI",
   "name": "은하와 우주",
   "index": 3,
+  "tracks": [
+   "SCI/지구과학"
+  ],
+  "summary": "",
   "strands": [
    "지구-천체와 우주"
   ],
@@ -10344,6 +12111,10 @@
   "domain": "SCI",
   "name": "과학과 문명의 탄생과 통합",
   "index": 1,
+  "tracks": [
+   "SCI/과학 탐구·과학과 사회"
+  ],
+  "summary": "",
   "strands": [
    "과학과 사회·진로"
   ],
@@ -10367,6 +12138,10 @@
   "domain": "SCI",
   "name": "변화하는 과학과 세계",
   "index": 2,
+  "tracks": [
+   "SCI/과학 탐구·과학과 사회"
+  ],
+  "summary": "",
   "strands": [
    "과학과 사회·진로"
   ],
@@ -10390,6 +12165,10 @@
   "domain": "SCI",
   "name": "과학과 인류의 미래",
   "index": 3,
+  "tracks": [
+   "SCI/과학 탐구·과학과 사회"
+  ],
+  "summary": "",
   "strands": [
    "과학과 사회·진로"
   ],
@@ -10413,6 +12192,11 @@
   "domain": "SCI",
   "name": "기후와 환경생태의 특성",
   "index": 1,
+  "tracks": [
+   "SCI/생명과학",
+   "SCI/지구과학"
+  ],
+  "summary": "",
   "strands": [
    "생명-생태와 환경"
   ],
@@ -10433,6 +12217,11 @@
   "domain": "SCI",
   "name": "기후위기와 환경생태 변화",
   "index": 2,
+  "tracks": [
+   "SCI/생명과학",
+   "SCI/지구과학"
+  ],
+  "summary": "",
   "strands": [
    "지구-기후변화"
   ],
@@ -10458,6 +12247,11 @@
   "domain": "SCI",
   "name": "기후위기에 대응하는 우리의 노력",
   "index": 3,
+  "tracks": [
+   "SCI/생명과학",
+   "SCI/지구과학"
+  ],
+  "summary": "",
   "strands": [
    "지구-기후변화"
   ],
@@ -10479,6 +12273,10 @@
   "domain": "SCI",
   "name": "융합과학 탐구의 이해",
   "index": 1,
+  "tracks": [
+   "SCI/과학 탐구·과학과 사회"
+  ],
+  "summary": "",
   "strands": [
    "과학과 사회·진로",
    "과학 탐구 실험"
@@ -10503,6 +12301,10 @@
   "domain": "SCI",
   "name": "융합과학 탐구의 과정",
   "index": 2,
+  "tracks": [
+   "SCI/과학 탐구·과학과 사회"
+  ],
+  "summary": "",
   "strands": [
    "과학 탐구 실험"
   ],
@@ -10527,6 +12329,10 @@
   "domain": "SCI",
   "name": "융합과학 탐구의 전망",
   "index": 3,
+  "tracks": [
+   "SCI/과학 탐구·과학과 사회"
+  ],
+  "summary": "",
   "strands": [
    "과학과 사회·진로"
   ],
@@ -10548,6 +12354,10 @@
   "domain": "VOC",
   "name": "일과 직업",
   "index": 1,
+  "tracks": [
+   "VOC/직업 생활"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -10563,6 +12373,10 @@
   "domain": "VOC",
   "name": "진로 직업 설계와 직업 기초 능력",
   "index": 2,
+  "tracks": [
+   "VOC/직업 생활"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -10579,6 +12393,10 @@
   "domain": "VOC",
   "name": "취업과 창업",
   "index": 3,
+  "tracks": [
+   "VOC/직업 생활"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -10596,6 +12414,10 @@
   "domain": "VOC",
   "name": "직업 생활과 직업 윤리",
   "index": 4,
+  "tracks": [
+   "VOC/직업 생활"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -10612,6 +12434,10 @@
   "domain": "VOC",
   "name": "근로 관계와 산업 안전",
   "index": 5,
+  "tracks": [
+   "VOC/직업 생활"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -10629,6 +12455,10 @@
   "domain": "VOC",
   "name": "경력 관리와 평생 학습",
   "index": 6,
+  "tracks": [
+   "VOC/직업 생활"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -10645,6 +12475,10 @@
   "domain": "FL",
   "name": "듣기",
   "index": 1,
+  "tracks": [
+   "FL/독일어"
+  ],
+  "summary": "낱말·쉬운 문장과 대화를 듣고 의미 이해, 경청하며 호응",
   "strands": [
    "듣기"
   ],
@@ -10665,6 +12499,10 @@
   "domain": "FL",
   "name": "말하기",
   "index": 2,
+  "tracks": [
+   "FL/독일어"
+  ],
+  "summary": "발음 규칙에 유의해 말하기, 쉬운 의사소통 표현을 상황에 맞게",
   "strands": [
    "말하기"
   ],
@@ -10685,6 +12523,10 @@
   "domain": "FL",
   "name": "읽기",
   "index": 3,
+  "tracks": [
+   "FL/독일어"
+  ],
+  "summary": "쉬운 문장 소리 내어 읽기, 쉬운 대화문·텍스트의 정보 파악",
   "strands": [
    "읽기"
   ],
@@ -10705,6 +12547,10 @@
   "domain": "FL",
   "name": "쓰기",
   "index": 4,
+  "tracks": [
+   "FL/독일어"
+  ],
+  "summary": "낱말·쉬운 문장을 어법에 맞게, 쉬운 대화문·텍스트 작성",
   "strands": [
    "쓰기"
   ],
@@ -10725,6 +12571,10 @@
   "domain": "FL",
   "name": "문화",
   "index": 5,
+  "tracks": [
+   "FL/독일어"
+  ],
+  "summary": "독일어권 주요 문화 이해와 조사, 의사소통에 활용",
   "strands": [
    "문화"
   ],
@@ -10746,6 +12596,10 @@
   "domain": "FL",
   "name": "듣기",
   "index": 1,
+  "tracks": [
+   "FL/프랑스어"
+  ],
+  "summary": "낱말·쉬운 문장과 대화를 듣고 의미 이해, 경청하며 호응",
   "strands": [
    "듣기"
   ],
@@ -10766,6 +12620,10 @@
   "domain": "FL",
   "name": "말하기",
   "index": 2,
+  "tracks": [
+   "FL/프랑스어"
+  ],
+  "summary": "발음 규칙에 유의해 말하기, 쉬운 의사소통 표현을 상황에 맞게",
   "strands": [
    "말하기"
   ],
@@ -10786,6 +12644,10 @@
   "domain": "FL",
   "name": "읽기",
   "index": 3,
+  "tracks": [
+   "FL/프랑스어"
+  ],
+  "summary": "쉬운 문장 소리 내어 읽기, 쉬운 대화문·텍스트의 정보 파악",
   "strands": [
    "읽기"
   ],
@@ -10806,6 +12668,10 @@
   "domain": "FL",
   "name": "쓰기",
   "index": 4,
+  "tracks": [
+   "FL/프랑스어"
+  ],
+  "summary": "낱말·쉬운 문장을 어법에 맞게, 쉬운 대화문·텍스트 작성",
   "strands": [
    "쓰기"
   ],
@@ -10826,6 +12692,10 @@
   "domain": "FL",
   "name": "문화",
   "index": 5,
+  "tracks": [
+   "FL/프랑스어"
+  ],
+  "summary": "프랑스어권 주요 문화 이해와 조사, 의사소통에 활용",
   "strands": [
    "문화"
   ],
@@ -10847,6 +12717,10 @@
   "domain": "FL",
   "name": "듣기",
   "index": 1,
+  "tracks": [
+   "FL/스페인어"
+  ],
+  "summary": "낱말·쉬운 문장과 대화를 듣고 의미 이해, 경청하며 호응",
   "strands": [
    "듣기"
   ],
@@ -10868,6 +12742,10 @@
   "domain": "FL",
   "name": "말하기",
   "index": 2,
+  "tracks": [
+   "FL/스페인어"
+  ],
+  "summary": "발음 규칙에 유의해 말하기, 쉬운 의사소통 표현을 상황에 맞게",
   "strands": [
    "말하기"
   ],
@@ -10889,6 +12767,10 @@
   "domain": "FL",
   "name": "읽기",
   "index": 3,
+  "tracks": [
+   "FL/스페인어"
+  ],
+  "summary": "쉬운 문장 소리 내어 읽기, 쉬운 대화문·텍스트의 정보 파악",
   "strands": [
    "읽기"
   ],
@@ -10909,6 +12791,10 @@
   "domain": "FL",
   "name": "쓰기",
   "index": 4,
+  "tracks": [
+   "FL/스페인어"
+  ],
+  "summary": "낱말·쉬운 문장을 어법에 맞게, 쉬운 대화문·텍스트 작성",
   "strands": [
    "쓰기"
   ],
@@ -10929,6 +12815,10 @@
   "domain": "FL",
   "name": "문화",
   "index": 5,
+  "tracks": [
+   "FL/스페인어"
+  ],
+  "summary": "스페인어권 주요 문화 이해와 조사, 의사소통에 활용",
   "strands": [
    "문화"
   ],
@@ -10950,6 +12840,10 @@
   "domain": "FL",
   "name": "듣기",
   "index": 1,
+  "tracks": [
+   "FL/중국어"
+  ],
+  "summary": "낱말·쉬운 문장과 대화를 듣고 의미 이해, 경청하며 호응",
   "strands": [
    "듣기"
   ],
@@ -10971,6 +12865,10 @@
   "domain": "FL",
   "name": "말하기",
   "index": 2,
+  "tracks": [
+   "FL/중국어"
+  ],
+  "summary": "발음 규칙에 유의해 말하기, 쉬운 의사소통 표현을 상황에 맞게",
   "strands": [
    "말하기"
   ],
@@ -10991,6 +12889,10 @@
   "domain": "FL",
   "name": "읽기",
   "index": 3,
+  "tracks": [
+   "FL/중국어"
+  ],
+  "summary": "쉬운 문장 소리 내어 읽기, 쉬운 대화문·텍스트의 정보 파악",
   "strands": [
    "읽기"
   ],
@@ -11011,6 +12913,10 @@
   "domain": "FL",
   "name": "쓰기",
   "index": 4,
+  "tracks": [
+   "FL/중국어"
+  ],
+  "summary": "낱말·쉬운 문장을 어법에 맞게, 쉬운 대화문·텍스트 작성",
   "strands": [
    "쓰기"
   ],
@@ -11031,6 +12937,10 @@
   "domain": "FL",
   "name": "문화",
   "index": 5,
+  "tracks": [
+   "FL/중국어"
+  ],
+  "summary": "중국 주요 문화 이해와 조사, 의사소통에 활용",
   "strands": [
    "문화"
   ],
@@ -11052,6 +12962,10 @@
   "domain": "FL",
   "name": "듣기",
   "index": 1,
+  "tracks": [
+   "FL/일본어"
+  ],
+  "summary": "낱말·쉬운 문장과 대화를 듣고 의미 이해, 경청하며 호응",
   "strands": [
    "듣기"
   ],
@@ -11072,6 +12986,10 @@
   "domain": "FL",
   "name": "말하기",
   "index": 2,
+  "tracks": [
+   "FL/일본어"
+  ],
+  "summary": "발음 규칙에 유의해 말하기, 쉬운 의사소통 표현을 상황에 맞게",
   "strands": [
    "말하기"
   ],
@@ -11093,6 +13011,10 @@
   "domain": "FL",
   "name": "읽기",
   "index": 3,
+  "tracks": [
+   "FL/일본어"
+  ],
+  "summary": "쉬운 문장 소리 내어 읽기, 쉬운 대화문·텍스트의 정보 파악",
   "strands": [
    "읽기"
   ],
@@ -11113,6 +13035,10 @@
   "domain": "FL",
   "name": "쓰기",
   "index": 4,
+  "tracks": [
+   "FL/일본어"
+  ],
+  "summary": "낱말·쉬운 문장을 어법에 맞게, 쉬운 대화문·텍스트 작성",
   "strands": [
    "쓰기"
   ],
@@ -11133,6 +13059,10 @@
   "domain": "FL",
   "name": "문화",
   "index": 5,
+  "tracks": [
+   "FL/일본어"
+  ],
+  "summary": "일본 주요 문화 이해와 조사, 의사소통에 활용",
   "strands": [
    "문화"
   ],
@@ -11155,6 +13085,10 @@
   "domain": "FL",
   "name": "듣기",
   "index": 1,
+  "tracks": [
+   "FL/러시아어"
+  ],
+  "summary": "낱말·쉬운 문장과 대화를 듣고 의미 이해, 경청하며 호응",
   "strands": [
    "듣기"
   ],
@@ -11175,6 +13109,10 @@
   "domain": "FL",
   "name": "말하기",
   "index": 2,
+  "tracks": [
+   "FL/러시아어"
+  ],
+  "summary": "발음 규칙에 유의해 말하기, 쉬운 의사소통 표현을 상황에 맞게",
   "strands": [
    "말하기"
   ],
@@ -11195,6 +13133,10 @@
   "domain": "FL",
   "name": "읽기",
   "index": 3,
+  "tracks": [
+   "FL/러시아어"
+  ],
+  "summary": "쉬운 문장 소리 내어 읽기, 쉬운 대화문·텍스트의 정보 파악",
   "strands": [
    "읽기"
   ],
@@ -11215,6 +13157,10 @@
   "domain": "FL",
   "name": "쓰기",
   "index": 4,
+  "tracks": [
+   "FL/러시아어"
+  ],
+  "summary": "낱말·쉬운 문장을 어법에 맞게, 쉬운 대화문·텍스트 작성",
   "strands": [
    "쓰기"
   ],
@@ -11235,6 +13181,10 @@
   "domain": "FL",
   "name": "문화",
   "index": 5,
+  "tracks": [
+   "FL/러시아어"
+  ],
+  "summary": "러시아 주요 문화 이해와 조사, 의사소통에 활용",
   "strands": [
    "문화"
   ],
@@ -11255,6 +13205,10 @@
   "domain": "FL",
   "name": "듣기",
   "index": 1,
+  "tracks": [
+   "FL/아랍어"
+  ],
+  "summary": "낱말·쉬운 문장과 대화를 듣고 의미 이해, 경청하며 호응",
   "strands": [
    "듣기"
   ],
@@ -11275,6 +13229,10 @@
   "domain": "FL",
   "name": "말하기",
   "index": 2,
+  "tracks": [
+   "FL/아랍어"
+  ],
+  "summary": "발음 규칙에 유의해 말하기, 쉬운 의사소통 표현을 상황에 맞게",
   "strands": [
    "말하기"
   ],
@@ -11295,6 +13253,10 @@
   "domain": "FL",
   "name": "읽기",
   "index": 3,
+  "tracks": [
+   "FL/아랍어"
+  ],
+  "summary": "쉬운 문장 소리 내어 읽기, 쉬운 대화문·텍스트의 정보 파악",
   "strands": [
    "읽기"
   ],
@@ -11315,6 +13277,10 @@
   "domain": "FL",
   "name": "쓰기",
   "index": 4,
+  "tracks": [
+   "FL/아랍어"
+  ],
+  "summary": "낱말·쉬운 문장을 어법에 맞게, 쉬운 대화문·텍스트 작성",
   "strands": [
    "쓰기"
   ],
@@ -11335,6 +13301,10 @@
   "domain": "FL",
   "name": "문화",
   "index": 5,
+  "tracks": [
+   "FL/아랍어"
+  ],
+  "summary": "아랍 주요 문화 이해와 조사, 의사소통에 활용",
   "strands": [
    "문화"
   ],
@@ -11356,6 +13326,10 @@
   "domain": "FL",
   "name": "듣기",
   "index": 1,
+  "tracks": [
+   "FL/베트남어"
+  ],
+  "summary": "낱말·쉬운 문장과 대화를 듣고 의미 이해, 경청하며 호응",
   "strands": [
    "듣기"
   ],
@@ -11377,6 +13351,10 @@
   "domain": "FL",
   "name": "말하기",
   "index": 2,
+  "tracks": [
+   "FL/베트남어"
+  ],
+  "summary": "발음 규칙에 유의해 말하기, 쉬운 의사소통 표현을 상황에 맞게",
   "strands": [
    "말하기"
   ],
@@ -11397,6 +13375,10 @@
   "domain": "FL",
   "name": "읽기",
   "index": 3,
+  "tracks": [
+   "FL/베트남어"
+  ],
+  "summary": "쉬운 문장 소리 내어 읽기, 쉬운 대화문·텍스트의 정보 파악",
   "strands": [
    "읽기"
   ],
@@ -11417,6 +13399,10 @@
   "domain": "FL",
   "name": "쓰기",
   "index": 4,
+  "tracks": [
+   "FL/베트남어"
+  ],
+  "summary": "낱말·쉬운 문장을 어법에 맞게, 쉬운 대화문·텍스트 작성",
   "strands": [
    "쓰기"
   ],
@@ -11437,6 +13423,10 @@
   "domain": "FL",
   "name": "문화",
   "index": 5,
+  "tracks": [
+   "FL/베트남어"
+  ],
+  "summary": "베트남 주요 문화 이해와 조사, 의사소통에 활용",
   "strands": [
    "문화"
   ],
@@ -11459,6 +13449,10 @@
   "domain": "FL",
   "name": "한자와 어휘",
   "index": 1,
+  "tracks": [
+   "FL/한문"
+  ],
+  "summary": "한자의 모양·음·뜻, 한자가 만들어진 원리, 단어의 짜임, 단어와 성어 풀이",
   "strands": [
    "한자와 어휘"
   ],
@@ -11482,6 +13476,10 @@
   "domain": "FL",
   "name": "문장",
   "index": 2,
+  "tracks": [
+   "FL/한문"
+  ],
+  "summary": "문장의 구조, 의미에 맞게 읽고 풀이, 주제 파악, 선인의 지혜와 전통문화",
   "strands": [
    "문장"
   ],
@@ -11505,6 +13503,10 @@
   "domain": "FL",
   "name": "듣기",
   "index": 1,
+  "tracks": [
+   "FL/독일어"
+  ],
+  "summary": "일상적·친숙한 주제의 대화나 자료를 듣고 정보와 맥락 파악",
   "strands": [
    "독일어-회화",
    "듣기"
@@ -11530,6 +13532,10 @@
   "domain": "FL",
   "name": "말하기",
   "index": 2,
+  "tracks": [
+   "FL/독일어"
+  ],
+  "summary": "상황과 맥락에 맞게 대화, 친숙한 주제에 대한 생각·느낌 말하기",
   "strands": [
    "독일어-회화",
    "말하기"
@@ -11555,6 +13561,10 @@
   "domain": "FL",
   "name": "읽기",
   "index": 3,
+  "tracks": [
+   "FL/독일어"
+  ],
+  "summary": "간단한 대화문·텍스트를 읽고 정보와 맥락 파악",
   "strands": [
    "읽기"
   ],
@@ -11577,6 +13587,10 @@
   "domain": "FL",
   "name": "쓰기",
   "index": 4,
+  "tracks": [
+   "FL/독일어"
+  ],
+  "summary": "간단한 대화문·텍스트를 상황과 목적에 맞게 작성",
   "strands": [
    "쓰기"
   ],
@@ -11599,6 +13613,10 @@
   "domain": "FL",
   "name": "문화",
   "index": 5,
+  "tracks": [
+   "FL/독일어"
+  ],
+  "summary": "독일어권 문화를 매체로 조사·설명하고 의사소통에 활용",
   "strands": [
    "독일어-문화",
    "문화"
@@ -11624,6 +13642,10 @@
   "domain": "FL",
   "name": "듣기",
   "index": 1,
+  "tracks": [
+   "FL/프랑스어"
+  ],
+  "summary": "일상적·친숙한 주제의 대화나 자료를 듣고 정보와 맥락 파악",
   "strands": [
    "프랑스어-회화",
    "듣기"
@@ -11649,6 +13671,10 @@
   "domain": "FL",
   "name": "말하기",
   "index": 2,
+  "tracks": [
+   "FL/프랑스어"
+  ],
+  "summary": "상황과 맥락에 맞게 대화, 친숙한 주제에 대한 생각·느낌 말하기",
   "strands": [
    "프랑스어-회화",
    "말하기"
@@ -11674,6 +13700,10 @@
   "domain": "FL",
   "name": "읽기",
   "index": 3,
+  "tracks": [
+   "FL/프랑스어"
+  ],
+  "summary": "간단한 대화문·텍스트를 읽고 정보와 맥락 파악",
   "strands": [
    "읽기"
   ],
@@ -11696,6 +13726,10 @@
   "domain": "FL",
   "name": "쓰기",
   "index": 4,
+  "tracks": [
+   "FL/프랑스어"
+  ],
+  "summary": "간단한 대화문·텍스트를 상황과 목적에 맞게 작성",
   "strands": [
    "쓰기"
   ],
@@ -11718,6 +13752,10 @@
   "domain": "FL",
   "name": "문화",
   "index": 5,
+  "tracks": [
+   "FL/프랑스어"
+  ],
+  "summary": "프랑스어권 문화를 매체로 조사·설명하고 의사소통에 활용",
   "strands": [
    "프랑스어-문화",
    "문화"
@@ -11744,6 +13782,10 @@
   "domain": "FL",
   "name": "듣기",
   "index": 1,
+  "tracks": [
+   "FL/스페인어"
+  ],
+  "summary": "일상적·친숙한 주제의 대화나 자료를 듣고 정보와 맥락 파악",
   "strands": [
    "스페인어-회화",
    "듣기"
@@ -11770,6 +13812,10 @@
   "domain": "FL",
   "name": "말하기",
   "index": 2,
+  "tracks": [
+   "FL/스페인어"
+  ],
+  "summary": "상황과 맥락에 맞게 대화, 친숙한 주제에 대한 생각·느낌 말하기",
   "strands": [
    "스페인어-회화",
    "말하기"
@@ -11796,6 +13842,10 @@
   "domain": "FL",
   "name": "읽기",
   "index": 3,
+  "tracks": [
+   "FL/스페인어"
+  ],
+  "summary": "간단한 대화문·텍스트를 읽고 정보와 맥락 파악",
   "strands": [
    "읽기"
   ],
@@ -11818,6 +13868,10 @@
   "domain": "FL",
   "name": "쓰기",
   "index": 4,
+  "tracks": [
+   "FL/스페인어"
+  ],
+  "summary": "간단한 대화문·텍스트를 상황과 목적에 맞게 작성",
   "strands": [
    "쓰기"
   ],
@@ -11841,6 +13895,10 @@
   "domain": "FL",
   "name": "문화",
   "index": 5,
+  "tracks": [
+   "FL/스페인어"
+  ],
+  "summary": "스페인어권 문화를 매체로 조사·설명하고 의사소통에 활용",
   "strands": [
    "스페인어-문화",
    "문화"
@@ -11867,6 +13925,10 @@
   "domain": "FL",
   "name": "듣기",
   "index": 1,
+  "tracks": [
+   "FL/중국어"
+  ],
+  "summary": "일상적·친숙한 주제의 대화나 자료를 듣고 정보와 맥락 파악",
   "strands": [
    "중국어-회화",
    "듣기"
@@ -11892,6 +13954,10 @@
   "domain": "FL",
   "name": "말하기",
   "index": 2,
+  "tracks": [
+   "FL/중국어"
+  ],
+  "summary": "상황과 맥락에 맞게 대화, 친숙한 주제에 대한 생각·느낌 말하기",
   "strands": [
    "중국어-회화",
    "말하기"
@@ -11917,6 +13983,10 @@
   "domain": "FL",
   "name": "읽기",
   "index": 3,
+  "tracks": [
+   "FL/중국어"
+  ],
+  "summary": "간단한 대화문·텍스트를 읽고 정보와 맥락 파악",
   "strands": [
    "읽기"
   ],
@@ -11940,6 +14010,10 @@
   "domain": "FL",
   "name": "쓰기",
   "index": 4,
+  "tracks": [
+   "FL/중국어"
+  ],
+  "summary": "간단한 대화문·텍스트를 상황과 목적에 맞게 작성",
   "strands": [
    "쓰기"
   ],
@@ -11963,6 +14037,10 @@
   "domain": "FL",
   "name": "문화",
   "index": 5,
+  "tracks": [
+   "FL/중국어"
+  ],
+  "summary": "중국 문화를 매체로 조사·설명하고 의사소통에 활용",
   "strands": [
    "중국어-문화",
    "문화"
@@ -11989,6 +14067,10 @@
   "domain": "FL",
   "name": "듣기",
   "index": 1,
+  "tracks": [
+   "FL/일본어"
+  ],
+  "summary": "일상적·친숙한 주제의 대화나 자료를 듣고 정보와 맥락 파악",
   "strands": [
    "일본어-회화",
    "듣기"
@@ -12014,6 +14096,10 @@
   "domain": "FL",
   "name": "말하기",
   "index": 2,
+  "tracks": [
+   "FL/일본어"
+  ],
+  "summary": "상황과 맥락에 맞게 대화, 친숙한 주제에 대한 생각·느낌 말하기",
   "strands": [
    "일본어-회화",
    "말하기"
@@ -12040,6 +14126,10 @@
   "domain": "FL",
   "name": "읽기",
   "index": 3,
+  "tracks": [
+   "FL/일본어"
+  ],
+  "summary": "간단한 대화문·텍스트를 읽고 정보와 맥락 파악",
   "strands": [
    "읽기"
   ],
@@ -12063,6 +14153,10 @@
   "domain": "FL",
   "name": "쓰기",
   "index": 4,
+  "tracks": [
+   "FL/일본어"
+  ],
+  "summary": "간단한 대화문·텍스트를 상황과 목적에 맞게 작성",
   "strands": [
    "쓰기"
   ],
@@ -12086,6 +14180,10 @@
   "domain": "FL",
   "name": "문화",
   "index": 5,
+  "tracks": [
+   "FL/일본어"
+  ],
+  "summary": "일본 문화를 매체로 조사·설명하고 의사소통에 활용",
   "strands": [
    "일본어-문화",
    "문화"
@@ -12112,6 +14210,10 @@
   "domain": "FL",
   "name": "듣기",
   "index": 1,
+  "tracks": [
+   "FL/러시아어"
+  ],
+  "summary": "일상적·친숙한 주제의 대화나 자료를 듣고 정보와 맥락 파악",
   "strands": [
    "러시아어-회화",
    "듣기"
@@ -12137,6 +14239,10 @@
   "domain": "FL",
   "name": "말하기",
   "index": 2,
+  "tracks": [
+   "FL/러시아어"
+  ],
+  "summary": "상황과 맥락에 맞게 대화, 친숙한 주제에 대한 생각·느낌 말하기",
   "strands": [
    "러시아어-회화",
    "말하기"
@@ -12162,6 +14268,10 @@
   "domain": "FL",
   "name": "읽기",
   "index": 3,
+  "tracks": [
+   "FL/러시아어"
+  ],
+  "summary": "간단한 대화문·텍스트를 읽고 정보와 맥락 파악",
   "strands": [
    "읽기"
   ],
@@ -12185,6 +14295,10 @@
   "domain": "FL",
   "name": "쓰기",
   "index": 4,
+  "tracks": [
+   "FL/러시아어"
+  ],
+  "summary": "간단한 대화문·텍스트를 상황과 목적에 맞게 작성",
   "strands": [
    "쓰기"
   ],
@@ -12207,6 +14321,10 @@
   "domain": "FL",
   "name": "문화",
   "index": 5,
+  "tracks": [
+   "FL/러시아어"
+  ],
+  "summary": "러시아 문화를 매체로 조사·설명하고 의사소통에 활용",
   "strands": [
    "러시아어-문화",
    "문화"
@@ -12232,6 +14350,10 @@
   "domain": "FL",
   "name": "듣기",
   "index": 1,
+  "tracks": [
+   "FL/아랍어"
+  ],
+  "summary": "일상적·친숙한 주제의 대화나 자료를 듣고 정보와 맥락 파악",
   "strands": [
    "아랍어-회화",
    "듣기"
@@ -12257,6 +14379,10 @@
   "domain": "FL",
   "name": "말하기",
   "index": 2,
+  "tracks": [
+   "FL/아랍어"
+  ],
+  "summary": "상황과 맥락에 맞게 대화, 친숙한 주제에 대한 생각·느낌 말하기",
   "strands": [
    "아랍어-회화",
    "말하기"
@@ -12282,6 +14408,10 @@
   "domain": "FL",
   "name": "읽기",
   "index": 3,
+  "tracks": [
+   "FL/아랍어"
+  ],
+  "summary": "간단한 대화문·텍스트를 읽고 정보와 맥락 파악",
   "strands": [
    "읽기"
   ],
@@ -12305,6 +14435,10 @@
   "domain": "FL",
   "name": "쓰기",
   "index": 4,
+  "tracks": [
+   "FL/아랍어"
+  ],
+  "summary": "간단한 대화문·텍스트를 상황과 목적에 맞게 작성",
   "strands": [
    "쓰기"
   ],
@@ -12328,6 +14462,10 @@
   "domain": "FL",
   "name": "문화",
   "index": 5,
+  "tracks": [
+   "FL/아랍어"
+  ],
+  "summary": "아랍 문화를 매체로 조사·설명하고 의사소통에 활용",
   "strands": [
    "아랍어-문화",
    "문화"
@@ -12353,6 +14491,10 @@
   "domain": "FL",
   "name": "듣기",
   "index": 1,
+  "tracks": [
+   "FL/베트남어"
+  ],
+  "summary": "일상적·친숙한 주제의 대화나 자료를 듣고 정보와 맥락 파악",
   "strands": [
    "베트남어-회화",
    "듣기"
@@ -12378,6 +14520,10 @@
   "domain": "FL",
   "name": "말하기",
   "index": 2,
+  "tracks": [
+   "FL/베트남어"
+  ],
+  "summary": "상황과 맥락에 맞게 대화, 친숙한 주제에 대한 생각·느낌 말하기",
   "strands": [
    "베트남어-회화",
    "말하기"
@@ -12404,6 +14550,10 @@
   "domain": "FL",
   "name": "읽기",
   "index": 3,
+  "tracks": [
+   "FL/베트남어"
+  ],
+  "summary": "간단한 대화문·텍스트를 읽고 정보와 맥락 파악",
   "strands": [
    "읽기"
   ],
@@ -12426,6 +14576,10 @@
   "domain": "FL",
   "name": "쓰기",
   "index": 4,
+  "tracks": [
+   "FL/베트남어"
+  ],
+  "summary": "간단한 대화문·텍스트를 상황과 목적에 맞게 작성",
   "strands": [
    "쓰기"
   ],
@@ -12449,6 +14603,10 @@
   "domain": "FL",
   "name": "문화",
   "index": 5,
+  "tracks": [
+   "FL/베트남어"
+  ],
+  "summary": "베트남 문화를 매체로 조사·설명하고 의사소통에 활용",
   "strands": [
    "베트남어-문화",
    "문화"
@@ -12475,6 +14633,10 @@
   "domain": "FL",
   "name": "한자와 어휘",
   "index": 1,
+  "tracks": [
+   "FL/한문"
+  ],
+  "summary": "중학교 내용에 더해 실사와 허사, 성어의 뜻과 유래",
   "strands": [
    "한자와 어휘"
   ],
@@ -12503,6 +14665,10 @@
   "domain": "FL",
   "name": "문장",
   "index": 2,
+  "tracks": [
+   "FL/한문"
+  ],
+  "summary": "문장의 구조와 유형, 풀이와 주제 설명, 한시 감상, 전통문화 계승",
   "strands": [
    "문장"
   ],
@@ -12529,6 +14695,10 @@
   "domain": "FL",
   "name": "독일어 회화",
   "index": 1,
+  "tracks": [
+   "FL/독일어"
+  ],
+  "summary": "강세와 억양을 살려 말하기, 상황 묘사, 감정·의사 표현, 논리적으로 말하기, 대화 이어 가기",
   "strands": [
    "독일어-회화"
   ],
@@ -12557,6 +14727,10 @@
   "domain": "FL",
   "name": "듣기",
   "index": 1,
+  "tracks": [
+   "FL/독일어"
+  ],
+  "summary": "다양한 주제의 대화·자료를 듣고 내용과 의도 추론",
   "strands": [
    "듣기"
   ],
@@ -12578,6 +14752,10 @@
   "domain": "FL",
   "name": "말하기",
   "index": 2,
+  "tracks": [
+   "FL/독일어"
+  ],
+  "summary": "강세와 억양을 살려 자연스럽게, 다양한 주제로 대화",
   "strands": [
    "말하기"
   ],
@@ -12599,6 +14777,10 @@
   "domain": "FL",
   "name": "읽기",
   "index": 3,
+  "tracks": [
+   "FL/독일어"
+  ],
+  "summary": "다양한 텍스트를 읽고 내용과 의도 추론, 정보와 맥락 파악",
   "strands": [
    "읽기"
   ],
@@ -12619,6 +14801,10 @@
   "domain": "FL",
   "name": "쓰기",
   "index": 4,
+  "tracks": [
+   "FL/독일어"
+  ],
+  "summary": "다양한 유형의 텍스트를 상황과 목적에 맞게 작성",
   "strands": [
    "쓰기"
   ],
@@ -12639,6 +14825,10 @@
   "domain": "FL",
   "name": "문화",
   "index": 5,
+  "tracks": [
+   "FL/독일어"
+  ],
+  "summary": "독일어권 문화의 심화 내용, 관심 분야와 연계해 조사·설명",
   "strands": [
    "문화"
   ],
@@ -12660,6 +14850,10 @@
   "domain": "FL",
   "name": "프랑스어 회화",
   "index": 1,
+  "tracks": [
+   "FL/프랑스어"
+  ],
+  "summary": "강세와 억양을 살려 말하기, 상황 묘사, 감정·의사 표현, 논리적으로 말하기, 대화 이어 가기",
   "strands": [
    "프랑스어-회화"
   ],
@@ -12689,6 +14883,10 @@
   "domain": "FL",
   "name": "듣기",
   "index": 1,
+  "tracks": [
+   "FL/프랑스어"
+  ],
+  "summary": "다양한 주제의 대화·자료를 듣고 내용과 의도 추론",
   "strands": [
    "듣기"
   ],
@@ -12710,6 +14908,10 @@
   "domain": "FL",
   "name": "말하기",
   "index": 2,
+  "tracks": [
+   "FL/프랑스어"
+  ],
+  "summary": "강세와 억양을 살려 자연스럽게, 다양한 주제로 대화",
   "strands": [
    "말하기"
   ],
@@ -12731,6 +14933,10 @@
   "domain": "FL",
   "name": "읽기",
   "index": 3,
+  "tracks": [
+   "FL/프랑스어"
+  ],
+  "summary": "다양한 텍스트를 읽고 내용과 의도 추론, 정보와 맥락 파악",
   "strands": [
    "읽기"
   ],
@@ -12751,6 +14957,10 @@
   "domain": "FL",
   "name": "쓰기",
   "index": 4,
+  "tracks": [
+   "FL/프랑스어"
+  ],
+  "summary": "다양한 유형의 텍스트를 상황과 목적에 맞게 작성",
   "strands": [
    "쓰기"
   ],
@@ -12772,6 +14982,10 @@
   "domain": "FL",
   "name": "문화",
   "index": 5,
+  "tracks": [
+   "FL/프랑스어"
+  ],
+  "summary": "프랑스어권 문화의 심화 내용, 관심 분야와 연계해 조사·설명",
   "strands": [
    "문화"
   ],
@@ -12794,6 +15008,10 @@
   "domain": "FL",
   "name": "스페인어 회화",
   "index": 1,
+  "tracks": [
+   "FL/스페인어"
+  ],
+  "summary": "강세와 억양을 살려 말하기, 상황 묘사, 감정·의사 표현, 논리적으로 말하기, 대화 이어 가기",
   "strands": [
    "스페인어-회화"
   ],
@@ -12822,6 +15040,10 @@
   "domain": "FL",
   "name": "듣기",
   "index": 1,
+  "tracks": [
+   "FL/스페인어"
+  ],
+  "summary": "다양한 주제의 대화·자료를 듣고 내용과 의도 추론",
   "strands": [
    "듣기"
   ],
@@ -12843,6 +15065,10 @@
   "domain": "FL",
   "name": "말하기",
   "index": 2,
+  "tracks": [
+   "FL/스페인어"
+  ],
+  "summary": "강세와 억양을 살려 자연스럽게, 다양한 주제로 대화",
   "strands": [
    "말하기"
   ],
@@ -12865,6 +15091,10 @@
   "domain": "FL",
   "name": "읽기",
   "index": 3,
+  "tracks": [
+   "FL/스페인어"
+  ],
+  "summary": "다양한 텍스트를 읽고 내용과 의도 추론, 정보와 맥락 파악",
   "strands": [
    "읽기"
   ],
@@ -12885,6 +15115,10 @@
   "domain": "FL",
   "name": "쓰기",
   "index": 4,
+  "tracks": [
+   "FL/스페인어"
+  ],
+  "summary": "다양한 유형의 텍스트를 상황과 목적에 맞게 작성",
   "strands": [
    "쓰기"
   ],
@@ -12906,6 +15140,10 @@
   "domain": "FL",
   "name": "문화",
   "index": 5,
+  "tracks": [
+   "FL/스페인어"
+  ],
+  "summary": "스페인어권 문화의 심화 내용, 관심 분야와 연계해 조사·설명",
   "strands": [
    "문화"
   ],
@@ -12928,6 +15166,10 @@
   "domain": "FL",
   "name": "중국어 회화",
   "index": 1,
+  "tracks": [
+   "FL/중국어"
+  ],
+  "summary": "강세와 억양을 살려 말하기, 상황 묘사, 감정·의사 표현, 논리적으로 말하기, 대화 이어 가기",
   "strands": [
    "중국어-회화"
   ],
@@ -12957,6 +15199,10 @@
   "domain": "FL",
   "name": "듣기",
   "index": 1,
+  "tracks": [
+   "FL/중국어"
+  ],
+  "summary": "다양한 주제의 대화·자료를 듣고 내용과 의도 추론",
   "strands": [
    "듣기"
   ],
@@ -12977,6 +15223,10 @@
   "domain": "FL",
   "name": "말하기",
   "index": 2,
+  "tracks": [
+   "FL/중국어"
+  ],
+  "summary": "강세와 억양을 살려 자연스럽게, 다양한 주제로 대화",
   "strands": [
    "말하기"
   ],
@@ -12998,6 +15248,10 @@
   "domain": "FL",
   "name": "읽기",
   "index": 3,
+  "tracks": [
+   "FL/중국어"
+  ],
+  "summary": "다양한 텍스트를 읽고 내용과 의도 추론, 정보와 맥락 파악",
   "strands": [
    "읽기"
   ],
@@ -13019,6 +15273,10 @@
   "domain": "FL",
   "name": "쓰기",
   "index": 4,
+  "tracks": [
+   "FL/중국어"
+  ],
+  "summary": "다양한 유형의 텍스트를 상황과 목적에 맞게 작성",
   "strands": [
    "쓰기"
   ],
@@ -13041,6 +15299,10 @@
   "domain": "FL",
   "name": "문화",
   "index": 5,
+  "tracks": [
+   "FL/중국어"
+  ],
+  "summary": "중국 문화의 심화 내용, 관심 분야와 연계해 조사·설명",
   "strands": [
    "문화"
   ],
@@ -13064,6 +15326,10 @@
   "domain": "FL",
   "name": "일본어 회화",
   "index": 1,
+  "tracks": [
+   "FL/일본어"
+  ],
+  "summary": "강세와 억양을 살려 말하기, 상황 묘사, 감정·의사 표현, 논리적으로 말하기, 대화 이어 가기",
   "strands": [
    "일본어-회화"
   ],
@@ -13093,6 +15359,10 @@
   "domain": "FL",
   "name": "듣기",
   "index": 1,
+  "tracks": [
+   "FL/일본어"
+  ],
+  "summary": "다양한 주제의 대화·자료를 듣고 내용과 의도 추론",
   "strands": [
    "듣기"
   ],
@@ -13114,6 +15384,10 @@
   "domain": "FL",
   "name": "말하기",
   "index": 2,
+  "tracks": [
+   "FL/일본어"
+  ],
+  "summary": "강세와 억양을 살려 자연스럽게, 다양한 주제로 대화",
   "strands": [
    "말하기"
   ],
@@ -13136,6 +15410,10 @@
   "domain": "FL",
   "name": "읽기",
   "index": 3,
+  "tracks": [
+   "FL/일본어"
+  ],
+  "summary": "다양한 텍스트를 읽고 내용과 의도 추론, 정보와 맥락 파악",
   "strands": [
    "읽기"
   ],
@@ -13157,6 +15435,10 @@
   "domain": "FL",
   "name": "쓰기",
   "index": 4,
+  "tracks": [
+   "FL/일본어"
+  ],
+  "summary": "다양한 유형의 텍스트를 상황과 목적에 맞게 작성",
   "strands": [
    "쓰기"
   ],
@@ -13178,6 +15460,10 @@
   "domain": "FL",
   "name": "문화",
   "index": 5,
+  "tracks": [
+   "FL/일본어"
+  ],
+  "summary": "일본 문화의 심화 내용, 관심 분야와 연계해 조사·설명",
   "strands": [
    "문화"
   ],
@@ -13200,6 +15486,10 @@
   "domain": "FL",
   "name": "러시아어 회화",
   "index": 1,
+  "tracks": [
+   "FL/러시아어"
+  ],
+  "summary": "강세와 억양을 살려 말하기, 상황 묘사, 감정·의사 표현, 논리적으로 말하기, 대화 이어 가기",
   "strands": [
    "러시아어-회화"
   ],
@@ -13228,6 +15518,10 @@
   "domain": "FL",
   "name": "듣기",
   "index": 1,
+  "tracks": [
+   "FL/러시아어"
+  ],
+  "summary": "다양한 주제의 대화·자료를 듣고 내용과 의도 추론",
   "strands": [
    "듣기"
   ],
@@ -13249,6 +15543,10 @@
   "domain": "FL",
   "name": "말하기",
   "index": 2,
+  "tracks": [
+   "FL/러시아어"
+  ],
+  "summary": "강세와 억양을 살려 자연스럽게, 다양한 주제로 대화",
   "strands": [
    "말하기"
   ],
@@ -13270,6 +15568,10 @@
   "domain": "FL",
   "name": "읽기",
   "index": 3,
+  "tracks": [
+   "FL/러시아어"
+  ],
+  "summary": "다양한 텍스트를 읽고 내용과 의도 추론, 정보와 맥락 파악",
   "strands": [
    "읽기"
   ],
@@ -13291,6 +15593,10 @@
   "domain": "FL",
   "name": "쓰기",
   "index": 4,
+  "tracks": [
+   "FL/러시아어"
+  ],
+  "summary": "다양한 유형의 텍스트를 상황과 목적에 맞게 작성",
   "strands": [
    "쓰기"
   ],
@@ -13311,6 +15617,10 @@
   "domain": "FL",
   "name": "문화",
   "index": 5,
+  "tracks": [
+   "FL/러시아어"
+  ],
+  "summary": "러시아 문화의 심화 내용, 관심 분야와 연계해 조사·설명",
   "strands": [
    "문화"
   ],
@@ -13332,6 +15642,10 @@
   "domain": "FL",
   "name": "아랍어 회화",
   "index": 1,
+  "tracks": [
+   "FL/아랍어"
+  ],
+  "summary": "강세와 억양을 살려 말하기, 상황 묘사, 감정·의사 표현, 논리적으로 말하기, 대화 이어 가기",
   "strands": [
    "아랍어-회화"
   ],
@@ -13363,6 +15677,10 @@
   "domain": "FL",
   "name": "듣기",
   "index": 1,
+  "tracks": [
+   "FL/아랍어"
+  ],
+  "summary": "다양한 주제의 대화·자료를 듣고 내용과 의도 추론",
   "strands": [
    "듣기"
   ],
@@ -13385,6 +15703,10 @@
   "domain": "FL",
   "name": "말하기",
   "index": 2,
+  "tracks": [
+   "FL/아랍어"
+  ],
+  "summary": "강세와 억양을 살려 자연스럽게, 다양한 주제로 대화",
   "strands": [
    "말하기"
   ],
@@ -13407,6 +15729,10 @@
   "domain": "FL",
   "name": "읽기",
   "index": 3,
+  "tracks": [
+   "FL/아랍어"
+  ],
+  "summary": "다양한 텍스트를 읽고 내용과 의도 추론, 정보와 맥락 파악",
   "strands": [
    "읽기"
   ],
@@ -13429,6 +15755,10 @@
   "domain": "FL",
   "name": "쓰기",
   "index": 4,
+  "tracks": [
+   "FL/아랍어"
+  ],
+  "summary": "다양한 유형의 텍스트를 상황과 목적에 맞게 작성",
   "strands": [
    "쓰기"
   ],
@@ -13451,6 +15781,10 @@
   "domain": "FL",
   "name": "문화",
   "index": 5,
+  "tracks": [
+   "FL/아랍어"
+  ],
+  "summary": "아랍 문화의 심화 내용, 관심 분야와 연계해 조사·설명",
   "strands": [
    "문화"
   ],
@@ -13473,6 +15807,10 @@
   "domain": "FL",
   "name": "베트남어 회화",
   "index": 1,
+  "tracks": [
+   "FL/베트남어"
+  ],
+  "summary": "강세와 억양을 살려 말하기, 상황 묘사, 감정·의사 표현, 논리적으로 말하기, 대화 이어 가기",
   "strands": [
    "베트남어-회화"
   ],
@@ -13501,6 +15839,10 @@
   "domain": "FL",
   "name": "듣기",
   "index": 1,
+  "tracks": [
+   "FL/베트남어"
+  ],
+  "summary": "다양한 주제의 대화·자료를 듣고 내용과 의도 추론",
   "strands": [
    "듣기"
   ],
@@ -13522,6 +15864,10 @@
   "domain": "FL",
   "name": "말하기",
   "index": 2,
+  "tracks": [
+   "FL/베트남어"
+  ],
+  "summary": "강세와 억양을 살려 자연스럽게, 다양한 주제로 대화",
   "strands": [
    "말하기"
   ],
@@ -13543,6 +15889,10 @@
   "domain": "FL",
   "name": "읽기",
   "index": 3,
+  "tracks": [
+   "FL/베트남어"
+  ],
+  "summary": "다양한 텍스트를 읽고 내용과 의도 추론, 정보와 맥락 파악",
   "strands": [
    "읽기"
   ],
@@ -13564,6 +15914,10 @@
   "domain": "FL",
   "name": "쓰기",
   "index": 4,
+  "tracks": [
+   "FL/베트남어"
+  ],
+  "summary": "다양한 유형의 텍스트를 상황과 목적에 맞게 작성",
   "strands": [
    "쓰기"
   ],
@@ -13584,6 +15938,10 @@
   "domain": "FL",
   "name": "문화",
   "index": 5,
+  "tracks": [
+   "FL/베트남어"
+  ],
+  "summary": "베트남 문화의 심화 내용, 관심 분야와 연계해 조사·설명",
   "strands": [
    "문화"
   ],
@@ -13606,6 +15964,10 @@
   "domain": "FL",
   "name": "한문 고전 읽기",
   "index": 1,
+  "tracks": [
+   "FL/한문"
+  ],
+  "summary": "허사와 문장 구조에 유의한 풀이, 글의 배경과 주제, 심미적 감상, 진로 탐색과 성찰",
   "strands": [],
   "prerequisites": [
    "한문@고::한자와 어휘",
@@ -13631,6 +15993,10 @@
   "domain": "FL",
   "name": "독일어권 문화",
   "index": 1,
+  "tracks": [
+   "FL/독일어"
+  ],
+  "summary": "독일어권 문화의 다양한 내용, 매체로 조사·분석, 관심 분야와 연계, 우리 문화와 비교",
   "strands": [
    "독일어-문화"
   ],
@@ -13655,6 +16021,10 @@
   "domain": "FL",
   "name": "프랑스어권 문화",
   "index": 1,
+  "tracks": [
+   "FL/프랑스어"
+  ],
+  "summary": "프랑스어권 문화의 다양한 내용, 매체로 조사·분석, 관심 분야와 연계, 우리 문화와 비교",
   "strands": [
    "프랑스어-문화"
   ],
@@ -13679,6 +16049,10 @@
   "domain": "FL",
   "name": "스페인어권 문화",
   "index": 1,
+  "tracks": [
+   "FL/스페인어"
+  ],
+  "summary": "스페인어권 문화의 다양한 내용, 매체로 조사·분석, 관심 분야와 연계, 우리 문화와 비교",
   "strands": [
    "스페인어-문화"
   ],
@@ -13703,6 +16077,10 @@
   "domain": "FL",
   "name": "중국 문화",
   "index": 1,
+  "tracks": [
+   "FL/중국어"
+  ],
+  "summary": "중국 문화의 다양한 내용, 매체로 조사·분석, 관심 분야와 연계, 우리 문화와 비교",
   "strands": [
    "중국어-문화"
   ],
@@ -13727,6 +16105,10 @@
   "domain": "FL",
   "name": "일본 문화",
   "index": 1,
+  "tracks": [
+   "FL/일본어"
+  ],
+  "summary": "일본 문화의 다양한 내용, 매체로 조사·분석, 관심 분야와 연계, 우리 문화와 비교",
   "strands": [
    "일본어-문화"
   ],
@@ -13752,6 +16134,10 @@
   "domain": "FL",
   "name": "러시아 문화",
   "index": 1,
+  "tracks": [
+   "FL/러시아어"
+  ],
+  "summary": "러시아 문화의 다양한 내용, 매체로 조사·분석, 관심 분야와 연계, 우리 문화와 비교",
   "strands": [
    "러시아어-문화"
   ],
@@ -13776,6 +16162,10 @@
   "domain": "FL",
   "name": "아랍 문화",
   "index": 1,
+  "tracks": [
+   "FL/아랍어"
+  ],
+  "summary": "아랍 문화의 다양한 내용, 매체로 조사·분석, 관심 분야와 연계, 우리 문화와 비교",
   "strands": [
    "아랍어-문화"
   ],
@@ -13801,6 +16191,10 @@
   "domain": "FL",
   "name": "베트남 문화",
   "index": 1,
+  "tracks": [
+   "FL/베트남어"
+  ],
+  "summary": "베트남 문화의 다양한 내용, 매체로 조사·분석, 관심 분야와 연계, 우리 문화와 비교",
   "strands": [
    "베트남어-문화"
   ],
@@ -13825,6 +16219,10 @@
   "domain": "FL",
   "name": "언어생활과 한자",
   "index": 1,
+  "tracks": [
+   "FL/한문"
+  ],
+  "summary": "한자 어휘의 음과 뜻·어원, 성어, 어휘 관계와 문해, 교과 학습 어휘, 한자 문화권 비교",
   "strands": [],
   "prerequisites": [
    "한문@고::한자와 어휘",
@@ -13851,6 +16249,10 @@
   "domain": "ETC",
   "name": "인간 발달과 주도적 삶",
   "index": 1,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "아동기 발달, 자기 관리, 가정생활, 균형 잡힌 식사, 옷 입기, 진로 발달",
   "strands": [
    "인간 발달과 주도적 삶"
   ],
@@ -13875,6 +16277,10 @@
   "domain": "ETC",
   "name": "생활환경과 지속가능한 선택",
   "index": 2,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "시간·용돈 관리, 재활용, 식재료와 간단한 조리, 밥상차림, 생활용품 만들기, 정리정돈",
   "strands": [
    "생활환경과 지속가능한 선택"
   ],
@@ -13903,6 +16309,10 @@
   "domain": "ETC",
   "name": "기술적 문제해결과 혁신",
   "index": 3,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "발명과 기술적 문제 해결, 특허와 지식재산권, 수송 수단",
   "strands": [
    "기술적 문제해결과 혁신"
   ],
@@ -13925,6 +16335,10 @@
   "domain": "ETC",
   "name": "지속가능한 기술과 융합",
   "index": 4,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "건설 구조물, 디지털 기기와 콘텐츠, 로봇과 코딩, 동식물 기르기, 친환경 농업",
   "strands": [
    "지속가능한 기술과 융합"
   ],
@@ -13953,6 +16367,10 @@
   "domain": "ETC",
   "name": "디지털 사회와 인공지능",
   "index": 5,
+  "tracks": [
+   "ETC/정보"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -13971,6 +16389,10 @@
   "domain": "ETC",
   "name": "인간 발달과 주도적 삶",
   "index": 1,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "청소년기 발달과 자아 정체성, 영양·옷차림, 스트레스·중독 예방, 진로 설계, 성 가치관, 가족과 관계",
   "strands": [
    "인간 발달과 주도적 삶"
   ],
@@ -14000,6 +16422,10 @@
   "domain": "ETC",
   "name": "생활환경과 지속가능한 선택",
   "index": 2,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "의식주 자원관리, 식사 계획과 조리, 의복 관리, 주거 공간, 합리적 소비와 소비자 권리",
   "strands": [
    "생활환경과 지속가능한 선택"
   ],
@@ -14031,6 +16457,10 @@
   "domain": "ETC",
   "name": "기술적 문제해결과 혁신",
   "index": 3,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "기술의 발달과 사회, 적정 기술, 문제 해결 과정과 도면, 발명·지식재산권, 재료와 제품 제작, 에너지, 수송과 물류",
   "strands": [
    "기술적 문제해결과 혁신"
   ],
@@ -14061,6 +16491,10 @@
   "domain": "ETC",
   "name": "지속가능한 기술과 융합",
   "index": 4,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "건설 기술, 전기·전자 부품, 정보통신·인공지능 기술, 기계와 동력 전달, 로봇 제어, 생명기술, 융합 기술",
   "strands": [
    "지속가능한 기술과 융합"
   ],
@@ -14091,6 +16525,10 @@
   "domain": "ETC",
   "name": "컴퓨팅 시스템",
   "index": 1,
+  "tracks": [
+   "ETC/정보"
+  ],
+  "summary": "컴퓨팅 시스템의 구성과 운영 체제, 피지컬 컴퓨팅",
   "strands": [
    "컴퓨팅 시스템"
   ],
@@ -14111,6 +16549,10 @@
   "domain": "ETC",
   "name": "데이터",
   "index": 2,
+  "tracks": [
+   "ETC/정보"
+  ],
+  "summary": "데이터의 디지털 변환, 수집과 관리, 표·다이어그램으로 구조화, 데이터 해석",
   "strands": [
    "데이터"
   ],
@@ -14133,6 +16575,10 @@
   "domain": "ETC",
   "name": "알고리즘과 프로그래밍",
   "index": 3,
+  "tracks": [
+   "ETC/정보"
+  ],
+  "summary": "문제 구조화, 추상화와 알고리즘 설계, 리스트·논리 연산·중첩 제어 구조·함수 프로그래밍",
   "strands": [
    "알고리즘과 프로그래밍"
   ],
@@ -14159,6 +16605,10 @@
   "domain": "ETC",
   "name": "인공지능",
   "index": 4,
+  "tracks": [
+   "ETC/정보"
+  ],
+  "summary": "인공지능의 개념과 특성, 학습 데이터, 인공지능 시스템 구성, 데이터 윤리",
   "strands": [
    "인공지능"
   ],
@@ -14181,6 +16631,10 @@
   "domain": "ETC",
   "name": "디지털 문화",
   "index": 5,
+  "tracks": [
+   "ETC/정보"
+  ],
+  "summary": "디지털 사회와 직업 변화, 디지털 공간의 규칙, 개인 정보와 저작권",
   "strands": [
    "디지털 문화"
   ],
@@ -14201,6 +16655,10 @@
   "domain": "ETC",
   "name": "생활문화와 디지털 환경",
   "index": 1,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14219,6 +16677,10 @@
   "domain": "ETC",
   "name": "소비자와 생활복지",
   "index": 2,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14237,6 +16699,10 @@
   "domain": "ETC",
   "name": "인간과 성장하는 관계",
   "index": 3,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14255,6 +16721,10 @@
   "domain": "ETC",
   "name": "공학의 기초",
   "index": 4,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14273,6 +16743,10 @@
   "domain": "ETC",
   "name": "미래를 여는 공학 혁신",
   "index": 5,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14291,6 +16765,10 @@
   "domain": "ETC",
   "name": "지속가능한 융합 공학",
   "index": 6,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14309,6 +16787,10 @@
   "domain": "ETC",
   "name": "로봇의 이해",
   "index": 1,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14326,6 +16808,10 @@
   "domain": "ETC",
   "name": "공학세계의 탐색과 로봇의 활용",
   "index": 2,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14346,6 +16832,10 @@
   "domain": "ETC",
   "name": "로봇공학 프로젝트",
   "index": 3,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14365,6 +16855,10 @@
   "domain": "ETC",
   "name": "인간행동과 생활과학",
   "index": 1,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14383,6 +16877,10 @@
   "domain": "ETC",
   "name": "생활환경과 생활과학",
   "index": 2,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14403,6 +16901,10 @@
   "domain": "ETC",
   "name": "생활과학과 진로",
   "index": 3,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14418,6 +16920,10 @@
   "domain": "ETC",
   "name": "창의 공학 설계의 이해",
   "index": 1,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14437,6 +16943,10 @@
   "domain": "ETC",
   "name": "창의 공학 설계 프로젝트",
   "index": 2,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14461,6 +16971,10 @@
   "domain": "ETC",
   "name": "지식재산의 이해",
   "index": 1,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14480,6 +16994,10 @@
   "domain": "ETC",
   "name": "지식재산권의 보호와 활용",
   "index": 2,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14499,6 +17017,10 @@
   "domain": "ETC",
   "name": "지식재산권 창출 프로젝트",
   "index": 3,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14517,6 +17039,10 @@
   "domain": "ETC",
   "name": "부모됨의 준비",
   "index": 1,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14536,6 +17062,10 @@
   "domain": "ETC",
   "name": "아동발달과 돌봄",
   "index": 2,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14558,6 +17088,10 @@
   "domain": "ETC",
   "name": "사회·정서적 자립",
   "index": 1,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14576,6 +17110,10 @@
   "domain": "ETC",
   "name": "경제적 자립",
   "index": 2,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14593,6 +17131,10 @@
   "domain": "ETC",
   "name": "일상생활 자립",
   "index": 3,
+  "tracks": [
+   "ETC/실과·기술·가정"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14611,6 +17153,10 @@
   "domain": "ETC",
   "name": "컴퓨팅 시스템",
   "index": 1,
+  "tracks": [
+   "ETC/정보"
+  ],
+  "summary": "유무선 네트워크, 사물인터넷의 구성과 설계",
   "strands": [
    "컴퓨팅 시스템"
   ],
@@ -14631,6 +17177,10 @@
   "domain": "ETC",
   "name": "데이터",
   "index": 2,
+  "tracks": [
+   "ETC/정보"
+  ],
+  "summary": "데이터 압축, 암호화, 빅데이터 수집·분석·시각화",
   "strands": [
    "데이터"
   ],
@@ -14652,6 +17202,10 @@
   "domain": "ETC",
   "name": "알고리즘과 프로그래밍",
   "index": 3,
+  "tracks": [
+   "ETC/정보"
+  ],
+  "summary": "문제 분해와 모델링, 정렬·탐색 알고리즘 효율 비교, 자료형·파일 입출력·다차원 데이터·클래스",
   "strands": [
    "알고리즘과 프로그래밍"
   ],
@@ -14679,6 +17233,10 @@
   "domain": "ETC",
   "name": "인공지능",
   "index": 4,
+  "tracks": [
+   "ETC/정보"
+  ],
+  "summary": "지능 에이전트, 지도학습과 비지도학습, 기계학습으로 해결할 수 있는 문제",
   "strands": [
    "인공지능"
   ],
@@ -14699,6 +17257,10 @@
   "domain": "ETC",
   "name": "디지털 문화",
   "index": 5,
+  "tracks": [
+   "ETC/정보"
+  ],
+  "summary": "디지털 기술의 사회적 영향과 진로, 정보 보호, 정보보안",
   "strands": [
    "디지털 문화"
   ],
@@ -14719,6 +17281,10 @@
   "domain": "ETC",
   "name": "인공지능의 이해",
   "index": 1,
+  "tracks": [
+   "ETC/정보"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14737,6 +17303,10 @@
   "domain": "ETC",
   "name": "인공지능과 학습",
   "index": 2,
+  "tracks": [
+   "ETC/정보"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14756,6 +17326,10 @@
   "domain": "ETC",
   "name": "인공지능의 사회적 영향",
   "index": 3,
+  "tracks": [
+   "ETC/정보"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14773,6 +17347,10 @@
   "domain": "ETC",
   "name": "인공지능 프로젝트",
   "index": 4,
+  "tracks": [
+   "ETC/정보"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14790,6 +17368,10 @@
   "domain": "ETC",
   "name": "데이터 과학의 이해",
   "index": 1,
+  "tracks": [
+   "ETC/정보"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14807,6 +17389,10 @@
   "domain": "ETC",
   "name": "데이터 준비와 분석",
   "index": 2,
+  "tracks": [
+   "ETC/정보"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14824,6 +17410,10 @@
   "domain": "ETC",
   "name": "데이터 모델링과 평가",
   "index": 3,
+  "tracks": [
+   "ETC/정보"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14843,6 +17433,10 @@
   "domain": "ETC",
   "name": "데이터 과학 프로젝트",
   "index": 4,
+  "tracks": [
+   "ETC/정보"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14861,6 +17455,10 @@
   "domain": "ETC",
   "name": "세상을 변화시키는 소프트웨어",
   "index": 1,
+  "tracks": [
+   "ETC/정보"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14877,6 +17475,10 @@
   "domain": "ETC",
   "name": "창작을 지원하는 소프트웨어",
   "index": 2,
+  "tracks": [
+   "ETC/정보"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14894,6 +17496,10 @@
   "domain": "ETC",
   "name": "현상을 분석하는 소프트웨어",
   "index": 3,
+  "tracks": [
+   "ETC/정보"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14911,6 +17517,10 @@
   "domain": "ETC",
   "name": "모의 실험하는 소프트웨어",
   "index": 4,
+  "tracks": [
+   "ETC/정보"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14928,6 +17538,10 @@
   "domain": "ETC",
   "name": "가치를 창출하는 소프트웨어",
   "index": 5,
+  "tracks": [
+   "ETC/정보"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -14945,6 +17559,10 @@
   "domain": "ETC",
   "name": "운동",
   "index": 1,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "운동과 체력·건강의 관계, 기본 체력운동, 건강한 생활 습관",
   "strands": [
    "운동"
   ],
@@ -14968,6 +17586,10 @@
   "domain": "ETC",
   "name": "스포츠",
   "index": 2,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "스포츠의 의미와 유형, 기본 움직임 기술, 기술형·전략형·생태형 스포츠의 기본 움직임",
   "strands": [
    "스포츠"
   ],
@@ -14995,6 +17617,10 @@
   "domain": "ETC",
   "name": "표현",
   "index": 3,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "기본 움직임으로 사물·자연 모방, 느낌 표현, 리듬과 도구를 활용한 표현",
   "strands": [
    "표현"
   ],
@@ -15019,6 +17645,10 @@
   "domain": "ETC",
   "name": "운동",
   "index": 1,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "건강 체력과 운동 체력 측정·운동, 성장 발달과 운동, 생활 속 위험 상황",
   "strands": [
    "운동"
   ],
@@ -15044,6 +17674,10 @@
   "domain": "ETC",
   "name": "스포츠",
   "index": 2,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "기술형·전략형·생태형 스포츠의 기본 기능과 기본 전략, 게임 활동",
   "strands": [
    "스포츠"
   ],
@@ -15075,6 +17709,10 @@
   "domain": "ETC",
   "name": "표현",
   "index": 3,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "스포츠 표현·전통 표현·현대 표현의 기본 동작",
   "strands": [
    "표현"
   ],
@@ -15102,6 +17740,10 @@
   "domain": "ETC",
   "name": "운동",
   "index": 1,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "체력 증진과 체력 관리, 운동 처방, 신체·정신·사회적 건강 활동",
   "strands": [
    "운동"
   ],
@@ -15133,6 +17775,10 @@
   "domain": "ETC",
   "name": "스포츠",
   "index": 2,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "동작형·기록형·투기형·영역형·필드형·네트형·환경형 스포츠의 역사, 수행 원리, 경기 방법",
   "strands": [
    "스포츠"
   ],
@@ -15177,6 +17823,10 @@
   "domain": "ETC",
   "name": "표현",
   "index": 3,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "스포츠·전통·현대 표현의 역사와 원리, 움직임 표현과 창작",
   "strands": [
    "표현"
   ],
@@ -15204,6 +17854,10 @@
   "domain": "ETC",
   "name": "건강 관리",
   "index": 1,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -15220,6 +17874,10 @@
   "domain": "ETC",
   "name": "전략형 스포츠",
   "index": 2,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -15236,6 +17894,10 @@
   "domain": "ETC",
   "name": "생태형 스포츠",
   "index": 3,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -15252,6 +17914,10 @@
   "domain": "ETC",
   "name": "체력 증진",
   "index": 1,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -15268,6 +17934,10 @@
   "domain": "ETC",
   "name": "기술형 스포츠",
   "index": 2,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -15284,6 +17954,10 @@
   "domain": "ETC",
   "name": "표현 활동",
   "index": 3,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -15300,6 +17974,10 @@
   "domain": "ETC",
   "name": "건강 운동",
   "index": 1,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -15317,6 +17995,10 @@
   "domain": "ETC",
   "name": "체력 운동",
   "index": 2,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -15332,6 +18014,10 @@
   "domain": "ETC",
   "name": "스포츠 인문 문화",
   "index": 1,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -15348,6 +18034,10 @@
   "domain": "ETC",
   "name": "스포츠 경기 문화",
   "index": 2,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -15364,6 +18054,10 @@
   "domain": "ETC",
   "name": "스포츠와 사회과학",
   "index": 1,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -15380,6 +18074,10 @@
   "domain": "ETC",
   "name": "스포츠와 자연과학",
   "index": 2,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -15396,6 +18094,10 @@
   "domain": "ETC",
   "name": "영역형 스포츠",
   "index": 1,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -15412,6 +18114,10 @@
   "domain": "ETC",
   "name": "생활·자연환경형 스포츠",
   "index": 2,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -15428,6 +18134,10 @@
   "domain": "ETC",
   "name": "네트형 스포츠",
   "index": 1,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -15444,6 +18154,10 @@
   "domain": "ETC",
   "name": "필드형 스포츠",
   "index": 2,
+  "tracks": [
+   "ETC/체육"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -15460,6 +18174,10 @@
   "domain": "ETC",
   "name": "연주",
   "index": 1,
+  "tracks": [
+   "ETC/음악"
+  ],
+  "summary": "바른 자세와 주법, 기초적인 음악 요소를 살린 노래와 악기 연주",
   "strands": [
    "연주"
   ],
@@ -15481,6 +18199,10 @@
   "domain": "ETC",
   "name": "감상",
   "index": 2,
+  "tracks": [
+   "ETC/음악"
+  ],
+  "summary": "기초적인 음악 요소 듣기, 다양한 종류의 음악 감상, 우리 지역의 음악 문화유산",
   "strands": [
    "감상"
   ],
@@ -15503,6 +18225,10 @@
   "domain": "ETC",
   "name": "창작",
   "index": 3,
+  "tracks": [
+   "ETC/음악"
+  ],
+  "summary": "느낌과 상상의 즉흥 표현, 악곡 일부 바꾸기, 생활 주변의 소리 표현",
   "strands": [
    "창작"
   ],
@@ -15524,6 +18250,10 @@
   "domain": "ETC",
   "name": "연주",
   "index": 1,
+  "tracks": [
+   "ETC/음악"
+  ],
+  "summary": "주법과 표현 기법, 음악 요소를 살린 연주, 소리의 어울림, 간단한 연주 준비",
   "strands": [
    "연주"
   ],
@@ -15547,6 +18277,10 @@
   "domain": "ETC",
   "name": "감상",
   "index": 2,
+  "tracks": [
+   "ETC/음악"
+  ],
+  "summary": "음악의 요소, 다양한 문화권의 음악, 우리나라 음악 문화유산",
   "strands": [
    "감상"
   ],
@@ -15571,6 +18305,10 @@
   "domain": "ETC",
   "name": "창작",
   "index": 3,
+  "tracks": [
+   "ETC/음악"
+  ],
+  "summary": "아이디어를 음악으로, 기초적인 기보, 음악 요소를 활용한 간단한 창작",
   "strands": [
    "창작"
   ],
@@ -15594,6 +18332,10 @@
   "domain": "ETC",
   "name": "연주",
   "index": 1,
+  "tracks": [
+   "ETC/음악"
+  ],
+  "summary": "다양한 주법과 표현 기법, 음악적 특징을 살린 연주, 소리의 상호작용, 생활 속 연주",
   "strands": [
    "연주"
   ],
@@ -15617,6 +18359,10 @@
   "domain": "ETC",
   "name": "감상",
   "index": 2,
+  "tracks": [
+   "ETC/음악"
+  ],
+  "summary": "다양한 시대·문화권의 음악, 유네스코에 등재된 우리 음악",
   "strands": [
    "감상"
   ],
@@ -15641,6 +18387,10 @@
   "domain": "ETC",
   "name": "창작",
   "index": 3,
+  "tracks": [
+   "ETC/음악"
+  ],
+  "summary": "오선보·정간보 기보법, 음악 요소와 특징을 활용한 창작, 다른 영역과 연계",
   "strands": [
    "창작"
   ],
@@ -15664,6 +18414,10 @@
   "domain": "ETC",
   "name": "연주",
   "index": 1,
+  "tracks": [
+   "ETC/음악"
+  ],
+  "summary": "주법과 표현 기법 심화, 상황과 맥락을 고려한 연주",
   "strands": [
    "연주"
   ],
@@ -15685,6 +18439,10 @@
   "domain": "ETC",
   "name": "감상",
   "index": 2,
+  "tracks": [
+   "ETC/음악"
+  ],
+  "summary": "시대·사회·문화권별 음악 감상과 비평, 시대별 국악 비평",
   "strands": [
    "감상"
   ],
@@ -15707,6 +18465,10 @@
   "domain": "ETC",
   "name": "창작",
   "index": 3,
+  "tracks": [
+   "ETC/음악"
+  ],
+  "summary": "다양한 맥락과 연계한 창작, 여러 기보법 활용, 융합 창작",
   "strands": [
    "창작"
   ],
@@ -15728,6 +18490,10 @@
   "domain": "ETC",
   "name": "표현과 창작",
   "index": 1,
+  "tracks": [
+   "ETC/음악"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -15745,6 +18511,10 @@
   "domain": "ETC",
   "name": "실천과 소통",
   "index": 2,
+  "tracks": [
+   "ETC/음악"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -15762,6 +18532,10 @@
   "domain": "ETC",
   "name": "감상과 반응",
   "index": 1,
+  "tracks": [
+   "ETC/음악"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -15779,6 +18553,10 @@
   "domain": "ETC",
   "name": "비평과 활용",
   "index": 2,
+  "tracks": [
+   "ETC/음악"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -15796,6 +18574,10 @@
   "domain": "ETC",
   "name": "미디어 탐구",
   "index": 1,
+  "tracks": [
+   "ETC/음악"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -15813,6 +18595,10 @@
   "domain": "ETC",
   "name": "실용적 연계",
   "index": 2,
+  "tracks": [
+   "ETC/음악"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -15830,6 +18616,10 @@
   "domain": "ETC",
   "name": "미적 체험",
   "index": 1,
+  "tracks": [
+   "ETC/미술"
+  ],
+  "summary": "자연물과 인공물 탐색, 주변 대상 체험, 생활 속 미술",
   "strands": [
    "미적 체험"
   ],
@@ -15851,6 +18641,10 @@
   "domain": "ETC",
   "name": "표현",
   "index": 2,
+  "tracks": [
+   "ETC/미술"
+  ],
+  "summary": "관찰과 상상으로 아이디어 내기, 기본 재료와 용구, 조형 요소",
   "strands": [
    "표현"
   ],
@@ -15873,6 +18667,10 @@
   "domain": "ETC",
   "name": "감상",
   "index": 3,
+  "tracks": [
+   "ETC/미술"
+  ],
+  "summary": "작품을 자세히 보기, 작품의 특징, 미술 문화에 관심",
   "strands": [
    "감상"
   ],
@@ -15894,6 +18692,10 @@
   "domain": "ETC",
   "name": "미적 체험",
   "index": 1,
+  "tracks": [
+   "ETC/미술"
+  ],
+  "summary": "다양한 감각과 매체로 탐색, 주변 환경, 이미지가 나타내는 의미",
   "strands": [
    "미적 체험"
   ],
@@ -15917,6 +18719,10 @@
   "domain": "ETC",
   "name": "표현",
   "index": 2,
+  "tracks": [
+   "ETC/미술"
+  ],
+  "summary": "다양한 발상, 디지털 매체 등 표현 방법, 조형 요소의 어울림, 타 교과 연계",
   "strands": [
    "표현"
   ],
@@ -15941,6 +18747,10 @@
   "domain": "ETC",
   "name": "감상",
   "index": 3,
+  "tracks": [
+   "ETC/미술"
+  ],
+  "summary": "작품이 만들어진 맥락, 내용(소재·주제)과 형식, 공동체의 미술 문화",
   "strands": [
    "감상"
   ],
@@ -15964,6 +18774,10 @@
   "domain": "ETC",
   "name": "미적 체험",
   "index": 1,
+  "tracks": [
+   "ETC/미술"
+  ],
+  "summary": "감각으로 대상과 현상 탐색, 시각 문화의 의미와 역할, 삶과 미술",
   "strands": [
    "미적 체험"
   ],
@@ -15987,6 +18801,10 @@
   "domain": "ETC",
   "name": "표현",
   "index": 2,
+  "tracks": [
+   "ETC/미술"
+  ],
+  "summary": "주제 탐구와 의도 반영, 조형 요소와 원리, 표현 재료와 기법",
   "strands": [
    "표현"
   ],
@@ -16011,6 +18829,10 @@
   "domain": "ETC",
   "name": "감상",
   "index": 3,
+  "tracks": [
+   "ETC/미술"
+  ],
+  "summary": "시대·지역·사회적 맥락, 내용과 형식 분석, 다양한 감상 방법과 관점",
   "strands": [
    "감상"
   ],
@@ -16034,6 +18856,10 @@
   "domain": "ETC",
   "name": "미적 체험",
   "index": 1,
+  "tracks": [
+   "ETC/미술"
+  ],
+  "summary": "자신과 세계의 지각, 시각 문화의 다양성, 이미지를 활용한 소통",
   "strands": [
    "미적 체험"
   ],
@@ -16055,6 +18881,10 @@
   "domain": "ETC",
   "name": "표현",
   "index": 2,
+  "tracks": [
+   "ETC/미술"
+  ],
+  "summary": "주제 심화, 표현 매체와 방법 선택, 표현 과정 성찰",
   "strands": [
    "표현"
   ],
@@ -16076,6 +18906,10 @@
   "domain": "ETC",
   "name": "감상",
   "index": 3,
+  "tracks": [
+   "ETC/미술"
+  ],
+  "summary": "맥락적 감상, 비평 방법, 전시의 목적과 유형",
   "strands": [
    "감상"
   ],
@@ -16097,6 +18931,10 @@
   "domain": "ETC",
   "name": "설계와 창작",
   "index": 1,
+  "tracks": [
+   "ETC/미술"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16114,6 +18952,10 @@
   "domain": "ETC",
   "name": "창작의 확장",
   "index": 2,
+  "tracks": [
+   "ETC/미술"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16131,6 +18973,10 @@
   "domain": "ETC",
   "name": "미술 감상",
   "index": 1,
+  "tracks": [
+   "ETC/미술"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16148,6 +18994,10 @@
   "domain": "ETC",
   "name": "미술 비평",
   "index": 2,
+  "tracks": [
+   "ETC/미술"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16165,6 +19015,10 @@
   "domain": "ETC",
   "name": "매체의 이해",
   "index": 1,
+  "tracks": [
+   "ETC/미술"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16182,6 +19036,10 @@
   "domain": "ETC",
   "name": "매체의 활용",
   "index": 2,
+  "tracks": [
+   "ETC/미술"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16199,6 +19057,10 @@
   "domain": "ETC",
   "name": "진로와 나의 이해",
   "index": 1,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "진로와 직업의 의미, 나의 진로 특성 탐색, 일과 여가",
   "strands": [
    "진로와 나의 이해"
   ],
@@ -16220,6 +19082,10 @@
   "domain": "ETC",
   "name": "직업 세계와 진로 탐색",
   "index": 2,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "직업 세계의 변화, 진로 경로의 다양성, 진로 정보 탐색, 고등학교 유형, 창업가 정신",
   "strands": [
    "직업 세계와 진로 탐색"
   ],
@@ -16243,6 +19109,10 @@
   "domain": "ETC",
   "name": "진로 설계와 실천",
   "index": 3,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "진로의사결정, 진로 목표와 학습 계획, 졸업 후 진로 계획",
   "strands": [
    "진로 설계와 실천"
   ],
@@ -16264,6 +19134,10 @@
   "domain": "ETC",
   "name": "건강증진과 질병예방",
   "index": 1,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "건강의 개념과 영향요인, 건강지표, 수면·식습관·신체활동, 건강생활기술",
   "strands": [
    "건강증진과 질병예방"
   ],
@@ -16286,6 +19160,10 @@
   "domain": "ETC",
   "name": "정서와 정신건강",
   "index": 2,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "약물 오남용·흡연·음주, 행위 중독, 자아 존중감, 감정과 스트레스, 삶과 죽음",
   "strands": [
    "정서와 정신건강"
   ],
@@ -16308,6 +19186,10 @@
   "domain": "ETC",
   "name": "성과 건강",
   "index": 3,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "성의 개념과 성역할, 청소년기 성 발달, 성적자기결정권, 성폭력·성매개감염병, 임신과 피임",
   "strands": [
    "성과 건강"
   ],
@@ -16331,6 +19213,10 @@
   "domain": "ETC",
   "name": "건강안전과 응급처치",
   "index": 4,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "건강안전 위험요인, 급·만성 질병, 감염병과 면역, 응급처치, 응급의료체계",
   "strands": [
    "건강안전과 응급처치"
   ],
@@ -16353,6 +19239,10 @@
   "domain": "ETC",
   "name": "건강자원과 건강문화",
   "index": 5,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "건강권, 디지털 시대의 건강, 기후변화와 건강, 건강 신념, 다양성 존중",
   "strands": [
    "건강자원과 건강문화"
   ],
@@ -16375,6 +19265,10 @@
   "domain": "ETC",
   "name": "환경과 인간",
   "index": 1,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "일상생활과 환경, 환경 갈등, 오감으로 자연 체험, 지역 환경 탐사",
   "strands": [
    "환경과 인간"
   ],
@@ -16396,6 +19290,10 @@
   "domain": "ETC",
   "name": "환경 체계",
   "index": 2,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "물·대기·토양·생물로 이루어진 지구 생태계와 인간 사회의 상호작용",
   "strands": [
    "환경 체계"
   ],
@@ -16416,6 +19314,10 @@
   "domain": "ETC",
   "name": "환경 문제와 쟁점",
   "index": 3,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "생태계 관련 환경 문제, 에너지·자원·쓰레기 쟁점, 데이터 기반 조사, 지역과 지구 환경의 연결",
   "strands": [
    "환경 문제와 쟁점"
   ],
@@ -16437,6 +19339,10 @@
   "domain": "ETC",
   "name": "기후위기와 기후행동",
   "index": 4,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "기후 변화의 역사와 전망, 기후변화의 영향과 불평등, 온실가스, 기후행동 실천",
   "strands": [
    "기후위기와 기후행동"
   ],
@@ -16459,6 +19365,10 @@
   "domain": "ETC",
   "name": "지속가능성과 시민 참여",
   "index": 5,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "주거·교통·먹거리·소비의 지속가능성, 생태시민, 환경 정의",
   "strands": [
    "지속가능성과 시민 참여"
   ],
@@ -16479,6 +19389,10 @@
   "domain": "ETC",
   "name": "진로와 나의 이해",
   "index": 1,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "관심 직업인의 삶, 진로 특성의 통합적 이해, 직업 윤리와 안전한 일터",
   "strands": [
    "진로와 나의 이해"
   ],
@@ -16500,6 +19414,10 @@
   "domain": "ETC",
   "name": "직업 세계와 진로 탐색",
   "index": 2,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "미래 직업 세계, 직업별 요구 역량, 진학·취업 정보, 창업가 정신 적용, 고용 관계의 권리와 책임",
   "strands": [
    "직업 세계와 진로 탐색"
   ],
@@ -16524,6 +19442,10 @@
   "domain": "ETC",
   "name": "진로 설계와 실천",
   "index": 3,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "진로의사결정 재평가, 졸업 후 장단기 진로 계획, 진학·취업을 위한 학업 계획, 자기 관리",
   "strands": [
    "진로 설계와 실천"
   ],
@@ -16545,6 +19467,10 @@
   "domain": "ETC",
   "name": "환경과 인간",
   "index": 1,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "환경의 의미와 역사적 사례, 환경관 비교, 환경 윤리 갈등, 더 나은 지역 환경",
   "strands": [
    "환경과 인간"
   ],
@@ -16566,6 +19492,10 @@
   "domain": "ETC",
   "name": "환경 체계",
   "index": 2,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "지구 생태계와 사회 체계, 물과 대기의 순환 원리, 토양, 생태계의 복잡성",
   "strands": [
    "환경 체계"
   ],
@@ -16587,6 +19517,10 @@
   "domain": "ETC",
   "name": "환경 문제와 쟁점",
   "index": 3,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "물·대기·토양·생물·자원 관련 환경 문제, 정치·경제·법과 환경 쟁점, 심층 사례 탐구",
   "strands": [
    "환경 문제와 쟁점"
   ],
@@ -16609,6 +19543,10 @@
   "domain": "ETC",
   "name": "기후위기와 기후행동",
   "index": 4,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "기후위기인 이유, 영향과 피해, 온실가스 배출의 사회적 측면, 미래 시나리오, 지역 대응",
   "strands": [
    "기후위기와 기후행동"
   ],
@@ -16631,6 +19569,10 @@
   "domain": "ETC",
   "name": "지속가능성과 시민 참여",
   "index": 5,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "지속가능발전목표(SDGs), 지구 공동체의 생태시민, 지속가능한 삶의 양식",
   "strands": [
    "지속가능성과 시민 참여"
   ],
@@ -16651,6 +19593,10 @@
   "domain": "ETC",
   "name": "나의 삶과 철학함",
   "index": 1,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16668,6 +19614,10 @@
   "domain": "ETC",
   "name": "공동체와 철학함",
   "index": 2,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16685,6 +19635,10 @@
   "domain": "ETC",
   "name": "생태계와 철학함",
   "index": 3,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16702,6 +19656,10 @@
   "domain": "ETC",
   "name": "창조성과 철학함",
   "index": 4,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16719,6 +19677,10 @@
   "domain": "ETC",
   "name": "생활과 논리",
   "index": 1,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16735,6 +19697,10 @@
   "domain": "ETC",
   "name": "언어와 논리",
   "index": 2,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16751,6 +19717,10 @@
   "domain": "ETC",
   "name": "기호와 논리",
   "index": 3,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16768,6 +19738,10 @@
   "domain": "ETC",
   "name": "과학과 논리",
   "index": 4,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16785,6 +19759,10 @@
   "domain": "ETC",
   "name": "마음의 과학적 탐구",
   "index": 1,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16801,6 +19779,10 @@
   "domain": "ETC",
   "name": "자기 이해",
   "index": 2,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16819,6 +19801,10 @@
   "domain": "ETC",
   "name": "타인 이해",
   "index": 3,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16836,6 +19822,10 @@
   "domain": "ETC",
   "name": "삶과 적응",
   "index": 4,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16852,6 +19842,10 @@
   "domain": "ETC",
   "name": "교육의 의미와 중요성",
   "index": 1,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16868,6 +19862,10 @@
   "domain": "ETC",
   "name": "교육 활동",
   "index": 2,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16883,6 +19881,10 @@
   "domain": "ETC",
   "name": "교육 제도",
   "index": 3,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16899,6 +19901,10 @@
   "domain": "ETC",
   "name": "미래 교육",
   "index": 4,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16914,6 +19920,10 @@
   "domain": "ETC",
   "name": "인간과 종교",
   "index": 1,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16930,6 +19940,10 @@
   "domain": "ETC",
   "name": "다양한 종교에 대한 이해",
   "index": 2,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16946,6 +19960,10 @@
   "domain": "ETC",
   "name": "종교 문화유산",
   "index": 3,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16963,6 +19981,10 @@
   "domain": "ETC",
   "name": "변화하는 사회와 종교",
   "index": 4,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -16980,6 +20002,10 @@
   "domain": "ETC",
   "name": "건강증진과 질병예방",
   "index": 1,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "다양한 관점의 건강 개념, 생애주기별 건강관리, 건강관리의 역사와 모델",
   "strands": [
    "건강증진과 질병예방"
   ],
@@ -17002,6 +20028,10 @@
   "domain": "ETC",
   "name": "정서와 정신건강",
   "index": 2,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "의약품 오남용, 물질·행위 중독의 위험요인, 정서·정신건강의 요인, 스트레스와 우울",
   "strands": [
    "정서와 정신건강"
   ],
@@ -17024,6 +20054,10 @@
   "domain": "ETC",
   "name": "성과 건강",
   "index": 3,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "생애주기별 성 특성, 몸에 대한 권리, 성 건강의 사회적 맥락, 성 건강 쟁점",
   "strands": [
    "성과 건강"
   ],
@@ -17047,6 +20081,10 @@
   "domain": "ETC",
   "name": "건강안전과 응급처치",
   "index": 4,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "건강안전의 사회적 요인, 질병의 생리·병리, 직업병, 심폐소생술과 자동심장충격기",
   "strands": [
    "건강안전과 응급처치"
   ],
@@ -17069,6 +20107,10 @@
   "domain": "ETC",
   "name": "건강자원과 건강문화",
   "index": 5,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "건강권과 건강자원 제도, 디지털·인공지능 시대의 보건의료, 기후변화와 건강, 건강 신념·규범",
   "strands": [
    "건강자원과 건강문화"
   ],
@@ -17091,6 +20133,10 @@
   "domain": "ETC",
   "name": "인간과 의사 결정",
   "index": 1,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -17107,6 +20153,10 @@
   "domain": "ETC",
   "name": "인간과 직업 세계",
   "index": 2,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -17123,6 +20173,10 @@
   "domain": "ETC",
   "name": "인간과 경제 공동체",
   "index": 3,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -17139,6 +20193,10 @@
   "domain": "ETC",
   "name": "인간과 미래 사회",
   "index": 4,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -17155,6 +20213,10 @@
   "domain": "ETC",
   "name": "논술과 비판적 사고",
   "index": 1,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -17171,6 +20233,10 @@
   "domain": "ETC",
   "name": "요약하는 글쓰기",
   "index": 2,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -17187,6 +20253,10 @@
   "domain": "ETC",
   "name": "평가하는 글쓰기",
   "index": 3,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
@@ -17203,6 +20273,10 @@
   "domain": "ETC",
   "name": "주장하는 글쓰기",
   "index": 4,
+  "tracks": [
+   "ETC/교양"
+  ],
+  "summary": "",
   "strands": [],
   "prerequisites": [],
   "next": [],
