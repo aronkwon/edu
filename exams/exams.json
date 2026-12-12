@@ -1,0 +1,141 @@
+[
+ {
+  "id": "2027-수능",
+  "name": "2027학년도 대학수학능력시험",
+  "short": "2027 수능",
+  "kind": "수능",
+  "year": 2027,
+  "date": "2026-11-19",
+  "curriculum": "2015 개정 교육과정",
+  "items": "2027학년도_수능.csv",
+  "form": "홀수형",
+  "index": "https://cdn2.kice.re.kr/27dae-suneung/index.html",
+  "excluded": "직업탐구 계열 과목(농업 기초 기술·공업 일반·상업 경제·수산·해운 산업 기초·인간 발달)은 2022 개정 교육과정 보통 교과에 대응 과목이 없어 이 저장소의 분류 대상에서 뺐습니다.",
+  "sources": {
+   "국어|*": {
+    "paper": "https://cdn.kice.re.kr/27dae-suneung/27DaeSuneung_1.pdf",
+    "answer": "https://cdn.kice.re.kr/27dae-suneung/27DaeSuneung_1a.pdf"
+   },
+   "수학|*": {
+    "paper": "https://cdn.kice.re.kr/27dae-suneung/27DaeSuneung_2.pdf",
+    "answer": "https://cdn.kice.re.kr/27dae-suneung/27DaeSuneung_2a.pdf"
+   },
+   "영어|*": {
+    "paper": "https://cdn.kice.re.kr/27dae-suneung/27DaeSuneung_3.pdf",
+    "answer": "https://cdn.kice.re.kr/27dae-suneung/27DaeSuneung_3a.pdf"
+   },
+   "한국사|*": {
+    "paper": "https://cdn.kice.re.kr/27dae-suneung/27DaeSuneung_41.pdf",
+    "answer": "https://cdn.kice.re.kr/27dae-suneung/27DaeSuneung_41a.pdf"
+   },
+   "사회탐구|생활과 윤리": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_42_1.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_42_1a.pdf"
+   },
+   "사회탐구|윤리와 사상": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_42_2.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_42_2a.pdf"
+   },
+   "사회탐구|한국지리": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_42_3.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_42_3a.pdf"
+   },
+   "사회탐구|세계지리": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_42_4.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_42_4a.pdf"
+   },
+   "사회탐구|동아시아사": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_42_5.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_42_5a.pdf"
+   },
+   "사회탐구|세계사": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_42_6.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_42_6a.pdf"
+   },
+   "사회탐구|경제": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_42_7.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_42_7a.pdf"
+   },
+   "사회탐구|정치와 법": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_42_8.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_42_8a.pdf"
+   },
+   "사회탐구|사회·문화": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_42_9.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_42_9a.pdf"
+   },
+   "과학탐구|물리학Ⅰ": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_43_1.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_43_1a.pdf"
+   },
+   "과학탐구|화학Ⅰ": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_43_2.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_43_2a.pdf"
+   },
+   "과학탐구|생명과학Ⅰ": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_43_3.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_43_3a.pdf"
+   },
+   "과학탐구|지구과학Ⅰ": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_43_4.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_43_4a.pdf"
+   },
+   "과학탐구|물리학Ⅱ": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_43_5.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_43_5a.pdf"
+   },
+   "과학탐구|화학Ⅱ": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_43_6.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_43_6a.pdf"
+   },
+   "과학탐구|생명과학Ⅱ": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_43_7.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_43_7a.pdf"
+   },
+   "과학탐구|지구과학Ⅱ": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_43_8.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_43_8a.pdf"
+   },
+   "직업탐구|성공적인 직업생활": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_44_1.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_44_1a.pdf"
+   },
+   "제2외국어/한문|독일어Ⅰ": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_5_1.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_5_1a.pdf"
+   },
+   "제2외국어/한문|프랑스어Ⅰ": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_5_2.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_5_2a.pdf"
+   },
+   "제2외국어/한문|스페인어Ⅰ": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_5_3.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_5_3a.pdf"
+   },
+   "제2외국어/한문|중국어Ⅰ": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_5_4.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_5_4a.pdf"
+   },
+   "제2외국어/한문|일본어Ⅰ": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_5_5.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_5_5a.pdf"
+   },
+   "제2외국어/한문|러시아어Ⅰ": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_5_6.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_5_6a.pdf"
+   },
+   "제2외국어/한문|아랍어Ⅰ": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_5_7.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_5_7a.pdf"
+   },
+   "제2외국어/한문|베트남어Ⅰ": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_5_8.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_5_8a.pdf"
+   },
+   "제2외국어/한문|한문Ⅰ": {
+    "paper": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_5_9.pdf",
+    "answer": "https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_5_9a.pdf"
+   }
+  }
+ }
+]

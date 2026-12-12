@@ -5,6 +5,8 @@
  "subject_edges": 203,
  "unit_edges": 756,
  "standard_edges": 513,
+ "exams": 1,
+ "exam_items": 797,
  "by_domain": {
   "BASE": {
    "subjects": 3,

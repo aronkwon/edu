@@ -106,6 +106,24 @@ def main():
     if not (ROOT / "site" / "index.html").exists():
         err("노선도 HTML 없음: site/index.html")
 
+    # 기출 분류
+    items_path = ROOT / "data" / "exam_items.json"
+    if items_path.exists():
+        items = json.loads(items_path.read_text(encoding="utf-8"))
+        unit_ids = {u["id"] for u in units}
+        std_keys = {s["key"] for s in stds}
+        for it in items:
+            for u in it["units"]:
+                if u not in unit_ids:
+                    err(f"기출 {it['id']}: 없는 단원 {u}")
+            for k in it["standards"]:
+                if k not in std_keys:
+                    err(f"기출 {it['id']}: 없는 성취기준 {k}")
+            if not it["tracks"]:
+                err(f"기출 {it['id']}: 세부 분류 없음")
+        if not (ROOT / "site" / "기출.html").exists():
+            err("기출 HTML 없음: site/기출.html")
+
     # 마크다운 링크·앵커
     anchors = {}
     md_files = [p for p in ROOT.rglob("*.md") if not {"node_modules", "source", "templates"} & set(p.parts)]
@@ -130,7 +148,7 @@ def main():
                     continue
                 err(f"깨진 링크: {p.relative_to(ROOT)} -> {target}")
                 continue
-            if anchor and anchor.startswith("unit-") and anchor not in anchors.get(dest, set()):
+            if anchor and anchor.startswith(("unit-", "q-", "s-")) and anchor not in anchors.get(dest, set()):
                 err(f"없는 앵커: {p.relative_to(ROOT)} -> {target}")
 
     if errors:

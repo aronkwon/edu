@@ -79,6 +79,48 @@ text-align:left;cursor:pointer;transition:opacity .15s}
 .toggle{display:inline-flex;align-items:center;gap:8px;font-size:14px;margin-top:12px;cursor:pointer}
 .toggle input{width:18px;height:18px;accent-color:var(--ink)}
 .tracks{display:block;font-size:12px;color:var(--ink-3);line-height:1.45;margin-top:4px}
+.st .exb{display:inline-block;margin-top:4px;font-size:11px;font-weight:600;padding:0 7px;border-radius:8px;background:color-mix(in srgb,var(--c) 20%,var(--bg));color:var(--ink)}
+/* 기출 찾기 */
+.xp{display:grid;grid-template-columns:minmax(260px,340px) minmax(0,1fr);gap:28px;margin-top:24px;align-items:start}
+.tree{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--rule);border-radius:14px;padding:8px}
+.tree h3{font-size:13px;color:var(--ink-2);font-weight:600;margin:6px 10px 6px}
+.tn{display:flex;justify-content:space-between;align-items:baseline;gap:10px;width:100%;text-align:left;font:inherit;font-size:14px;padding:6px 10px;border:0;border-radius:8px;background:none;color:var(--ink);cursor:pointer;line-height:1.35}
+.tn small{color:var(--ink-3);font-variant-numeric:tabular-nums;flex:none}
+.tn:hover{background:var(--zone2)}
+.tn[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tn[aria-pressed=true] small,.tn[aria-pressed=true] .tx{color:inherit;opacity:.8}
+.tn.lv0{font-weight:600}
+.tn.lv1{font-weight:600;margin-top:4px}
+.tn.lv1 .lb::before{content:"";display:inline-block;width:14px;height:6px;border-radius:3px;background:var(--c);margin-right:8px;vertical-align:2px}
+.tn.lv2{padding-left:30px}
+.tn.lv3{padding-left:46px;font-size:13.5px}
+.tn.lv4{padding-left:62px;font-size:13px}
+.tn .tx{display:block;font-size:12px;color:var(--ink-3);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tn[aria-expanded]::after{content:none}
+.qhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.qhead h2{margin:0;font-size:20px}
+.qhead .cnt{color:var(--ink-2);font-size:14px}
+.qhead button{font:inherit;font-size:13px;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:12px;padding:2px 10px;cursor:pointer}
+.qg{margin-top:26px}
+.qg>h3{font-size:15px;margin:0 0 2px;font-weight:700}
+.qg>h3 a{font-size:13px;font-weight:400;color:var(--ink-2);margin-left:10px}
+.qset{font-size:13px;color:var(--ink-2);padding:14px 4px 4px;border-top:1px solid var(--rule)}
+.qr{display:grid;grid-template-columns:62px minmax(0,1fr);gap:4px 14px;width:100%;text-align:left;font:inherit;color:var(--ink);background:none;border:0;border-top:1px solid var(--rule);padding:10px 4px;cursor:pointer}
+.qr:hover{background:var(--zone)}
+.qr.on{background:var(--zone2)}
+.qn b{font-size:18px;display:block;line-height:1.25;font-variant-numeric:tabular-nums}
+.qn small{color:var(--ink-3);font-size:12px;white-space:nowrap}
+.qt{display:block;font-size:14.5px;line-height:1.45}
+.qt i{font-style:normal;color:var(--ink-2)}
+.qc{display:flex;flex-wrap:wrap;gap:4px 6px;margin-top:6px}
+.tg2{font-size:12px;line-height:1.5;padding:0 8px;border-radius:9px;border:1.5px solid var(--c);color:var(--ink)}
+.tg2.un{border-color:var(--rule)}
+.tg2.cd{border:0;padding:0 2px;color:var(--ink-2);font-weight:600}
+.tg2.x28{border:0;background:color-mix(in srgb,var(--c) 22%,var(--bg));font-weight:600}
+.qnote{display:block;font-size:12.5px;color:var(--ink-3);margin-top:4px}
+.search{font:inherit;font-size:14px;padding:6px 12px;border-radius:8px;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink);width:min(320px,100%)}
+.empty{color:var(--ink-2);padding:24px 0}
+@media (max-width:860px){.xp{grid-template-columns:1fr}.tree{position:static;max-height:60vh}}
 .map.small .st .sub{font-size:11px}
 /* 칩 */
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
@@ -156,6 +198,7 @@ footer{margin-top:72px;color:var(--ink-3);font-size:13px;max-width:90ch}
 <h2>영역별 노선도</h2>
 <p class="lead">영역마다 모든 과목, 단원 계통, 과목별 단원 목록을 자세히 볼 수 있습니다.</p>
 <ul class="lines"><li class="d-BASE"><span class="bar"></span><a href="00_기초_통합교과.html">초1-2 통합교과(기초)</a><span>수능 직접 대응 없음 - 사회·과학·도덕·예체능의 출발점</span><em>과목 3개, 성취기준 48개</em></li><li class="d-KOR"><span class="bar"></span><a href="01_국어.html">국어 영역</a><span>출제: 화법과 언어, 독서와 작문, 문학</span><em>과목 15개, 성취기준 257개</em></li><li class="d-MATH"><span class="bar"></span><a href="02_수학.html">수학 영역</a><span>출제: 대수, 미적분Ⅰ, 확률과 통계</span><em>과목 19개, 성취기준 435개</em></li><li class="d-ENG"><span class="bar"></span><a href="03_영어.html">영어 영역</a><span>출제: 영어Ⅰ, 영어Ⅱ</span><em>과목 18개, 성취기준 270개</em></li><li class="d-KHIS"><span class="bar"></span><a href="04_한국사.html">한국사 영역</a><span>출제: 한국사1, 한국사2</span><em>과목 3개, 성취기준 66개</em></li><li class="d-SOC"><span class="bar"></span><a href="05_사회탐구.html">탐구 영역 - 사회</a><span>출제: 통합사회1, 통합사회2</span><em>과목 27개, 성취기준 451개</em></li><li class="d-SCI"><span class="bar"></span><a href="06_과학탐구.html">탐구 영역 - 과학</a><span>출제: 통합과학1, 통합과학2</span><em>과목 22개, 성취기준 473개</em></li><li class="d-VOC"><span class="bar"></span><a href="07_직업탐구.html">탐구 영역 - 직업</a><span>출제: 성공적인 직업 생활</span><em>과목 1개, 성취기준 19개</em></li><li class="d-FL"><span class="bar"></span><a href="08_제2외국어_한문.html">제2외국어/한문 영역</a><span>출제: 독일어, 프랑스어, 스페인어, 중국어, 일본어, 러시아어, 아랍어, 베트남어, 한문</span><em>과목 44개, 성취기준 652개</em></li><li class="d-ETC"><span class="bar"></span><a href="09_수능외_교과.html">수능 비출제 교과</a><span>체육·예술·기술·가정·정보·교양 등</span><em>과목 51개, 성취기준 833개</em></li></ul>
+<h2>기출문제 분류</h2><p class="lead">2027학년도 대학수학능력시험 문항 797개를 영역 › 세부 분류 › 과목·단원 › 성취기준으로 분류했습니다. 분야를 고르면 관련 기출을 모아 볼 수 있습니다.</p><p><a class="pill" style="--c:var(--ink)" href="기출.html">기출 찾기</a></p>
 <h2>2028학년도 수능 영역과 출제 과목</h2>
 <table><thead><tr><th>영역</th><th>출제 과목</th><th>문항과 시간</th><th>평가</th></tr></thead><tbody>
 <tr><td>국어</td><td>화법과 언어, 독서와 작문, 문학 (모두 공통 응시)</td><td>45문항, 80분</td><td>상대평가</td></tr>

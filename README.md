@@ -45,6 +45,7 @@
 | [탐구 영역 - 직업](site/07_직업탐구.html) | 과목 1개, 과목 노선도·단원 계통·과목별 단원 |
 | [제2외국어/한문 영역](site/08_제2외국어_한문.html) | 과목 44개, 과목 노선도·단원 계통·과목별 단원 |
 | [수능 비출제 교과](site/09_수능외_교과.html) | 과목 51개, 과목 노선도·단원 계통·과목별 단원 |
+| [기출 찾기](site/기출.html) | 기출 797문항을 분야(영역 › 세부 분류 › 과목·단원 › 성취기준)별로 모아 보기 |
 
 보는 방법: 저장소를 내려받아 `site/index.html`을 브라우저로 여세요(인터넷이 연결되어 있으면 IBM Plex Sans KR 글꼴을 불러옵니다). GitHub 화면에서는 HTML 소스만 보입니다. 저장소를 공개로 바꾸고 Settings → Pages에서 `main` 브랜치의 `/ (root)`를 선택하면 `https://aronkwon.github.io/edu/site/`에서 바로 볼 수 있습니다. HTML은 `build.py`가 `data/`에서 함께 다시 만듭니다.
 
@@ -64,6 +65,16 @@
 | [탐구 영역 - 직업](curriculum/07_직업탐구/README.md) | 직업 생활 |
 | [제2외국어/한문 영역](curriculum/08_제2외국어_한문/README.md) | 독일어, 프랑스어, 스페인어, 중국어, 일본어, 러시아어, 아랍어, 베트남어, 한문 |
 | [수능 비출제 교과](curriculum/09_수능외_교과/README.md) | 실과·기술·가정, 정보, 체육, 음악, 미술, 교양 |
+
+## 기출문제 분류
+
+수능·모의고사 문항마다 2022 개정 교육과정 기준 분류(영역 › 세부 분류 › 과목·단원 › 성취기준)를 붙였습니다. 문제 원문은 싣지 않고, 번호·배점·정답·유형·핵심 내용과 한국교육과정평가원 원본 링크를 기록합니다. 과목 문서의 단원·성취기준마다 관련 기출이 연결되고, [기출 찾기](site/기출.html)에서 분야를 고르면 해당 문항을 모아 볼 수 있습니다.
+
+| 시험 | 문항 | 분류표 |
+|---|---|---|
+| 2027학년도 대학수학능력시험 | 797 | [exams/2027학년도_수능](exams/2027학년도_수능/README.md) |
+
+새 시험은 `exams/`에 CSV 한 파일(한 줄 = 한 문항)을 더하고 `exams/exams.json`에 등록한 뒤 다시 빌드하면 됩니다. 자세한 작성 방법은 [exams/README.md](exams/README.md)에 있습니다.
 
 ## 2028학년도 수능 영역과 출제 과목
 
@@ -102,14 +113,21 @@
 ├── data/                         ← 기계 가독 데이터 (자동 생성)
 │   ├── domains.json · subjects.json · units.json · standards.json
 │   ├── edges.csv                 ← 모든 선후 관계 (과목·단원·성취기준)
+│   ├── exams.json · exam_items.json ← 기출 시험·문항 분류
 │   └── stats.json
+├── exams/                        ← 기출문제 분류
+│   ├── exams.json                ← 시험 목록·평가원 원본 링크 (직접 관리)
+│   ├── 2027학년도_수능.csv       ← 문항 분류 원본, 한 줄 = 한 문항 (직접 관리)
+│   └── 2027학년도_수능/          ← 영역별 문항 분류표 (자동 생성)
+├── site/                         ← 노선도·기출 찾기 HTML (자동 생성)
 ├── content/                      ← 학습 콘텐츠를 쌓아 갈 곳 (성취기준 1개 = 파일 1개)
 ├── templates/                    ← 학습 콘텐츠 템플릿
 └── scripts/
     ├── curriculum_config.py      ← 분류·관계를 사람이 관리하는 설정 파일
     ├── detail_config.py          ← 세부 분류·단원별 핵심 내용 설정 파일
     ├── build.py                  ← 원천 데이터 + 설정 → curriculum/, data/, docs/04 생성
-    ├── build_html.py             ← data/ → site/*.html (노선도)
+    ├── build_html.py             ← data/ → site/*.html (노선도·기출 찾기)
+    ├── exams.py                  ← 기출 분류 CSV 검증 → data/, exams/ 문서
     ├── validate.py               ← 참조 무결성·순환 검사
     └── scaffold_content.py       ← 콘텐츠 파일 뼈대 만들기
 ```

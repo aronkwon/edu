@@ -6,6 +6,7 @@ data/*.json -> site/*.html  (교육과정 노선도: 전체 지도 + 영역별 �
 """
 import csv
 import json
+import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -107,6 +108,48 @@ text-align:left;cursor:pointer;transition:opacity .15s}
 .toggle{display:inline-flex;align-items:center;gap:8px;font-size:14px;margin-top:12px;cursor:pointer}
 .toggle input{width:18px;height:18px;accent-color:var(--ink)}
 .tracks{display:block;font-size:12px;color:var(--ink-3);line-height:1.45;margin-top:4px}
+.st .exb{display:inline-block;margin-top:4px;font-size:11px;font-weight:600;padding:0 7px;border-radius:8px;background:color-mix(in srgb,var(--c) 20%,var(--bg));color:var(--ink)}
+/* 기출 찾기 */
+.xp{display:grid;grid-template-columns:minmax(260px,340px) minmax(0,1fr);gap:28px;margin-top:24px;align-items:start}
+.tree{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--rule);border-radius:14px;padding:8px}
+.tree h3{font-size:13px;color:var(--ink-2);font-weight:600;margin:6px 10px 6px}
+.tn{display:flex;justify-content:space-between;align-items:baseline;gap:10px;width:100%;text-align:left;font:inherit;font-size:14px;padding:6px 10px;border:0;border-radius:8px;background:none;color:var(--ink);cursor:pointer;line-height:1.35}
+.tn small{color:var(--ink-3);font-variant-numeric:tabular-nums;flex:none}
+.tn:hover{background:var(--zone2)}
+.tn[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tn[aria-pressed=true] small,.tn[aria-pressed=true] .tx{color:inherit;opacity:.8}
+.tn.lv0{font-weight:600}
+.tn.lv1{font-weight:600;margin-top:4px}
+.tn.lv1 .lb::before{content:"";display:inline-block;width:14px;height:6px;border-radius:3px;background:var(--c);margin-right:8px;vertical-align:2px}
+.tn.lv2{padding-left:30px}
+.tn.lv3{padding-left:46px;font-size:13.5px}
+.tn.lv4{padding-left:62px;font-size:13px}
+.tn .tx{display:block;font-size:12px;color:var(--ink-3);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tn[aria-expanded]::after{content:none}
+.qhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.qhead h2{margin:0;font-size:20px}
+.qhead .cnt{color:var(--ink-2);font-size:14px}
+.qhead button{font:inherit;font-size:13px;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:12px;padding:2px 10px;cursor:pointer}
+.qg{margin-top:26px}
+.qg>h3{font-size:15px;margin:0 0 2px;font-weight:700}
+.qg>h3 a{font-size:13px;font-weight:400;color:var(--ink-2);margin-left:10px}
+.qset{font-size:13px;color:var(--ink-2);padding:14px 4px 4px;border-top:1px solid var(--rule)}
+.qr{display:grid;grid-template-columns:62px minmax(0,1fr);gap:4px 14px;width:100%;text-align:left;font:inherit;color:var(--ink);background:none;border:0;border-top:1px solid var(--rule);padding:10px 4px;cursor:pointer}
+.qr:hover{background:var(--zone)}
+.qr.on{background:var(--zone2)}
+.qn b{font-size:18px;display:block;line-height:1.25;font-variant-numeric:tabular-nums}
+.qn small{color:var(--ink-3);font-size:12px;white-space:nowrap}
+.qt{display:block;font-size:14.5px;line-height:1.45}
+.qt i{font-style:normal;color:var(--ink-2)}
+.qc{display:flex;flex-wrap:wrap;gap:4px 6px;margin-top:6px}
+.tg2{font-size:12px;line-height:1.5;padding:0 8px;border-radius:9px;border:1.5px solid var(--c);color:var(--ink)}
+.tg2.un{border-color:var(--rule)}
+.tg2.cd{border:0;padding:0 2px;color:var(--ink-2);font-weight:600}
+.tg2.x28{border:0;background:color-mix(in srgb,var(--c) 22%,var(--bg));font-weight:600}
+.qnote{display:block;font-size:12.5px;color:var(--ink-3);margin-top:4px}
+.search{font:inherit;font-size:14px;padding:6px 12px;border-radius:8px;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink);width:min(320px,100%)}
+.empty{color:var(--ink-2);padding:24px 0}
+@media (max-width:860px){.xp{grid-template-columns:1fr}.tree{position:static;max-height:60vh}}
 .map.small .st .sub{font-size:11px}
 /* 칩 */
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
@@ -306,6 +349,13 @@ const DOM=D.domain;
 const SUBJ=new Map(D.subjects.map(s=>[s.id,s]));
 const UNIT=new Map(D.units.map(u=>[u.id,u]));
 const STD=new Map(D.standards.map(s=>[s.k,s]));
+const EXI=new Map((D.items||[]).map(i=>[i.id,i]));
+function exN(u,tk){return (u.ex||[]).filter(x=>{const i=EXI.get(x);return i&&i.tr.includes(tk)}).length}
+function examList(ids,nodeKey){
+  if(!ids||!ids.length)return'';
+  return `<h5>기출 문항 ${ids.length}개</h5><ol>${ids.map(x=>{const i=EXI.get(x);return i?`<li><a href="기출.html#q=${encodeURIComponent(x)}">${esc(i.l)}</a> ${esc(i.de)}</li>`:''}).join('')}</ol>`+
+    `<div class="links"><a href="기출.html#n=${encodeURIComponent(nodeKey)}">기출 찾기에서 모아 보기</a></div>`;
+}
 const PAGES=D.pages;
 const stageOf=s=>STAGE[s.st]+(s.cat==='선택'?' 선택':s.cat==='전문공통'?' 전문공통(특성화고)':'');
 function subjCls(s){return s.d!==DOM.id?'foreign':ROLECLS[s.role]}
@@ -347,10 +397,11 @@ function showUnit(id){
       const rel=DOM.id==='MATH'&&(t.pre.length||t.dep.length)?`<span class="rel">${t.pre.length?'선수 '+t.pre.map(x=>STD.get(x)?STD.get(x).c:x).join(', '):''}${t.pre.length&&t.dep.length?' / ':''}${t.dep.length?'후속 '+t.dep.map(x=>STD.get(x)?STD.get(x).c:x).join(', '):''}</span>`:'';
       const g=t.g&&t.g.startsWith('중')&&t.g.length===2?` <span class="rel">참고 학년 ${t.g}</span>`:'';
       const explore=DOM.id==='MATH'?` <button type="button" class="go d-MATH" data-go="std" data-id="${esc(k)}">길 찾기</button>`:'';
-      return `<li><code>${esc(t.c)}</code>${esc(t.t)}${explore}${rel}${g}</li>`}).join('')+'</ol>';
+      const ex=t.ex&&t.ex.length?` <a class="rel" href="기출.html#n=${encodeURIComponent('s:*|'+k)}">기출 ${t.ex.length}</a>`:'';
+      return `<li><code>${esc(t.c)}</code>${esc(t.t)}${explore}${rel}${g}${ex}</li>`}).join('')+'</ol>';
   }else if(s.d!==DOM.id){stds=`<p class="note">다른 영역의 단원입니다.</p><div class="links"><a href="${PAGES[s.d]}#s=${encodeURIComponent(s.id)}">${esc(D.dnames[s.d])} 노선도에서 보기</a></div>`}
   openDrawer(s.d,esc(u.name),`${esc(s.name)}, ${esc(stageOf(s))}`,
-    `${u.sum?`<h5>핵심 내용</h5><p>${esc(u.sum)}</p>`:''}${u.tr&&u.tr.length?`<h5>세부 분류</h5><p>${u.tr.map(t=>{const [d,n]=t.split('/');return esc(d===DOM.id?n:`${D.dnames[d]||d} · ${n}`)}).join(', ')}</p>`:''}${strands?`<h5>계통</h5>${strands}`:''}<h5>선수 단원</h5>${pre}<h5>후속 단원</h5>${nxt}${stds}
+    `${u.sum?`<h5>핵심 내용</h5><p>${esc(u.sum)}</p>`:''}${u.tr&&u.tr.length?`<h5>세부 분류</h5><p>${u.tr.map(t=>{const [d,n]=t.split('/');return esc(d===DOM.id?n:`${D.dnames[d]||d} · ${n}`)}).join(', ')}</p>`:''}${strands?`<h5>계통</h5>${strands}`:''}<h5>선수 단원</h5>${pre}<h5>후속 단원</h5>${nxt}${examList(u.ex,'u:*|'+u.id)}${stds}
      <div class="links"><a href="${D.blob}${s.file}#unit-${String(u.idx).padStart(2,'0')}" target="_blank" rel="noopener">단원 문서 보기 (GitHub)</a></div>`);
 }
 drawer.addEventListener('click',ev=>{
@@ -380,7 +431,7 @@ function renderLanes(){
     const same=u.name===t.name;
     const nm=same?s.name:u.name, sb=same?STAGE[s.st]:`${s.name} (${STAGE[s.st]})`;
     nodes.push({id,zone:s.st,band:'t'+ti,order:s.o*100+u.idx,dom:s.d,cls:s.d!==DOM.id?'foreign':ROLECLS[s.role],label:`${t.name}: ${s.name} ${u.name}`,
-      html:`<span class="sub">${esc(sb)}</span><span class="nm">${s.role==='출제'&&s.d===DOM.id?'<span class="tag">수능</span>':''}${esc(nm)}</span>${u.sum?`<span class="sm">${esc(u.sum)}</span>`:''}`})}});
+      html:`<span class="sub">${esc(sb)}</span><span class="nm">${s.role==='출제'&&s.d===DOM.id?'<span class="tag">수능</span>':''}${esc(nm)}</span>${u.sum?`<span class="sm">${esc(u.sum)}</span>`:''}${exN(u,DOM.id+'/'+t.name)?`<span class="exb">기출 ${exN(u,DOM.id+'/'+t.name)}</span>`:''}`})}});
   const edges=[];
   D.tracks.forEach(t=>{const inT=new Set(t.units);for(const [f,to] of D.uedges)if(inT.has(f)&&inT.has(to)){
     const a=SUBJ.get(UNIT.get(f).s),b=SUBJ.get(UNIT.get(to).s);edges.push({f:f+'§'+t.name,t:to+'§'+t.name,type:'prereq',dom:a.d===b.d?b.d:'gray',cross:a.d!==b.d})}});
@@ -504,6 +555,139 @@ render();document.fonts&&document.fonts.ready.then(render);
 """
 
 
+EXAM_JS = r"""
+const EX=new Map(D.exams.map(e=>[e.id,e]));
+const IT=D.items, ITM=new Map(IT.map(i=>[i.id,i]));
+const U=D.units, S=D.subjects, T=D.stds, DN=Object.fromEntries(D.domains.map(d=>[d.id,d.name]));
+const UORD=Object.fromEntries(Object.keys(U).map((k,i)=>[k,i]));
+let sel='all', exSel=new Set(D.exams.map(e=>e.id)), area='', q='', only28=false, curQ=null;
+const sub=i=>i.s==='공통'?i.a+' 공통':(i.s===i.a?i.a:i.s);
+const ilab=i=>`${EX.get(i.e).short} ${sub(i)} ${i.no}번`;
+function base(){return IT.filter(i=>exSel.has(i.e)&&(!area||i.a===area||i.a+'|'+i.s===area)&&(!only28||i.x28))}
+function split(v){const p=v.indexOf('|');return [v.slice(0,p),v.slice(p+1)]}
+function match(i,k){
+  if(k==='all')return true;
+  const t=k[0],v=k.slice(2);
+  if(t==='d')return i.dm.includes(v);
+  if(t==='t')return i.tr.includes(v);
+  if(t==='u'){const [tr,u]=split(v);return i.u.includes(u)&&(tr==='*'||i.tr.includes(tr))}
+  if(t==='s'){const [tr,st]=split(v);return i.st.includes(st)&&(tr==='*'||i.tr.includes(tr))}
+  return false;
+}
+function pathOf(k){
+  if(k==='all')return '전체 분야';
+  const t=k[0],v=k.slice(2);
+  if(t==='d')return DN[v];
+  if(t==='t'){const [d,n]=v.split('/');return `${DN[d]} › ${n}`}
+  if(t==='u'||t==='s'){const [tr,x]=split(v);const u=t==='u'?x:T[x].u;
+    const head=tr==='*'?DN[U[u].d]:pathOf('t:'+tr);
+    const uu=`${S[U[u].s].n} · ${U[u].n}`;
+    return t==='u'?`${head} › ${uu}`:`${head} › ${uu} › ${T[x].c}`}
+  return '';
+}
+function domOf(k){if(k==='all')return '';const v=k.slice(2);if(k[0]==='d')return v;if(k[0]==='t')return v.split('/')[0];
+  const [tr,x]=split(v);if(tr!=='*')return tr.split('/')[0];return U[k[0]==='u'?x:T[x].u].d}
+function tn(k,label,n,lv,open,tx){
+  return `<button type="button" class="tn lv${lv}" data-k="${esc(k)}" aria-pressed="${sel===k}"${lv>0&&lv<4?` aria-expanded="${open}"`:''}><span class="lb">${label}${tx?`<span class="tx">${esc(tx)}</span>`:''}</span><small>${n}</small></button>`;
+}
+function renderTree(){
+  const B=base();let h='<h3>분야 고르기</h3>'+tn('all','전체',B.length,0,true);
+  const sd=domOf(sel);
+  for(const d of D.domains){
+    const di=B.filter(i=>i.dm.includes(d.id));if(!di.length)continue;
+    const open=sd===d.id;
+    h+=`<div class="d-${d.id}">`+tn('d:'+d.id,esc(d.name),di.length,1,open);
+    if(open)for(const t of d.tracks){
+      const tk=d.id+'/'+t, ti=B.filter(i=>i.tr.includes(tk));if(!ti.length)continue;
+      const inT=sel==='t:'+tk||sel.startsWith('u:'+tk+'|')||sel.startsWith('s:'+tk+'|')||((sel.startsWith('u:*|')||sel.startsWith('s:*|'))&&ti.some(i=>match(i,sel)));
+      h+=tn('t:'+tk,esc(t),ti.length,2,inT);
+      if(!inT)continue;
+      const us=[];for(const i of ti)for(const u of i.u)if(U[u].tr.includes(tk)&&!us.includes(u))us.push(u);
+      us.sort((a,b)=>UORD[a]-UORD[b]);
+      for(const u of us){
+        const ui=ti.filter(i=>i.u.includes(u)), uk='u:'+tk+'|'+u;
+        const sv=sel[0]==='s'?split(sel.slice(2))[1]:'';
+        const uopen=sel===uk||sel==='u:*|'+u||(sv&&T[sv].u===u);
+        h+=tn(uk,`${esc(S[U[u].s].n)} · ${esc(U[u].n)}`,ui.length,3,uopen);
+        if(!uopen)continue;
+        const ss=[];for(const i of ui)for(const x of i.st)if(T[x].u===u&&!ss.includes(x))ss.push(x);
+        ss.sort((a,b)=>T[a].o-T[b].o);
+        for(const x of ss)h+=tn('s:'+tk+'|'+x,esc(T[x].c),ui.filter(i=>i.st.includes(x)).length,4,false,T[x].t);
+      }
+    }
+    h+='</div>';
+  }
+  $('#tree').innerHTML=h;
+}
+function row(i){
+  const tr=i.tr.map(t=>{const [d,n]=t.split('/');return `<span class="tg2 d-${d}">${esc(n)}</span>`}).join('');
+  const un=i.u.map(u=>`<span class="tg2 un">${esc(S[U[u].s].n)} · ${esc(U[u].n)}</span>`).join('');
+  const cd=i.st.map(x=>`<span class="tg2 cd">${esc(T[x].c)}</span>`).join('');
+  const x28=i.x28?`<span class="tg2 x28 d-${i.dm[0]}">2028 출제 과목 범위</span>`:'';
+  const meta=[i.p?i.p+'점':'',i.ans?'정답 '+i.ans:''].filter(Boolean).join(' · ');
+  return `<button type="button" class="qr${curQ===i.id?' on':''}" data-q="${esc(i.id)}"><span class="qn"><b>${i.no}</b><small>${meta}</small></span>`+
+    `<span><span class="qt">${i.ty?`<i>${esc(i.ty)}</i> · `:''}${esc(i.de)}</span><span class="qc">${tr}${un}${cd}${x28}</span>${i.nt?`<span class="qnote">${esc(i.nt)}</span>`:''}</span></button>`;
+}
+function renderList(){
+  const ql=q.toLowerCase();
+  const B=base().filter(i=>match(i,sel)&&(!ql||[i.de,i.ty,i.nt,i.set,sub(i)].join(' ').toLowerCase().includes(ql)));
+  let h=`<div class="qhead"><h2>${esc(pathOf(sel))}</h2><span class="cnt">문항 ${B.length}개</span>${sel!=='all'?'<button type="button" data-k="all">전체 보기</button>':''}</div>`;
+  if(!B.length)h+='<p class="empty">조건에 맞는 문항이 없습니다. 시험이나 과목 선택을 넓히거나 검색어를 지워 보세요.</p>';
+  let g=null,st=null;
+  for(const i of B){
+    const gk=i.e+'|'+i.a+'|'+i.s;
+    if(gk!==g){if(g)h+='</div>';g=gk;st=null;const e=EX.get(i.e);
+      h+=`<div class="qg"><h3>${esc(e.short)} · ${esc(sub(i))}${i.paper?`<a href="${esc(i.paper)}" target="_blank" rel="noopener">평가원 문제지</a>`:''}${i.key?`<a href="${esc(i.key)}" target="_blank" rel="noopener">정답표</a>`:''}</h3>`}
+    if(i.set&&i.set!==st){st=i.set;h+=`<div class="qset">${esc(i.set)}</div>`}
+    h+=row(i);
+  }
+  if(g)h+='</div>';
+  $('#list').innerHTML=h;
+}
+function render(){renderTree();renderList();
+  try{history.replaceState(null,'',sel==='all'?location.pathname:'#n='+encodeURIComponent(sel))}catch(e){}}
+function setSel(k,fromTree){sel=k;render();const L=$('#list');const r=L.getBoundingClientRect();if(r.top<0||(fromTree&&window.innerWidth<=860&&r.top>window.innerHeight*.5))L.scrollIntoView({block:'start',behavior:'smooth'})}
+function showItem(id){
+  const i=ITM.get(id);if(!i)return;curQ=id;
+  document.querySelectorAll('.qr').forEach(b=>b.classList.toggle('on',b.dataset.q===id));
+  const go=(k,l,d)=>`<button type="button" class="go d-${d}" data-k="${esc(k)}">${l}</button>`;
+  const tr=i.tr.map(t=>go('t:'+t,esc(t.replace('/',' › ').replace(t.split('/')[0],DN[t.split('/')[0]])),t.split('/')[0])).join('');
+  const un=i.u.map(u=>go('u:*|'+u,`${esc(S[U[u].s].n)} · ${esc(U[u].n)}`,U[u].d)+`<a class="note" href="${D.pages[U[u].d]}" style="font-size:12.5px">노선도</a><br>`).join('');
+  const st=i.st.length?`<h5>성취기준 (2022 개정)</h5><ol>${i.st.map(x=>`<li><code>${esc(T[x].c)}</code>${esc(T[x].t)} ${go('s:*|'+x,'이 성취기준의 기출',U[T[x].u].d)}</li>`).join('')}</ol>`:'';
+  const links=[i.paper?`<a href="${esc(i.paper)}" target="_blank" rel="noopener">평가원 문제지 (PDF)</a>`:'',i.key?`<a href="${esc(i.key)}" target="_blank" rel="noopener">평가원 정답표 (PDF)</a>`:'',`<a href="${D.blob}${i.doc}" target="_blank" rel="noopener">분류표 문서 (GitHub)</a>`].join('');
+  openDrawer(i.dm[0]||'BASE',esc(ilab(i)),[i.p?i.p+'점':'',i.ans?'정답 '+i.ans:'',i.ty].filter(Boolean).map(esc).join(' · '),
+    `<h5>핵심 내용</h5><p>${esc(i.de)}</p>${i.set?`<p class="note">${esc(i.set)}</p>`:''}${i.rg&&i.rg!==i.s?`<p class="note">출제 범위: ${esc(i.rg)}</p>`:''}`+
+    `<h5>세부 분류</h5>${tr}<h5>2022 과목 · 단원</h5>${un}${st}${i.nt?`<h5>비고</h5><p class="note">${esc(i.nt)}</p>`:''}`+
+    (i.x28?'<p class="note">2028 수능 출제 과목에 속하는 단원으로 분류된 문항입니다.</p>':'')+`<div class="links">${links}</div>`);
+}
+document.addEventListener('click',ev=>{
+  const k=ev.target.closest('[data-k]');if(k){setSel(k.dataset.k,!!k.closest('#tree'));return}
+  const r=ev.target.closest('.qr');if(r){showItem(r.dataset.q);return}
+  if(ev.target.closest('.x')){closeDrawer();curQ=null;document.querySelectorAll('.qr.on').forEach(b=>b.classList.remove('on'))}
+});
+// 시험·과목·검색
+$('#exams').innerHTML=D.exams.map(e=>`<button type="button" class="chip" data-e="${esc(e.id)}" aria-pressed="true">${esc(e.short)}<small>${e.n}</small></button>`).join('');
+$('#exams').addEventListener('click',ev=>{const b=ev.target.closest('[data-e]');if(!b)return;
+  const on=b.getAttribute('aria-pressed')!=='true';if(!on&&exSel.size===1)return;
+  b.setAttribute('aria-pressed',on);on?exSel.add(b.dataset.e):exSel.delete(b.dataset.e);render()});
+{const opts=['<option value="">전체 영역·과목</option>'];
+ for(const a of D.areas){opts.push(`<option value="${esc(a.a)}">${esc(a.a)} (전체)</option>`);
+   for(const x of a.subs)if(a.subs.length>1)opts.push(`<option value="${esc(a.a+'|'+x)}">  ${esc(x==='공통'?a.a+' 공통':x)}</option>`)}
+ $('#area').innerHTML=opts.join('');}
+$('#area').addEventListener('change',e=>{area=e.target.value;render()});
+$('#q').addEventListener('input',e=>{q=e.target.value.trim();renderList()});
+$('#only28').addEventListener('change',e=>{only28=e.target.checked;render()});
+// 주소로 들어온 선택
+function fromHash(){const h=decodeURIComponent(location.hash.slice(1));
+  if(h.startsWith('n=')){const k=h.slice(2);if(k==='all'||/^[dtus]:/.test(k))sel=k}
+  render();
+  if(h.startsWith('q=')){const id=h.slice(2);const i=ITM.get(id);if(i){showItem(id);const b=document.querySelector(`.qr[data-q="${CSS.escape(id)}"]`);b&&b.scrollIntoView({block:'center'})}}
+}
+fromHash();window.addEventListener('hashchange',fromHash);
+window.onEscape=()=>{curQ=null;document.querySelectorAll('.qr.on').forEach(b=>b.classList.remove('on'))};
+"""
+
+
 def color_css(colors, scope=""):
     return "".join(f"{scope}.d-{k}{{--c:{v}}}" for k, v in colors.items())
 
@@ -550,6 +734,14 @@ def main():
             elif r["level"] == "unit":
                 uedges.append((r["from"], r["to"], r["strands"].split("|") if r["strands"] else []))
 
+    exams = load("exams.json") if (ROOT / "data" / "exams.json").exists() else []
+    items = load("exam_items.json") if (ROOT / "data" / "exam_items.json").exists() else []
+    EXS = {e["id"]: e for e in exams}
+
+    def ilabel(i):
+        sub = f"{i['area']} 공통" if i["subject"] == "공통" else (i["subject"] if i["subject"] != i["area"] else i["area"])
+        return f"{EXS[i['exam']]['short']} {sub} {i['no']}번"
+
     D = {d["id"]: d for d in domains}
     order = {}
     for d in domains:
@@ -571,7 +763,7 @@ def main():
     def unit_out(u, with_std):
         o = {"id": u["id"], "s": u["subject_id"], "name": u["name"], "idx": u["index"], "n": len(u["standards"]),
              "strands": u["strands"], "pre": u["prerequisites"], "nxt": u["next"],
-             "sum": u["summary"], "tr": u["tracks"]}
+             "sum": u["summary"], "tr": u["tracks"], "ex": u.get("exams", [])}
         if with_std:
             o["stds"] = u["standards"]
         return o
@@ -608,8 +800,10 @@ def main():
                         + [subj_out(S[x], False) | {"pre": [], "next": [], "units": [], "x": 1} for x in sorted(extra)],
             "units": [unit_out(U[u], u in my_units) for u in sorted(unit_ids, key=lambda x: (order[U[x]["subject_id"]], U[x]["index"], x))],
             "standards": [{"k": s["key"], "c": s["code"], "u": s["unit_id"], "t": s["content"], "ord": s["order"],
-                           "pre": s["prerequisites"], "dep": s["dependents"], "g": s["typical_grade"]}
+                           "pre": s["prerequisites"], "dep": s["dependents"], "g": s["typical_grade"], "ex": s.get("exams", [])}
                           for s in stds if s["subject_id"] in mine_ids],
+            "items": [{"id": i["id"], "l": ilabel(i), "de": i["desc"], "tr": i["tracks"]}
+                      for i in items if set(i["units"]) & unit_ids],
             "sedges": [e for e in sedges if e["f"] in sub_ids and e["t"] in sub_ids and (e["f"] in mine_ids or e["t"] in mine_ids)],
             "strands": [{"name": k, "edges": v} for k, v in strands.items()],
             "tracks": [{"name": t["name"], "desc": t["desc"], "units": t["units"]} for t in d["tracks"]],
@@ -633,13 +827,13 @@ def main():
 <span id="stdnote" class="note" style="color:var(--ink-3)"></span></div>
 <div class="scroller"><div id="stdmap"></div></div></section>"""
         body = f"""<main class="page d-{did}">
-<p class="crumb"><a href="index.html">전체 노선도</a></p>
+<p class="crumb"><a href="index.html">전체 노선도</a> · <a href="기출.html#n={urllib.parse.quote('d:' + did)}">{d['name']} 기출 찾기</a></p>
 <div class="title"><span class="bar"></span><h1>{d['name']} 노선도</h1></div>
 {exam_html}
 <div class="facts"><span>과목 <b>{len(mine)}</b>개</span><span>단원 <b>{n_units}</b>개</span><span>성취기준 <b>{n_std}</b>개</span></div>
 {LEGEND.format(d=did)}
 <section id="lanes"><h2>세부 분류별 학년 흐름</h2>
-<p class="lead">영역을 한 단계 더 나눈 세부 분류마다 한 줄씩, 학년 단계별로 배우는 단원을 놓았습니다. 같은 이름의 단원(예: 국어 '읽기')도 학년마다 무엇을 배우는지 아래 줄의 핵심 내용으로 비교할 수 있습니다. 단원을 누르면 그 세부 분류 안에서 앞뒤로 이어지는 단원이 밝게 남고, 성취기준이 열립니다.</p>
+<p class="lead">영역을 한 단계 더 나눈 세부 분류마다 한 줄씩, 학년 단계별로 배우는 단원을 놓았습니다. 같은 이름의 단원(예: 국어 '읽기')도 학년마다 무엇을 배우는지 아래 줄의 핵심 내용으로 비교할 수 있습니다. 단원을 누르면 그 세부 분류 안에서 앞뒤로 이어지는 단원이 밝게 남고, 성취기준과 관련 기출 문항이 열립니다. '기출' 표시는 그 단원으로 분류된 수능 문항 수입니다.</p>
 <div class="scroller"><div id="lanemap"></div></div></section>
 <section id="subjects"><h2>과목 노선도</h2>
 <p class="lead">왼쪽에서 오른쪽으로 학년이 올라갑니다. 같은 구간 안에서는 왼쪽 열을 먼저 배웁니다(예: 공통수학1 다음 공통수학2). 역을 누르면 그 과목 앞뒤로 이어지는 과목만 밝게 남고, 오른쪽에 자세한 내용이 열립니다.</p>
@@ -675,6 +869,9 @@ def main():
                     f'<span>{"출제: " + ", ".join(exam) if exam else d["suneung"]}</span>'
                     f'<em>과목 {len(mine)}개, 성취기준 {sum(s["n_standards"] for s in mine)}개</em></li>')
     n_std = len(stds)
+    exam_section = (f'<h2>기출문제 분류</h2><p class="lead">{", ".join(e["name"] for e in exams)} 문항 {len(items)}개를 '
+                    f'영역 › 세부 분류 › 과목·단원 › 성취기준으로 분류했습니다. 분야를 고르면 관련 기출을 모아 볼 수 있습니다.</p>'
+                    f'<p><a class="pill" style="--c:var(--ink)" href="기출.html">기출 찾기</a></p>') if items else ""
     body = f"""<main class="page">
 <h1>초1부터 수능까지, 교육과정 노선도</h1>
 <p class="lead">2022 개정 교육과정의 과목 {len(subjects)}개를 2028학년도 수능 영역별 노선으로 그렸습니다. 한 줄이 하나의 영역이고, 왼쪽에서 오른쪽으로 학년이 올라갑니다. 역(과목)을 누르면 그 과목의 앞뒤로 이어지는 과목이 밝게 남고, 다른 영역으로 넘어가는 연결도 회색 점선으로 나타납니다. 영역 이름 아래는 그 영역의 세부 분류이며, 영역 노선도에서 세부 분류별로 학년마다 무엇을 배우는지 볼 수 있습니다.</p>
@@ -684,6 +881,7 @@ def main():
 <h2>영역별 노선도</h2>
 <p class="lead">영역마다 모든 과목, 단원 계통, 과목별 단원 목록을 자세히 볼 수 있습니다.</p>
 <ul class="lines">{''.join(rows)}</ul>
+{exam_section}
 <h2>2028학년도 수능 영역과 출제 과목</h2>
 <table><thead><tr><th>영역</th><th>출제 과목</th><th>문항과 시간</th><th>평가</th></tr></thead><tbody>
 <tr><td>국어</td><td>화법과 언어, 독서와 작문, 문학 (모두 공통 응시)</td><td>45문항, 80분</td><td>상대평가</td></tr>
@@ -697,7 +895,53 @@ def main():
 {FOOT.format(blob=REPO_BLOB)}
 </main>"""
     (out_dir / "index.html").write_text(html_page("초1부터 수능까지, 교육과정 노선도", body, data, INDEX_JS), encoding="utf-8")
-    print(f"site/: {len(domains) + 1}개 HTML")
+
+    # ---- 기출 찾기 ----
+    if items:
+        area_order = ["국어", "수학", "영어", "한국사", "사회탐구", "과학탐구", "직업탐구", "제2외국어/한문"]
+        areas = []
+        for a in area_order:
+            subs = []
+            for i in items:
+                if i["area"] == a and i["subject"] not in subs:
+                    subs.append(i["subject"])
+            if subs:
+                areas.append({"a": a, "subs": subs})
+        used_u = sorted({u for i in items for u in i["units"]},
+                        key=lambda x: ([d["id"] for d in domains].index(U[x]["domain"]), order[U[x]["subject_id"]], U[x]["index"], x))
+        used_s = {k for i in items for k in i["standards"]}
+        stdmap = {s_["key"]: s_ for s_ in stds}
+        data = {
+            "blob": REPO_BLOB, "pages": pages,
+            "exams": [{"id": e["id"], "short": e["short"], "name": e["name"], "n": e["n_items"]} for e in exams],
+            "domains": [{"id": d["id"], "name": d["name"], "tracks": [t["name"] for t in d["tracks"]]} for d in domains],
+            "areas": areas,
+            "units": {u: {"n": U[u]["name"], "s": U[u]["subject_id"], "d": U[u]["domain"], "tr": U[u]["tracks"]} for u in used_u},
+            "subjects": {sid: {"n": S[sid]["name"]} for sid in sorted({U[u]["subject_id"] for u in used_u})},
+            "stds": {k: {"c": stdmap[k]["code"], "t": stdmap[k]["content"], "u": stdmap[k]["unit_id"], "o": i_}
+                     for i_, k in enumerate(sorted(used_s, key=lambda k: (stdmap[k]["unit_id"], stdmap[k]["order"], k)))},
+            "items": [{"id": i["id"], "e": i["exam"], "a": i["area"], "s": i["subject"], "rg": i["range"], "set": i["set"],
+                       "no": i["no"], "p": i["points"], "ans": i["answer"], "ty": i["type"], "de": i["desc"], "u": i["units"],
+                       "st": i["standards"], "tr": i["tracks"], "dm": i["domains"], "nt": i["note"], "x28": i["exam2028"],
+                       "doc": i["doc"], "paper": i["paper"], "key": i["key"]} for i in items],
+        }
+        n28 = sum(1 for i in items if i["exam2028"])
+        ex_names = ", ".join(e["name"] for e in exams)
+        body = f"""<main class="page">
+<p class="crumb"><a href="index.html">전체 노선도</a></p>
+<h1>기출문제 분류</h1>
+<p class="lead">{ex_names} 문항을 2022 개정 교육과정 기준으로 분류했습니다. 왼쪽에서 분야(영역 › 세부 분류 › 과목·단원 › 성취기준)를 고르면 그 분야의 문항이 모이고, 문항을 누르면 어떤 분야로 분류됐는지와 평가원 원본 문제지 링크가 열립니다. 문제 원문은 싣지 않았습니다.</p>
+<div class="facts"><span>시험 <b>{len(exams)}</b>개</span><span>문항 <b>{len(items)}</b>개</span><span>2028 수능 출제 과목 범위 <b>{n28}</b>문항</span></div>
+<div id="exams" class="chips" role="group" aria-label="시험 고르기"></div>
+<div class="controls"><label>시험 영역·과목 <select id="area"></select></label>
+<input id="q" class="search" type="search" placeholder="핵심 내용·유형 검색 (예: 수열, 빈칸)" aria-label="문항 검색">
+<label class="toggle" style="margin:0"><input type="checkbox" id="only28">2028 수능 출제 과목 범위만</label></div>
+<div class="xp"><nav id="tree" class="tree" aria-label="분야 고르기"></nav><section id="list" aria-live="polite"></section></div>
+<footer>문항 정보는 한국교육과정평가원이 공개한 문제지·정답표(홀수형)를 바탕으로 하며, 문제의 저작권은 한국교육과정평가원에 있습니다.
+핵심 내용 요약과 2022 개정 교육과정 기준 분류는 <a href="{REPO_BLOB}exams/README.md">이 저장소</a>가 작성한 것입니다. 2015 개정 교육과정으로 출제된 시험이므로 2022 교육과정에서 빠지거나 옮겨진 내용은 비고에 적었습니다.</footer>
+</main>"""
+        (out_dir / "기출.html").write_text(html_page("기출문제 분류 — 교육과정 지도", body, data, EXAM_JS), encoding="utf-8")
+    print(f"site/: {len(domains) + 1 + (1 if items else 0)}개 HTML")
 
 
 if __name__ == "__main__":

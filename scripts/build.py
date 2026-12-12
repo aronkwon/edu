@@ -18,6 +18,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import curriculum_config as cfg  # noqa: E402
 import detail_config as dcfg  # noqa: E402
+import exams as exm  # noqa: E402
+
+EXAM = {"items": {}, "exams": {}}
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_COMMIT = "817c725d96c68eb8afa33d6ac295b0eb3b7fb3f0"
@@ -591,6 +594,9 @@ def render_subject(subjects, units, std_by_key, sid, out=None):
             L.append("- **선수 단원**: " + " / ".join(unit_link(subjects, units, p, f) for p in pv))
         if nx:
             L.append("- **후속 단원**: " + " / ".join(unit_link(subjects, units, n, f) for n in nx))
+        if u.get("exams"):
+            L.append(f"- **기출 문항** ({len(u['exams'])}): " + exm.compact_refs_md(
+                [EXAM["items"][x] for x in u["exams"]], EXAM["exams"], f, rel))
         if u["application_notes"]:
             L.append(f"- <details><summary>적용 시 고려사항</summary>{esc_block(u['application_notes'])}</details>")
         L.append("")
@@ -608,6 +614,8 @@ def render_subject(subjects, units, std_by_key, sid, out=None):
                     meta.append("후속: " + ", ".join(f"`{std_by_key[d]['code']}`" for d in st["dependents"]))
             if st["code"] in cfg.MATH_M_GRADE:
                 meta.append(f"참고 학년: {cfg.MATH_M_GRADE[st['code']]}")
+            if st.get("exams"):
+                meta.append("기출: " + exm.compact_refs_md([EXAM["items"][x] for x in st["exams"]], EXAM["exams"], f, rel).replace("<br>", " / "))
             if meta:
                 L.append("  - " + " · ".join(meta))
             if st["explanation"]:
@@ -734,14 +742,25 @@ def render_domain_readme(subjects, units, unit_edges, subj_edges, dom, stats):
         tu = track_units(subjects, units, f"{dom}/{t}")
         L.append(f"### {t}\n")
         L.append(f"{desc}\n")
-        L.append("| 학년 단계 | 과목 · 단원 | 핵심 내용 | 성취기준 |\n|---|---|---|---|")
+        L.append("| 학년 단계 | 과목 · 단원 | 핵심 내용 | 성취기준 | 기출 |\n|---|---|---|---|---|")
         for uid in tu:
             u = units[uid]
             sub = subjects[u["subject_id"]]
             other = "" if sub["domain"] == dom else " _(다른 영역)_"
             badge = " 🎯" if sub["suneung_2028"] == "출제" and sub["domain"] == dom else ""
             L.append(f"| {sub['stage'].replace('_', ' ')} | {unit_link(subjects, units, uid, f)}{badge}{other} | "
-                     f"{esc(u['summary'])} | {len(u['standards'])} |")
+                     f"{esc(u['summary'])} | {len(u['standards'])} | {len(u.get('exams', [])) or ''} |")
+        L.append("")
+    track_items = {t: [i for i in EXAM["items"].values() if f"{dom}/{t}" in i["tracks"]] for t, _ in dcfg.TRACKS[dom]}
+    if any(track_items.values()):
+        L.append("## 세부 분류별 기출 문항\n")
+        L.append("수능·모의고사 문항을 2022 개정 교육과정 기준으로 분류한 결과입니다. 번호를 누르면 문항 분류표로 갑니다. "
+                 "전체 목록은 [기출문제 분류](" + rel(f, "exams/README.md") + ")에 있습니다.\n")
+        L.append("| 세부 분류 | 문항 | 기출 |\n|---|---|---|")
+        for t, _ in dcfg.TRACKS[dom]:
+            its = track_items[t]
+            if its:
+                L.append(f"| {t} | {len(its)} | {exm.compact_refs_md(its, EXAM['exams'], f, rel)} |")
         L.append("")
     L.append("## 과목 계통도\n")
     L.append("노란색 = 2028 수능 출제, 파란색 = 출제 과목으로 이어지는 기반 과목, 회색 = 심화·확장, 점선 상자 = 다른 영역 과목. "
@@ -830,6 +849,16 @@ def main():
     exam = derive(subjects, units, standards, subj_edges, unit_edges, std_edges)
     std_by_key = {s["key"]: s for s in standards}
 
+    # ---- 기출문제 분류 ----
+    exams, items, eerrs = exm.load(ROOT, subjects, units, std_by_key, {d: [t for t, _ in dcfg.TRACKS[d]] for d in DOMAIN_ORDER})
+    if eerrs:
+        print("\n".join("ERROR " + e for e in eerrs[:80]))
+        print(f"기출 분류 오류 {len(eerrs)}건")
+        sys.exit(1)
+    exm.attach(items, units, std_by_key)
+    EXAM["items"] = {i["id"]: i for i in items}
+    EXAM["exams"] = {e["id"]: e for e in exams}
+
     # ---- data ----
     (out / "data").mkdir(parents=True, exist_ok=True)
     domains_out = []
@@ -862,7 +891,8 @@ def main():
                 units_out.append({"id": uid, "subject_id": sid, "domain": u["domain"], "name": u["name"],
                                   "index": u["index"], "tracks": u["tracks"], "summary": u["summary"], "strands": u["strands"],
                                   "prerequisites": u.get("prev", []), "next": u.get("next", []),
-                                  "standards": u["standards"], "application_notes": u["application_notes"]})
+                                  "standards": u["standards"], "application_notes": u["application_notes"],
+                                  "exams": u["exams"]})
     (out / "data/units.json").write_text(json.dumps(units_out, ensure_ascii=False, indent=1), encoding="utf-8")
 
     std_out = []
@@ -872,7 +902,7 @@ def main():
                 s = std_by_key[k]
                 std_out.append({x: s[x] for x in ("key", "code", "domain", "subject_id", "unit_id", "area", "order",
                                                   "stage", "typical_grade", "suneung_2028", "content", "explanation",
-                                                  "prerequisites", "dependents", "source_book")})
+                                                  "prerequisites", "dependents", "source_book", "exams")})
     (out / "data/standards.json").write_text(json.dumps(std_out, ensure_ascii=False, indent=1), encoding="utf-8")
 
     with open(out / "data/edges.csv", "w", newline="", encoding="utf-8-sig") as fp:
@@ -885,7 +915,12 @@ def main():
         for e in std_edges:
             w.writerow(["standard", e["from"], e["to"], e["type"], "", "curated"])
 
+    exm.write_data(out, exams, items)
+
     # ---- markdown ----
+    exm.render(out, exams, items, subjects, units, std_by_key,
+               {d: {"name": DOMAIN[d]["name"], "tracks": [t for t, _ in dcfg.TRACKS[d]]} for d in DOMAIN_ORDER},
+               rel, lambda uid, f: unit_link(subjects, units, uid, f))
     for d in DOMAIN_ORDER:
         folder = out / "curriculum" / DOMAIN[d]["folder"]
         folder.mkdir(parents=True, exist_ok=True)
@@ -900,6 +935,7 @@ def main():
     stats = {
         "subjects": len(subjects), "units": len(units), "standards": len(standards),
         "subject_edges": len(subj_edges), "unit_edges": len(unit_edges), "standard_edges": len(std_edges),
+        "exams": len(exams), "exam_items": len(items),
         "by_domain": {d: {"subjects": len(cfg.SUBJECTS[d]),
                           "units": sum(len(subjects[x]["units"]) for x in cfg.SUBJECTS[d]),
                           "standards": sum(len(subjects[x]["standards"]) for x in cfg.SUBJECTS[d])} for d in DOMAIN_ORDER},
@@ -1013,6 +1049,8 @@ def render_root_readme(out, subjects, stats, _):
     L.append("| [전체 노선도](site/index.html) | 10개 영역 × 학년 단계, 과목 203개와 영역 간 연결 |")
     for d in DOMAIN_ORDER:
         L.append(f"| [{DOMAIN[d]['name']}](site/{DOMAIN[d]['folder']}.html) | 과목 {len(cfg.SUBJECTS[d])}개, 과목 노선도·단원 계통·과목별 단원 |")
+    if EXAM["items"]:
+        L.append(f"| [기출 찾기](site/기출.html) | 기출 {len(EXAM['items'])}문항을 분야(영역 › 세부 분류 › 과목·단원 › 성취기준)별로 모아 보기 |")
     L.append("\n보는 방법: 저장소를 내려받아 `site/index.html`을 브라우저로 여세요(인터넷이 연결되어 있으면 IBM Plex Sans KR 글꼴을 불러옵니다). "
              "GitHub 화면에서는 HTML 소스만 보입니다. 저장소를 공개로 바꾸고 Settings → Pages에서 `main` 브랜치의 `/ (root)`를 선택하면 "
              "`https://aronkwon.github.io/edu/site/`에서 바로 볼 수 있습니다. HTML은 `build.py`가 `data/`에서 함께 다시 만듭니다.\n")
@@ -1023,6 +1061,18 @@ def render_root_readme(out, subjects, stats, _):
         D = DOMAIN[d]
         L.append(f"| [{D['name']}](curriculum/{D['folder']}/README.md) | " + ", ".join(t for t, _ in dcfg.TRACKS[d]) + " |")
     L.append("")
+    if EXAM["items"]:
+        its = list(EXAM["items"].values())
+        L.append("## 기출문제 분류\n")
+        L.append("수능·모의고사 문항마다 2022 개정 교육과정 기준 분류(영역 › 세부 분류 › 과목·단원 › 성취기준)를 붙였습니다. "
+                 "문제 원문은 싣지 않고, 번호·배점·정답·유형·핵심 내용과 한국교육과정평가원 원본 링크를 기록합니다. "
+                 "과목 문서의 단원·성취기준마다 관련 기출이 연결되고, [기출 찾기](site/기출.html)에서 분야를 고르면 해당 문항을 모아 볼 수 있습니다.\n")
+        L.append("| 시험 | 문항 | 분류표 |\n|---|---|---|")
+        for e in EXAM["exams"].values():
+            n = sum(1 for i in its if i["exam"] == e["id"])
+            L.append(f"| {e['name']} | {n} | [exams/{exm.folder(e)}](exams/{exm.folder(e)}/README.md) |")
+        L.append("\n새 시험은 `exams/`에 CSV 한 파일(한 줄 = 한 문항)을 더하고 `exams/exams.json`에 등록한 뒤 다시 빌드하면 됩니다. "
+                 "자세한 작성 방법은 [exams/README.md](exams/README.md)에 있습니다.\n")
     L.append("## 2028학년도 수능 영역과 출제 과목\n")
     L.append("| 영역 | 출제 과목 (2022 개정 교육과정) | 문항·시간 | 평가 |\n|---|---|---|---|")
     L.append("| 국어 | 화법과 언어, 독서와 작문, 문학 (선택과목 없이 공통 응시) | 45문항 · 80분 | 상대평가 |")
@@ -1048,14 +1098,21 @@ def render_root_readme(out, subjects, stats, _):
     L.append("├── data/                         ← 기계 가독 데이터 (자동 생성)")
     L.append("│   ├── domains.json · subjects.json · units.json · standards.json")
     L.append("│   ├── edges.csv                 ← 모든 선후 관계 (과목·단원·성취기준)")
+    L.append("│   ├── exams.json · exam_items.json ← 기출 시험·문항 분류")
     L.append("│   └── stats.json")
+    L.append("├── exams/                        ← 기출문제 분류")
+    L.append("│   ├── exams.json                ← 시험 목록·평가원 원본 링크 (직접 관리)")
+    L.append("│   ├── 2027학년도_수능.csv       ← 문항 분류 원본, 한 줄 = 한 문항 (직접 관리)")
+    L.append("│   └── 2027학년도_수능/          ← 영역별 문항 분류표 (자동 생성)")
+    L.append("├── site/                         ← 노선도·기출 찾기 HTML (자동 생성)")
     L.append("├── content/                      ← 학습 콘텐츠를 쌓아 갈 곳 (성취기준 1개 = 파일 1개)")
     L.append("├── templates/                    ← 학습 콘텐츠 템플릿")
     L.append("└── scripts/")
     L.append("    ├── curriculum_config.py      ← 분류·관계를 사람이 관리하는 설정 파일")
     L.append("    ├── detail_config.py          ← 세부 분류·단원별 핵심 내용 설정 파일")
     L.append("    ├── build.py                  ← 원천 데이터 + 설정 → curriculum/, data/, docs/04 생성")
-    L.append("    ├── build_html.py             ← data/ → site/*.html (노선도)")
+    L.append("    ├── build_html.py             ← data/ → site/*.html (노선도·기출 찾기)")
+    L.append("    ├── exams.py                  ← 기출 분류 CSV 검증 → data/, exams/ 문서")
     L.append("    ├── validate.py               ← 참조 무결성·순환 검사")
     L.append("    └── scaffold_content.py       ← 콘텐츠 파일 뼈대 만들기")
     L.append("```\n")
