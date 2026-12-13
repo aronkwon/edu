@@ -582,15 +582,20 @@ def render(out, exams, items, subjects, units, std_by_key, domain_info, rel):
     L.append("빌드(`python3 scripts/build.py`)할 때 성취기준·단원·세부 분류가 실제로 있는지, 파일 이름과 번호가 맞는지, "
              "배점 합계가 만점과 같은지 검사합니다.\n")
     L.append("## 문항 원문 (내 컴퓨터에만)\n")
-    L.append("문제지의 저작권은 한국교육과정평가원(지문은 원저작자)에 있어 이 저장소에는 원문을 올리지 않습니다. "
-             "평가원 문제지 PDF를 `exams/_원문/<시험>/pdf/`에 넣고 `python3 scripts/split_papers.py`를 실행하면 "
-             "`exams/_원문/<시험>/<영역>/`에 문항별 이미지(`.png`)·텍스트(`.txt`)·미리보기(`.md`)가 생깁니다. "
-             "이 폴더는 `.gitignore`로 저장소에서 빠지며, 기출 찾기 HTML은 원문이 있으면 문항 그림을 함께 보여 줍니다.\n")
+    L.append("문제지 저작권은 한국교육과정평가원(지문은 원저작자)에 있어 이 저장소에는 원문을 싣지 않습니다. "
+             "대신 문항별 **좌표**(`exams/<시험>/crops.json`)만 두고, 원문은 각자 받은 PDF에서 잘라 씁니다.\n")
+    L.append("1. 평가원 누리집에서 문제지 PDF를 직접 받아 `exams/_원문/<시험 폴더>/pdf/`에 넣습니다(파일 이름은 상관없음).")
+    L.append("2. `pip install pymupdf` 후 `python3 scripts/crop_papers.py`를 실행합니다.")
+    L.append("3. `exams/_원문/<시험 폴더>/<영역>/`에 문항별 그림(`.png`)·텍스트(`.txt`)·미리보기(`.md`)가 생기고, "
+             "`exams/_원문/<시험 폴더>/README.md`에 전체 목록이 만들어집니다. 기출 찾기 HTML은 원문 그림을 자동으로 보여 줍니다.\n")
+    L.append("`crops.json`이 없으면 레이아웃(2단, `1.` 번호, `[1~3]` 지문 머리)을 읽어 좌표를 만들고 저장합니다. "
+             "어긋난 문항은 `crops.json`의 숫자(쪽, x0, y0, x1, y1)를 고쳐 다시 실행하면 되고, `--detect`로 처음부터 다시 잡을 수 있습니다. "
+             "`exams/_원문/`은 `.gitignore`로 저장소에서 빠집니다.\n")
     L.append("## 새 시험 더하기\n")
     L.append("1. `exams/exams.json`에 시험 정보(폴더 이름, 영역별 과목 순서, 평가원 링크)를 더합니다.")
     L.append("2. 문항 분류는 표로 한꺼번에 적는 것이 편합니다. `data/exam_items.csv`와 같은 열의 CSV를 만들고 "
              "`python3 scripts/exam_tools.py import 새시험.csv`를 실행하면 문항 파일이 만들어집니다(이미 있는 파일은 머리말만 고치고 본문 메모는 그대로 둡니다).")
-    L.append("3. `python3 scripts/build.py`로 문서·연결표·HTML을 다시 만들고, 문제지 PDF가 있으면 `split_papers.py`로 원문을 나눕니다.")
+    L.append("3. `python3 scripts/build.py`로 문서·연결표·HTML을 다시 만들고, 문제지 PDF가 있으면 `crop_papers.py`로 원문을 자릅니다.")
     L.append("\n모든 문항을 한 표로 보려면 `data/exam_items.csv`(자동 생성)를 스프레드시트로 여세요. 연결 관계만 필요하면 `data/exam_links.csv`를 쓰면 됩니다.\n")
     L.append("## 주의\n")
     L.append("핵심 내용과 분류는 이 저장소가 작성한 것입니다. 2015 개정 교육과정으로 출제된 시험은 2022 과목에 대응시켰고, "
