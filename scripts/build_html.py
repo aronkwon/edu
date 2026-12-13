@@ -149,6 +149,12 @@ text-align:left;cursor:pointer;transition:opacity .15s}
 .qnote{display:block;font-size:12.5px;color:var(--ink-3);margin-top:4px}
 .search{font:inherit;font-size:14px;padding:6px 12px;border-radius:8px;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink);width:min(320px,100%)}
 .empty{color:var(--ink-2);padding:24px 0}
+.tg2.cd.rl{font-weight:400}
+.orig{margin:0 0 14px}
+.orig img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:8px;background:#fff}
+.orig figcaption{font-size:12.5px;color:var(--ink-2);margin-top:4px}
+details.orig summary{cursor:pointer;font-size:13.5px;color:var(--ink-2);margin-bottom:6px}
+.drawer li b{font-size:12px;color:var(--ink-2);font-weight:600}
 @media (max-width:860px){.xp{grid-template-columns:1fr}.tree{position:static;max-height:60vh}}
 .map.small .st .sub{font-size:11px}
 /* 칩 */
@@ -353,7 +359,9 @@ const EXI=new Map((D.items||[]).map(i=>[i.id,i]));
 function exN(u,tk){return (u.ex||[]).filter(x=>{const i=EXI.get(x);return i&&i.tr.includes(tk)}).length}
 function examList(ids,nodeKey){
   if(!ids||!ids.length)return'';
-  return `<h5>기출 문항 ${ids.length}개</h5><ol>${ids.map(x=>{const i=EXI.get(x);return i?`<li><a href="기출.html#q=${encodeURIComponent(x)}">${esc(i.l)}</a> ${esc(i.de)}</li>`:''}).join('')}</ol>`+
+  const MAX=10;
+  return `<h5>기출 문항 ${ids.length}개</h5><ol>${ids.slice(0,MAX).map(x=>{const i=EXI.get(x);return i?`<li><a href="기출.html#q=${encodeURIComponent(x)}">${esc(i.l)}</a> ${esc(i.de)}</li>`:''}).join('')}</ol>`+
+    (ids.length>MAX?`<p class="note">외 ${ids.length-MAX}개</p>`:'')+
     `<div class="links"><a href="기출.html#n=${encodeURIComponent(nodeKey)}">기출 찾기에서 모아 보기</a></div>`;
 }
 const PAGES=D.pages;
@@ -570,14 +578,16 @@ function match(i,k){
   const t=k[0],v=k.slice(2);
   if(t==='d')return i.dm.includes(v);
   if(t==='t')return i.tr.includes(v);
-  if(t==='u'){const [tr,u]=split(v);return i.u.includes(u)&&(tr==='*'||i.tr.includes(tr))}
-  if(t==='s'){const [tr,st]=split(v);return i.st.includes(st)&&(tr==='*'||i.tr.includes(tr))}
+  if(t==='u'){const [tr,u]=split(v);return (i.u.includes(u)||i.ru.includes(u))&&(tr==='*'||i.tr.includes(tr)||i.ru.includes(u))}
+  if(t==='s'){const [tr,st]=split(v);return (i.st.includes(st)||i.rel.includes(st))&&(tr==='*'||i.tr.includes(tr)||i.rel.includes(st))}
+  if(t==='c')return i.cc.includes(v);
   return false;
 }
 function pathOf(k){
   if(k==='all')return '전체 분야';
   const t=k[0],v=k.slice(2);
   if(t==='d')return DN[v];
+  if(t==='c')return `개념 › ${v}`;
   if(t==='t'){const [d,n]=v.split('/');return `${DN[d]} › ${n}`}
   if(t==='u'||t==='s'){const [tr,x]=split(v);const u=t==='u'?x:T[x].u;
     const head=tr==='*'?DN[U[u].d]:pathOf('t:'+tr);
@@ -585,7 +595,7 @@ function pathOf(k){
     return t==='u'?`${head} › ${uu}`:`${head} › ${uu} › ${T[x].c}`}
   return '';
 }
-function domOf(k){if(k==='all')return '';const v=k.slice(2);if(k[0]==='d')return v;if(k[0]==='t')return v.split('/')[0];
+function domOf(k){if(k==='all'||k[0]==='c')return '';const v=k.slice(2);if(k[0]==='d')return v;if(k[0]==='t')return v.split('/')[0];
   const [tr,x]=split(v);if(tr!=='*')return tr.split('/')[0];return U[k[0]==='u'?x:T[x].u].d}
 function tn(k,label,n,lv,open,tx){
   return `<button type="button" class="tn lv${lv}" data-k="${esc(k)}" aria-pressed="${sel===k}"${lv>0&&lv<4?` aria-expanded="${open}"`:''}><span class="lb">${label}${tx?`<span class="tx">${esc(tx)}</span>`:''}</span><small>${n}</small></button>`;
@@ -602,17 +612,17 @@ function renderTree(){
       const inT=sel==='t:'+tk||sel.startsWith('u:'+tk+'|')||sel.startsWith('s:'+tk+'|')||((sel.startsWith('u:*|')||sel.startsWith('s:*|'))&&ti.some(i=>match(i,sel)));
       h+=tn('t:'+tk,esc(t),ti.length,2,inT);
       if(!inT)continue;
-      const us=[];for(const i of ti)for(const u of i.u)if(U[u].tr.includes(tk)&&!us.includes(u))us.push(u);
+      const us=[];for(const i of ti)for(const u of i.u.concat(i.ru))if(U[u].tr.includes(tk)&&!us.includes(u))us.push(u);
       us.sort((a,b)=>UORD[a]-UORD[b]);
       for(const u of us){
-        const ui=ti.filter(i=>i.u.includes(u)), uk='u:'+tk+'|'+u;
+        const ui=ti.filter(i=>i.u.includes(u)||i.ru.includes(u)), uk='u:'+tk+'|'+u;
         const sv=sel[0]==='s'?split(sel.slice(2))[1]:'';
         const uopen=sel===uk||sel==='u:*|'+u||(sv&&T[sv].u===u);
         h+=tn(uk,`${esc(S[U[u].s].n)} · ${esc(U[u].n)}`,ui.length,3,uopen);
         if(!uopen)continue;
-        const ss=[];for(const i of ui)for(const x of i.st)if(T[x].u===u&&!ss.includes(x))ss.push(x);
+        const ss=[];for(const i of ui)for(const x of i.st.concat(i.rel))if(T[x].u===u&&!ss.includes(x))ss.push(x);
         ss.sort((a,b)=>T[a].o-T[b].o);
-        for(const x of ss)h+=tn('s:'+tk+'|'+x,esc(T[x].c),ui.filter(i=>i.st.includes(x)).length,4,false,T[x].t);
+        for(const x of ss)h+=tn('s:'+tk+'|'+x,esc(T[x].c),ui.filter(i=>i.st.includes(x)||i.rel.includes(x)).length,4,false,T[x].t);
       }
     }
     h+='</div>';
@@ -622,7 +632,7 @@ function renderTree(){
 function row(i){
   const tr=i.tr.map(t=>{const [d,n]=t.split('/');return `<span class="tg2 d-${d}">${esc(n)}</span>`}).join('');
   const un=i.u.map(u=>`<span class="tg2 un">${esc(S[U[u].s].n)} · ${esc(U[u].n)}</span>`).join('');
-  const cd=i.st.map(x=>`<span class="tg2 cd">${esc(T[x].c)}</span>`).join('');
+  const cd=i.st.map(x=>`<span class="tg2 cd">${esc(T[x].c)}</span>`).join('')+i.rel.map(x=>`<span class="tg2 cd rl">관련 ${esc(T[x].c)}</span>`).join('');
   const x28=i.x28?`<span class="tg2 x28 d-${i.dm[0]}">2028 출제 과목 범위</span>`:'';
   const meta=[i.p?i.p+'점':'',i.ans?'정답 '+i.ans:''].filter(Boolean).join(' · ');
   return `<button type="button" class="qr${curQ===i.id?' on':''}" data-q="${esc(i.id)}"><span class="qn"><b>${i.no}</b><small>${meta}</small></span>`+
@@ -653,11 +663,15 @@ function showItem(id){
   const go=(k,l,d)=>`<button type="button" class="go d-${d}" data-k="${esc(k)}">${l}</button>`;
   const tr=i.tr.map(t=>go('t:'+t,esc(t.replace('/',' › ').replace(t.split('/')[0],DN[t.split('/')[0]])),t.split('/')[0])).join('');
   const un=i.u.map(u=>go('u:*|'+u,`${esc(S[U[u].s].n)} · ${esc(U[u].n)}`,U[u].d)+`<a class="note" href="${D.pages[U[u].d]}" style="font-size:12.5px">노선도</a><br>`).join('');
-  const st=i.st.length?`<h5>성취기준 (2022 개정)</h5><ol>${i.st.map(x=>`<li><code>${esc(T[x].c)}</code>${esc(T[x].t)} ${go('s:*|'+x,'이 성취기준의 기출',U[T[x].u].d)}</li>`).join('')}</ol>`:'';
-  const links=[i.paper?`<a href="${esc(i.paper)}" target="_blank" rel="noopener">평가원 문제지 (PDF)</a>`:'',i.key?`<a href="${esc(i.key)}" target="_blank" rel="noopener">평가원 정답표 (PDF)</a>`:'',`<a href="${D.blob}${i.doc}" target="_blank" rel="noopener">분류표 문서 (GitHub)</a>`].join('');
+  const sli=(x,role)=>`<li><code>${esc(T[x].c)}</code>${role?`<b>${role}</b> `:''}${esc(T[x].t)} ${go('s:*|'+x,'이 성취기준의 기출',U[T[x].u].d)}</li>`;
+  const st=i.st.length||i.rel.length?`<h5>성취기준 (2022 개정)</h5><ol>${i.st.map(x=>sli(x,'')).join('')}${i.rel.map(x=>sli(x,'관련')).join('')}</ol>`:'';
+  const cc=i.cc.length?`<h5>개념</h5>${i.cc.map(c=>go('c:'+c,esc(c),i.dm[0]||'BASE')).join('')}`:'';
+  const img=`<figure class="orig" hidden><img alt="${esc(ilab(i))} 원문" src="../${i.img}.png" onload="origOk(this)" onerror="this.parentNode.remove()"><figcaption><a href="../${i.img}.png" target="_blank">크게 보기</a> · <a href="../${i.img}.txt" target="_blank">텍스트</a></figcaption></figure>`+
+    (i.pas?`<details class="orig" hidden><summary>지문 보기</summary><img alt="지문" src="../${i.pas}.png" onload="origOk(this)" onerror="this.closest('details').remove()"></details>`:'');
+  const links=[i.paper?`<a href="${esc(i.paper)}" target="_blank" rel="noopener">평가원 문제지 (PDF)</a>`:'',i.key?`<a href="${esc(i.key)}" target="_blank" rel="noopener">평가원 정답표 (PDF)</a>`:'',`<a href="../${i.doc}" target="_blank">문항 파일 (내 컴퓨터)</a>`,`<a href="${D.blob}${i.doc}" target="_blank" rel="noopener">문항 파일 (GitHub)</a>`].join('');
   openDrawer(i.dm[0]||'BASE',esc(ilab(i)),[i.p?i.p+'점':'',i.ans?'정답 '+i.ans:'',i.ty].filter(Boolean).map(esc).join(' · '),
-    `<h5>핵심 내용</h5><p>${esc(i.de)}</p>${i.set?`<p class="note">${esc(i.set)}</p>`:''}${i.rg&&i.rg!==i.s?`<p class="note">출제 범위: ${esc(i.rg)}</p>`:''}`+
-    `<h5>세부 분류</h5>${tr}<h5>2022 과목 · 단원</h5>${un}${st}${i.nt?`<h5>비고</h5><p class="note">${esc(i.nt)}</p>`:''}`+
+    img+`<h5>핵심 내용</h5><p>${esc(i.de)}</p>${i.set?`<p class="note">${esc(i.set)}</p>`:''}${i.rg&&i.rg!==i.s?`<p class="note">출제 범위: ${esc(i.rg)}</p>`:''}`+
+    `<h5>세부 분류</h5>${tr}<h5>2022 과목 · 단원</h5>${un}${st}${cc}${i.nt?`<h5>비고</h5><p class="note">${esc(i.nt)}</p>`:''}`+
     (i.x28?'<p class="note">2028 수능 출제 과목에 속하는 단원으로 분류된 문항입니다.</p>':'')+`<div class="links">${links}</div>`);
 }
 document.addEventListener('click',ev=>{
@@ -684,6 +698,7 @@ function fromHash(){const h=decodeURIComponent(location.hash.slice(1));
   if(h.startsWith('q=')){const id=h.slice(2);const i=ITM.get(id);if(i){showItem(id);const b=document.querySelector(`.qr[data-q="${CSS.escape(id)}"]`);b&&b.scrollIntoView({block:'center'})}}
 }
 fromHash();window.addEventListener('hashchange',fromHash);
+function origOk(im){const b=im.closest('.orig');b.hidden=false;const n=document.getElementById('orignote');n&&n.remove()}
 window.onEscape=()=>{curQ=null;document.querySelectorAll('.qr.on').forEach(b=>b.classList.remove('on'))};
 """
 
@@ -907,9 +922,9 @@ def main():
                     subs.append(i["subject"])
             if subs:
                 areas.append({"a": a, "subs": subs})
-        used_u = sorted({u for i in items for u in i["units"]},
+        used_u = sorted({u for i in items for u in i["units"] + i["rel_units"]},
                         key=lambda x: ([d["id"] for d in domains].index(U[x]["domain"]), order[U[x]["subject_id"]], U[x]["index"], x))
-        used_s = {k for i in items for k in i["standards"]}
+        used_s = {k for i in items for k in i["standards"] + i["related"]}
         stdmap = {s_["key"]: s_ for s_ in stds}
         data = {
             "blob": REPO_BLOB, "pages": pages,
@@ -922,15 +937,16 @@ def main():
                      for i_, k in enumerate(sorted(used_s, key=lambda k: (stdmap[k]["unit_id"], stdmap[k]["order"], k)))},
             "items": [{"id": i["id"], "e": i["exam"], "a": i["area"], "s": i["subject"], "rg": i["range"], "set": i["set"],
                        "no": i["no"], "p": i["points"], "ans": i["answer"], "ty": i["type"], "de": i["desc"], "u": i["units"],
-                       "st": i["standards"], "tr": i["tracks"], "dm": i["domains"], "nt": i["note"], "x28": i["exam2028"],
-                       "doc": i["doc"], "paper": i["paper"], "key": i["key"]} for i in items],
+                       "st": i["standards"], "rel": i["related"], "ru": i["rel_units"], "cc": i["concepts"],
+                       "tr": i["tracks"], "dm": i["domains"], "nt": i["note"], "x28": i["exam2028"],
+                       "doc": i["doc"], "img": i["local"], "pas": i["passage"], "paper": i["paper"], "key": i["key"]} for i in items],
         }
         n28 = sum(1 for i in items if i["exam2028"])
         ex_names = ", ".join(e["name"] for e in exams)
         body = f"""<main class="page">
 <p class="crumb"><a href="index.html">전체 노선도</a></p>
 <h1>기출문제 분류</h1>
-<p class="lead">{ex_names} 문항을 2022 개정 교육과정 기준으로 분류했습니다. 왼쪽에서 분야(영역 › 세부 분류 › 과목·단원 › 성취기준)를 고르면 그 분야의 문항이 모이고, 문항을 누르면 어떤 분야로 분류됐는지와 평가원 원본 문제지 링크가 열립니다. 문제 원문은 싣지 않았습니다.</p>
+<p class="lead">{ex_names} 문항을 2022 개정 교육과정 기준으로 분류했습니다. 왼쪽에서 분야(영역 › 세부 분류 › 과목·단원 › 성취기준)를 고르면 그 분야의 문항이 모이고, 문항을 누르면 어떤 분야로 분류됐는지와 문항 원문 그림이 열립니다. 원문 그림은 내 컴퓨터의 <code>exams/_원문</code>에서 불러오며(저장소에는 없음), 없으면 평가원 원본 문제지 링크를 쓰세요.</p>
 <div class="facts"><span>시험 <b>{len(exams)}</b>개</span><span>문항 <b>{len(items)}</b>개</span><span>2028 수능 출제 과목 범위 <b>{n28}</b>문항</span></div>
 <div id="exams" class="chips" role="group" aria-label="시험 고르기"></div>
 <div class="controls"><label>시험 영역·과목 <select id="area"></select></label>

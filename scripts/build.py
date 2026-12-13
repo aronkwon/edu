@@ -595,8 +595,9 @@ def render_subject(subjects, units, std_by_key, sid, out=None):
         if nx:
             L.append("- **후속 단원**: " + " / ".join(unit_link(subjects, units, n, f) for n in nx))
         if u.get("exams"):
-            L.append(f"- **기출 문항** ({len(u['exams'])}): " + exm.compact_refs_md(
-                [EXAM["items"][x] for x in u["exams"]], EXAM["exams"], f, rel))
+            n_rel = len(u["exams"]) - u["exam_core"]
+            L.append(f"- **기출 문항**: {u['exam_core']}개" + (f" (관련 {n_rel}개 더)" if n_rel else "")
+                     + f" → [연결표]({rel(f, exm.conn_path(s), u['anchor'])})")
         if u["application_notes"]:
             L.append(f"- <details><summary>적용 시 고려사항</summary>{esc_block(u['application_notes'])}</details>")
         L.append("")
@@ -615,7 +616,7 @@ def render_subject(subjects, units, std_by_key, sid, out=None):
             if st["code"] in cfg.MATH_M_GRADE:
                 meta.append(f"참고 학년: {cfg.MATH_M_GRADE[st['code']]}")
             if st.get("exams"):
-                meta.append("기출: " + exm.compact_refs_md([EXAM["items"][x] for x in st["exams"]], EXAM["exams"], f, rel).replace("<br>", " / "))
+                meta.append(f"[기출 {len(st['exams'])}]({rel(f, exm.conn_path(s), 's-' + st['code'].strip('[]'))})")
             if meta:
                 L.append("  - " + " · ".join(meta))
             if st["explanation"]:
@@ -753,14 +754,26 @@ def render_domain_readme(subjects, units, unit_edges, subj_edges, dom, stats):
         L.append("")
     track_items = {t: [i for i in EXAM["items"].values() if f"{dom}/{t}" in i["tracks"]] for t, _ in dcfg.TRACKS[dom]}
     if any(track_items.values()):
+        exs = list(EXAM["exams"].values())
         L.append("## 세부 분류별 기출 문항\n")
-        L.append("수능·모의고사 문항을 2022 개정 교육과정 기준으로 분류한 결과입니다. 번호를 누르면 문항 분류표로 갑니다. "
-                 "전체 목록은 [기출문제 분류](" + rel(f, "exams/README.md") + ")에 있습니다.\n")
-        L.append("| 세부 분류 | 문항 | 기출 |\n|---|---|---|")
+        L.append("수능·모의고사 문항을 2022 개정 교육과정의 성취기준에 연결한 결과입니다. 과목 이름을 누르면 그 과목의 "
+                 "단원 › 성취기준별로 연결 문항을 모아 둔 연결표가 열립니다. 문항 분류 방법은 [기출문제 분류]("
+                 + rel(f, "exams/README.md") + ")에 있습니다.\n")
+        L.append("| 세부 분류 | " + " | ".join(e["short"] for e in exs) + " | 연결표 |\n|---|" + "---|" * len(exs) + "---|")
         for t, _ in dcfg.TRACKS[dom]:
             its = track_items[t]
-            if its:
-                L.append(f"| {t} | {len(its)} | {exm.compact_refs_md(its, EXAM['exams'], f, rel)} |")
+            if not its:
+                continue
+            sids = []
+            for i in its:
+                for uid in i["units"]:
+                    sid = units[uid]["subject_id"]
+                    if f"{dom}/{t}" in units[uid]["tracks"] and sid not in sids:
+                        sids.append(sid)
+            sids.sort(key=lambda x: subjects[x]["file"])
+            cnt = [sum(1 for i in its if i["exam"] == e["id"]) for e in exs]
+            links = ", ".join(f"[{subjects[x]['name']}]({rel(f, exm.conn_path(subjects[x]))})" for x in sids)
+            L.append(f"| {t} | " + " | ".join(str(c) for c in cnt) + f" | {links} |")
         L.append("")
     L.append("## 과목 계통도\n")
     L.append("노란색 = 2028 수능 출제, 파란색 = 출제 과목으로 이어지는 기반 과목, 회색 = 심화·확장, 점선 상자 = 다른 영역 과목. "
@@ -920,7 +933,7 @@ def main():
     # ---- markdown ----
     exm.render(out, exams, items, subjects, units, std_by_key,
                {d: {"name": DOMAIN[d]["name"], "tracks": [t for t, _ in dcfg.TRACKS[d]]} for d in DOMAIN_ORDER},
-               rel, lambda uid, f: unit_link(subjects, units, uid, f))
+               rel)
     for d in DOMAIN_ORDER:
         folder = out / "curriculum" / DOMAIN[d]["folder"]
         folder.mkdir(parents=True, exist_ok=True)
@@ -1064,15 +1077,15 @@ def render_root_readme(out, subjects, stats, _):
     if EXAM["items"]:
         its = list(EXAM["items"].values())
         L.append("## 기출문제 분류\n")
-        L.append("수능·모의고사 문항마다 2022 개정 교육과정 기준 분류(영역 › 세부 분류 › 과목·단원 › 성취기준)를 붙였습니다. "
-                 "문제 원문은 싣지 않고, 번호·배점·정답·유형·핵심 내용과 한국교육과정평가원 원본 링크를 기록합니다. "
-                 "과목 문서의 단원·성취기준마다 관련 기출이 연결되고, [기출 찾기](site/기출.html)에서 분야를 고르면 해당 문항을 모아 볼 수 있습니다.\n")
-        L.append("| 시험 | 문항 | 분류표 |\n|---|---|---|")
+        L.append("수능·모의고사 문항을 **문항 하나 = 파일 하나**로 관리하고, 각 문항을 2022 개정 교육과정의 **성취기준**에 연결합니다"
+                 "(핵심·관련 두 단계). 과목 문서의 단원·성취기준에는 연결 문항 수와 **연결표** 링크가 붙고, 연결표에는 그 과목의 "
+                 "단원 › 성취기준별로 문항이 모여 있습니다. [기출 찾기](site/기출.html)에서는 분야를 골라 문항을 모아 볼 수 있습니다. "
+                 "문제 원문은 저작권 때문에 저장소에 올리지 않고, 평가원 PDF로 내 컴퓨터에서 문항별 이미지·텍스트를 만들어 씁니다.\n")
+        L.append("| 시험 | 문항 | 문항 목록 |\n|---|---|---|")
         for e in EXAM["exams"].values():
             n = sum(1 for i in its if i["exam"] == e["id"])
-            L.append(f"| {e['name']} | {n} | [exams/{exm.folder(e)}](exams/{exm.folder(e)}/README.md) |")
-        L.append("\n새 시험은 `exams/`에 CSV 한 파일(한 줄 = 한 문항)을 더하고 `exams/exams.json`에 등록한 뒤 다시 빌드하면 됩니다. "
-                 "자세한 작성 방법은 [exams/README.md](exams/README.md)에 있습니다.\n")
+            L.append(f"| {e['name']} | {n} | [exams/{e['folder']}](exams/{e['folder']}/README.md) |")
+        L.append("\n문항 파일 형식, 연결 방식, 새 시험을 더하는 방법은 [exams/README.md](exams/README.md)에 있습니다.\n")
     L.append("## 2028학년도 수능 영역과 출제 과목\n")
     L.append("| 영역 | 출제 과목 (2022 개정 교육과정) | 문항·시간 | 평가 |\n|---|---|---|---|")
     L.append("| 국어 | 화법과 언어, 독서와 작문, 문학 (선택과목 없이 공통 응시) | 45문항 · 80분 | 상대평가 |")
@@ -1098,12 +1111,14 @@ def render_root_readme(out, subjects, stats, _):
     L.append("├── data/                         ← 기계 가독 데이터 (자동 생성)")
     L.append("│   ├── domains.json · subjects.json · units.json · standards.json")
     L.append("│   ├── edges.csv                 ← 모든 선후 관계 (과목·단원·성취기준)")
-    L.append("│   ├── exams.json · exam_items.json ← 기출 시험·문항 분류")
+    L.append("│   ├── exams.json · exam_items.json · exam_items.csv ← 기출 시험·문항 (자동 생성)")
+    L.append("│   ├── exam_links.csv            ← 문항 ↔ 성취기준·단원·세부 분류·개념 연결 (자동 생성)")
     L.append("│   └── stats.json")
     L.append("├── exams/                        ← 기출문제 분류")
-    L.append("│   ├── exams.json                ← 시험 목록·평가원 원본 링크 (직접 관리)")
-    L.append("│   ├── 2027학년도_수능.csv       ← 문항 분류 원본, 한 줄 = 한 문항 (직접 관리)")
-    L.append("│   └── 2027학년도_수능/          ← 영역별 문항 분류표 (자동 생성)")
+    L.append("│   ├── exams.json                ← 시험 목록·과목 순서·평가원 원본 링크 (직접 관리)")
+    L.append("│   ├── 2027학년도_수능/          ← 문항 파일 797개: <영역>/<과목>-<번호>.md (직접 관리) + README.md (자동)")
+    L.append("│   ├── 연결/                     ← 2022 과목별 단원 › 성취기준 › 연결 문항 (자동 생성)")
+    L.append("│   └── _원문/                    ← 문제지 PDF·문항별 이미지·텍스트 (내 컴퓨터에만, 저장소 제외)")
     L.append("├── site/                         ← 노선도·기출 찾기 HTML (자동 생성)")
     L.append("├── content/                      ← 학습 콘텐츠를 쌓아 갈 곳 (성취기준 1개 = 파일 1개)")
     L.append("├── templates/                    ← 학습 콘텐츠 템플릿")
@@ -1112,7 +1127,9 @@ def render_root_readme(out, subjects, stats, _):
     L.append("    ├── detail_config.py          ← 세부 분류·단원별 핵심 내용 설정 파일")
     L.append("    ├── build.py                  ← 원천 데이터 + 설정 → curriculum/, data/, docs/04 생성")
     L.append("    ├── build_html.py             ← data/ → site/*.html (노선도·기출 찾기)")
-    L.append("    ├── exams.py                  ← 기출 분류 CSV 검증 → data/, exams/ 문서")
+    L.append("    ├── exams.py                  ← 문항 파일 검증 → data/, exams/ 목록·연결표")
+    L.append("    ├── exam_tools.py             ← 문항 파일 ↔ CSV 가져오기·내보내기")
+    L.append("    ├── split_papers.py           ← 평가원 PDF → 문항별 이미지·텍스트 (내 컴퓨터용)")
     L.append("    ├── validate.py               ← 참조 무결성·순환 검사")
     L.append("    └── scaffold_content.py       ← 콘텐츠 파일 뼈대 만들기")
     L.append("```\n")
