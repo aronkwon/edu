@@ -24,31 +24,38 @@ import exams as exm  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 DPI = 160
 Q = re.compile(r"^(\d{1,2})\s*\.(?:\s|$)")
+SEL_START = {"국어": 35, "수학": 23}  # 선택과목이 시작하는 번호
 SET = re.compile(r"^\[\s*(\d{1,2})\s*[～~∼\-]\s*(\d{1,2})\s*\]")
 
 
 def norm(s):
-    return re.sub(r"[\s·ㆍ]", "", unicodedata.normalize("NFKC", s))
+    return re.sub(r"[\s·ㆍ/_]", "", unicodedata.normalize("NFKC", s))
 
 
-def identify(doc, ex):
-    """첫 쪽 글자로 영역·과목을 찾는다 → crops.json 키 ('국어', '사회탐구|경제' …)."""
-    head = norm(doc[0].get_text())
+def identify(doc, ex, name=""):
+    """파일 경로와 첫 쪽 글자로 영역·과목을 찾는다 → crops.json 키 ('국어', '사회탐구|경제' …)."""
+    head = norm(name) + norm(doc[0].get_text()[:400])
     for area, subs in ex["subjects"].items():
         if norm(area + "영역") not in head:
             continue
-        if area in exm.COMMON or len(subs) == 1:
+        if area in exm.COMMON or subs == [area]:  # 국어·수학(공통+선택), 영어·한국사
             return area
         hit = sorted((s for s in subs if norm(s) in head), key=lambda s: -len(norm(s)))
         return f"{area}|{hit[0]}" if hit else None
     return None
 
 
+def furniture(l, W, H):
+    """쪽 번호(쪽 맨 위·아래의 숫자만 있는 줄), '단답형'·'5지선다형' 표시, 쪽 오른쪽 끝의 과목 띠."""
+    return (l[4] in ("단답형", "5지선다형") or l[0] > W * .92
+            or (re.fullmatch(r"\d{1,2}", l[4]) and (l[1] < H * .15 or l[3] > H * .9)))
+
+
 def lines(page):
     for b in page.get_text("dict")["blocks"]:
         for ln in b.get("lines", []):
             t = "".join(s["text"] for s in ln["spans"]).strip()
-            if t:
+            if t and abs(ln["dir"][1]) < .5:  # 세로 글씨(쪽 옆 과목 표시)는 뺀다
                 yield (*ln["bbox"], t, max(s["size"] for s in ln["spans"]))
 
 
@@ -57,22 +64,44 @@ def detect(doc, ex, key):
     area, _, subj = key.partition("|")
     subs = ex["subjects"][area]
     cur, last, boxes, started = subj or subs[0], None, {}, set()
-    for pno, page in enumerate(doc):
+    pages = []
+    for page in doc:
+        if page.get_text().lstrip().startswith("짝수형"):  # 홀수형만 (국어·수학 PDF는 홀·짝수형이 한 파일)
+            break
+        top = norm(page.get_text()[:300])
+        pages.append((page, next((s for s in subs[1:] if norm(s) in top), None)))  # 선택과목 쪽 머리 '(과목)'
+    for pno, (page, hdr) in enumerate(pages):
         W, H = page.rect.width, page.rect.height
-        if area in exm.COMMON:  # 선택과목 쪽은 머리에 과목 이름이 있다
-            top = norm(page.get_text()[:300])
-            cur = next((s for s in subs[1:] if norm(s) in top), cur)
         L = list(lines(page))
-        head = max([l[3] for l in L if l[5] >= 14 and l[1] < H * .2] + [H * .06])   # 큰 글씨 머리 아래부터
+        if area in exm.COMMON:
+            nums = {int(m[1]) for l in L if (m := SET.match(l[4]) or Q.match(l[4]))}
+            if hdr:
+                cur = hdr
+            elif SEL_START[area] in nums and pno + 1 < len(pages) and pages[pno + 1][1]:
+                cur = pages[pno + 1][1]  # 선택과목 첫 쪽은 과목 이름이 그림이라 다음 쪽 머리로 판단
+        first = min([l[1] for l in L if SET.match(l[4]) or Q.match(l[4])] + [H * .2])
+        head = max([l[3] for l in L if l[5] >= 14 and l[3] <= first] + [H * .06])   # 첫 문항 위의 큰 글씨(머리)까지 제외
         foot = min([l[1] for l in L if "저작권" in l[4] or l[1] > H * .955] + [H * .955])
-        L = [l for l in L if head <= l[1] and l[3] <= foot]
+        L = [l for l in L if head <= l[1] and l[3] <= foot and not furniture(l, W, H)]
+        G = [tuple(i["bbox"]) for i in page.get_image_info()] + [  # 그림·표·그래프 (긴 세로줄은 단 구분선일 수 있어 뺀다)
+            tuple(d["rect"]) for d in page.get_drawings() if d["rect"].width > 2 or d["rect"].height < H * .4]
+        G = sorted(g for g in G if head <= g[1] and g[3] <= min(foot, H * .905))
         for c0, c1 in ((0, W / 2), (W / 2, W)):
             col = sorted((l for l in L if c0 - 5 <= l[0] < c1 - 20), key=lambda l: l[1])
             if not col:
                 continue
             x0, x1 = min(l[0] for l in col), max(l[2] for l in col)
+            g = [r for r in G if c0 - 5 <= r[0] and r[2] <= c1 + 5]
+            top = col[0][1]
+            bot = max(l[3] for l in col)
+            for r in g:  # 단 끝에 이어지는 그림(그래프, 그림으로 된 선택지 등)까지
+                if top <= r[1] <= bot + 50:
+                    bot = max(bot, r[3])
             marks = []
             for l in col:
+                if "확인사항" in norm(l[4]):  # 과목 문제지의 끝
+                    marks.append((l[1], None))
+                    continue
                 m = SET.match(l[4]) or Q.match(l[4])
                 if not m or l[0] > x0 + 15:
                     continue
@@ -81,14 +110,26 @@ def detect(doc, ex, key):
                 if name not in started:  # 보기 속 '1.' 같은 중복은 첫 것만
                     started.add(name)
                     marks.append((l[1], name))
-            starts = [col[0][1]] + [y for y, _ in marks]
-            ends = [y - 3 for y, _ in marks] + [max(l[3] for l in col) + 3]   # 다음 번호 바로 위까지
+                elif m.re is Q and int(m[1]) == 1:  # 1번이 다시 나오면 짝수형 시작
+                    return boxes
+            starts = [top] + [y for y, _ in marks]
+            ends = [y - 3 for y, _ in marks] + [bot + 3]   # 다음 번호 바로 위까지
             for name, y0, y1 in zip([last] + [k for _, k in marks], starts, ends):
                 if name and y1 - y0 > 6:
-                    boxes.setdefault(name, []).append([pno] + [round(v, 1) for v in (x0 - 5, y0 - 4, x1 + 5, y1)])
+                    boxes.setdefault(name, []).append([pno] + [round(v, 1) for v in (x0 - 4, y0 - 4, x1 + 3, y1)])
             if marks:
                 last = marks[-1][1]
     return boxes
+
+
+def dump(crops):
+    """사람이 고치기 쉽게: 문항 하나 = 한 줄 ("이름": [[쪽, x0, y0, x1, y1], …])."""
+    j = lambda v: json.dumps(v, ensure_ascii=False)
+    out = []
+    for key, ent in sorted(crops.items()):
+        rows = ",\n".join(f"    {j(n)}: {j(b)}" for n, b in sorted(ent["items"].items()))
+        out.append(f'  {j(key)}: {{"pages": {ent["pages"]}, "items": {{\n{rows}\n  }}}}')
+    return "{\n" + ",\n".join(out) + "\n}\n"
 
 
 def crop(doc, parts, out):
@@ -141,7 +182,8 @@ def main(argv):
         if want and ex["id"] not in want:
             continue
         local = ROOT / exm.LOCAL / ex["folder"]
-        pdfs = sorted((pdf_dir or local / "pdf").glob("*.pdf"))
+        src = pdf_dir or local / "pdf"
+        pdfs = sorted(p for p in src.rglob("*.pdf") if not re.search("정답|대본|해설", p.name))  # 압축 푼 하위 폴더 포함
         if not pdfs:
             print(f"{ex['id']}: {pdf_dir or local / 'pdf'}에 PDF가 없습니다. 평가원에서 문제지를 받아 넣으세요.")
             continue
@@ -150,9 +192,9 @@ def main(argv):
         changed = False
         for pdf in pdfs:
             doc = pymupdf.open(pdf)
-            key = identify(doc, ex)
+            key = identify(doc, ex, pdf.relative_to(src).as_posix())
             if not key:
-                print(f"  ? {pdf.name}: 과목을 알 수 없어 건너뜀")
+                print(f"  - {pdf.relative_to(src)}: 분류 대상 과목이 아니라서 건너뜀")
                 continue
             ent = crops.get(key)
             if redetect or not ent or ent.get("pages") != len(doc):
@@ -164,7 +206,7 @@ def main(argv):
                 crop(doc, parts, out / name)
             print(f"  {pdf.name} → {key}: {len(ent['items'])}개")
         if changed:
-            cpath.write_text(json.dumps(dict(sorted(crops.items())), ensure_ascii=False, indent=0), encoding="utf-8")
+            cpath.write_text(dump(crops), encoding="utf-8")
         n = preview(ex, local)
         total = sum(1 for f in (ROOT / "exams" / ex["folder"]).rglob("*.md") if f.name != "README.md")
         print(f"{ex['id']}: 원문 연결 {n}/{total}문항 → {local / 'README.md'}")
