@@ -125,6 +125,18 @@ text-align:left;cursor:pointer;transition:opacity .15s}
 .st .sl::before{content:"· "}
 .st .more{font-size:11px;color:var(--ink-3);margin-top:3px}
 .st .exb{display:inline-block;margin-top:4px;font-size:11px;font-weight:600;padding:0 7px;border-radius:8px;background:color-mix(in srgb,var(--c) 20%,var(--bg));color:var(--ink)}
+/* 영역 페이지의 기출 문항 목록 */
+.gq{border-top:1px solid var(--rule);padding:12px 0 8px}
+.gq>summary{cursor:pointer;display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px;font-size:16px}
+.gq>summary small{color:var(--ink-3);font-size:13px}
+.gq>summary a{margin-left:auto;font-size:13px;color:var(--ink-2)}
+.gq h4{font-size:14px;margin:16px 0 4px;color:var(--ink)}
+.gq h4 small{color:var(--ink-3);font-weight:400;margin-left:4px}
+.ql{margin:0;padding-left:24px;font-size:14px;line-height:1.55;max-width:110ch}
+.ql li{margin:4px 0}
+.ql a{font-weight:600}
+.ql .ty{display:inline-block;font-size:12px;color:var(--ink-2);border:1px solid var(--rule);border-radius:8px;padding:0 6px;margin:0 4px 0 6px}
+.ql .nx{font-size:11.5px;color:var(--ink-3);margin-left:4px}
 /* 기출 찾기 */
 .xp{display:grid;grid-template-columns:minmax(260px,340px) minmax(0,1fr);gap:28px;margin-top:24px;align-items:start}
 .tree{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--rule);border-radius:14px;padding:8px}
@@ -400,7 +412,7 @@ const short=t=>{t=t.replace(/[.。]\s*$/,'');return t.length>44?t.slice(0,43)+'�
 function examList(ids,nodeKey){
   if(!ids||!ids.length)return'';
   const MAX=10;
-  return `<h5>기출 문항 ${ids.length}개</h5><ol>${ids.slice(0,MAX).map(x=>{const i=EXI.get(x);return i?`<li><a href="기출.html#q=${encodeURIComponent(x)}">${esc(i.l)}</a> ${esc(i.de)}</li>`:''}).join('')}</ol>`+
+  return `<h5>기출 문항 ${ids.length}개</h5><ol>${ids.slice(0,MAX).map(x=>{const i=EXI.get(x);return i?`<li><a href="기출.html#n=${encodeURIComponent(nodeKey)}&q=${encodeURIComponent(x)}">${esc(i.l)}</a> ${esc(i.de)}</li>`:''}).join('')}</ol>`+
     (ids.length>MAX?`<p class="note">외 ${ids.length-MAX}개</p>`:'')+
     `<div class="links"><a href="기출.html#n=${encodeURIComponent(nodeKey)}">기출 찾기에서 모아 보기</a></div>`;
 }
@@ -584,6 +596,35 @@ function renderAll(){
   pickStrand(curStrand);if(DOM.id==='MATH')explore();
 }
 window.onEscape=()=>{subjMap&&subjMap.select(null,true)};
+/* 기출 문항 목록: 세부 분류 › 세부 항목별 또는 과목별. 문항을 누르면 기출 찾기에서 그 세부 항목을 고른 채로 열림 */
+const GX=(D.items||[]).filter(i=>i.tr.some(t=>TN[t]&&TN[t].d===DOM.id));
+let gmode='track';
+const myTr=i=>i.tr.find(t=>TN[t]&&TN[t].d===DOM.id);
+function qrow(i,k){return `<li><a href="기출.html#n=${encodeURIComponent(k)}&q=${encodeURIComponent(i.id)}">${esc(i.l)}</a>${i.ty?`<span class="ty">${esc(i.ty)}</span>`:' '}${esc(i.de)}${i.x28?'':'<span class="nx">(2028 수능 출제 과목 밖)</span>'}</li>`}
+function renderExams(){
+  const box=$('#glist');if(!box)return;
+  if(!GX.length){box.innerHTML='<p class="note">아직 이 영역에 연결된 기출 문항이 없습니다.</p>';return}
+  let h='';
+  if(gmode==='track'){
+    for(const g of D.tracks){
+      const gi=GX.filter(i=>i.tr.some(t=>t.startsWith(g.id+'.')));if(!gi.length)continue;
+      h+=`<details class="gq" open><summary><b>${esc(g.name)}</b><small>${gi.length}문항</small><a href="기출.html#n=${encodeURIComponent('g:'+g.id)}">기출 찾기에서 모아 보기</a></summary>`;
+      for(const it of g.items){const ti=GX.filter(i=>i.tr.includes(it.id));if(!ti.length)continue;
+        h+=`<h4 id="g-${esc(it.id)}">${esc(it.name)}<small>${ti.length}문항</small></h4><ol class="ql">${ti.map(i=>qrow(i,'t:'+it.id)).join('')}</ol>`}
+      h+='</details>';
+    }
+  }else{
+    const subs=D.subjects.filter(s=>s.d===DOM.id&&!s.x);
+    for(const s of subs){const si=GX.filter(i=>i.su.includes(s.id));if(!si.length)continue;
+      h+=`<details class="gq" open><summary><b>${esc(s.name)}</b><small>${esc(STAGE[s.st])} · ${si.length}문항</small></summary><ol class="ql">${si.map(i=>qrow(i,'t:'+myTr(i))).join('')}</ol></details>`}
+    const other=GX.filter(i=>!i.su.some(x=>subs.some(s=>s.id===x)));
+    if(other.length)h+=`<details class="gq" open><summary><b>다른 영역 과목의 단원으로 분류된 문항</b><small>${other.length}문항</small></summary><ol class="ql">${other.map(i=>qrow(i,'t:'+myTr(i))).join('')}</ol></details>`;
+  }
+  box.innerHTML=h;$('#gnote').textContent=`문항 ${GX.length}개`;
+}
+$('#gmode').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b)return;gmode=b.dataset.m;
+  document.querySelectorAll('#gmode .chip').forEach(c=>c.setAttribute('aria-pressed',String(c===b)));renderExams()});
+renderExams();
 renderStrandChips();renderUnitList();initExplorer();renderAll();
 $('#expand').addEventListener('change',()=>{const k=subjMap.cur;renderSubjects();if(k)subjMap.select(k,true)});
 document.fonts&&document.fonts.ready.then(renderAll);
@@ -602,7 +643,7 @@ function render(){
   for(const d of D.domains){d.groups.forEach((g,gi)=>{
     const last=gi===d.groups.length-1;
     bands.push({id:g.id,dom:d.id,gap:last?30:12,cls:gi===0?'first':'',
-      html:(gi===0?`<span class="dom"><span class="bar"></span><b>${esc(d.name)}</b><a href="${d.page}#lanes">노선도 보기</a></span>`:'')+
+      html:(gi===0?`<span class="dom"><span class="bar"></span><b><a href="${d.page}">${esc(d.name)}</a></b><a href="${d.page}#lanes">노선도 보기</a>${d.nex?`<a href="${d.page}#gichul">기출 ${d.nex}문항</a>`:''}</span>`:'')+
         `<span class="grp">${esc(g.name)}</span><ul>${g.items.map(it=>`<li>${esc(it.name)}</li>`).join('')}</ul>`});
     const ids=new Set(g.items.map(it=>it.id));
     for(const s of D.subjects){
@@ -778,10 +819,12 @@ $('#area').addEventListener('change',e=>{area=e.target.value;render()});
 $('#q').addEventListener('input',e=>{q=e.target.value.trim();renderList()});
 $('#only28').addEventListener('change',e=>{only28=e.target.checked;render()});
 // 주소로 들어온 선택
-function fromHash(){const h=decodeURIComponent(location.hash.slice(1));
-  if(h.startsWith('n=')){const k=h.slice(2);if(k==='all'||/^[dgtusc]:/.test(k))sel=k}
+function fromHash(){  // #n=<분야>, #q=<문항>, 또는 #n=<분야>&q=<문항>
+  const ps={};for(const part of location.hash.slice(1).split('&')){const j=part.indexOf('=');if(j>0)ps[part.slice(0,j)]=decodeURIComponent(part.slice(j+1))}
+  if(ps.n&&(ps.n==='all'||/^[dgtusc]:/.test(ps.n)))sel=ps.n;
+  if(ps.q&&ITM.has(ps.q)){const i=ITM.get(ps.q);exSel.add(i.e);if(area&&i.a!==area&&i.a+'|'+i.s!==area)area=''}
   render();
-  if(h.startsWith('q=')){const id=h.slice(2);const i=ITM.get(id);if(i){showItem(id);const b=document.querySelector(`.qr[data-q="${CSS.escape(id)}"]`);b&&b.scrollIntoView({block:'center'})}}
+  if(ps.q&&ITM.has(ps.q)){showItem(ps.q);const b=document.querySelector(`.qr[data-q="${CSS.escape(ps.q)}"]`);b&&b.scrollIntoView({block:'center'})}
 }
 fromHash();window.addEventListener('hashchange',fromHash);
 function origOk(im){const b=im.closest('.orig');b.hidden=false;const n=document.getElementById('orignote');n&&n.remove()}
@@ -843,6 +886,8 @@ def main():
         return f"{EXS[i['exam']]['short']} {sub} {i['no']}번"
 
     D = {d["id"]: d for d in domains}
+    # 최근 시험이 위로 (한 시험 안에서는 영역·과목·번호 순서 그대로)
+    items_new_first = [i for _, i in sorted(enumerate(items), key=lambda x: (tuple(-ord(c) for c in EXS[x[1]["exam"]]["date"]), x[0]))]
     tax = load("tracks.json")["domains"]
     TN = {it["id"]: {"n": it["name"], "g": g["id"], "gn": g["name"], "d": d_["id"]}
           for d_ in tax for g in d_["groups"] for it in g["items"]}
@@ -942,8 +987,9 @@ def main():
             "standards": [{"k": s["key"], "c": s["code"], "u": s["unit_id"], "t": s["content"], "ord": s["order"],
                            "pre": s["prerequisites"], "dep": s["dependents"], "g": s["typical_grade"], "ex": s.get("exams", [])}
                           for s in stds if s["subject_id"] in mine_ids or s["key"] in cell_keys],
-            "items": [{"id": i["id"], "l": ilabel(i), "de": i["desc"], "tr": i["tracks"]}
-                      for i in items if set(i["units"]) & unit_ids or set(i["tracks"]) & my_tracks],
+            "items": [{"id": i["id"], "l": ilabel(i), "de": i["desc"], "tr": i["tracks"], "ty": i["type"], "x28": i["exam2028"],
+                       "su": list(dict.fromkeys(U[u]["subject_id"] for u in i["units"]))}
+                      for i in items_new_first if set(i["units"]) & unit_ids or set(i["tracks"]) & my_tracks],
             "sedges": [e for e in sedges if e["f"] in sub_ids and e["t"] in sub_ids and (e["f"] in mine_ids or e["t"] in mine_ids)],
             "strands": [{"name": k, "edges": v} for k, v in strands.items()],
             "tracks": d["tracks"],
@@ -969,7 +1015,7 @@ def main():
 <span id="stdnote" class="note" style="color:var(--ink-3)"></span></div>
 <div class="scroller"><div id="stdmap"></div></div></section>"""
         body = f"""<main class="page d-{did}">
-<p class="crumb"><a href="index.html">전체 노선도</a> · <a href="기출.html#n={urllib.parse.quote('d:' + did)}">{d['name']} 기출 찾기</a></p>
+<p class="crumb"><a href="index.html">전체 노선도</a> · <a href="#gichul">이 영역의 기출 문항</a> · <a href="기출.html#n={urllib.parse.quote('d:' + did)}">{d['name']} 기출 찾기</a></p>
 <div class="title"><span class="bar"></span><h1>{d['name']} 노선도</h1></div>
 {exam_html}
 <div class="facts"><span>과목 <b>{len(mine)}</b>개</span><span>단원 <b>{n_units}</b>개</span><span>성취기준 <b>{n_std}</b>개</span></div>
@@ -977,6 +1023,10 @@ def main():
 <section id="lanes"><h2>세부 항목별 학년 흐름</h2>
 <p class="lead">영역을 세부 분류 › 세부 항목으로 나누고, 세부 항목마다 한 줄씩 학년 단계별로 배우는 성취기준을 놓았습니다. 칸 하나는 한 과목에서 그 세부 항목에 속하는 성취기준이고, 화살표는 과목 순서를 따라 같은 세부 항목끼리 잇습니다(점선은 과목 관계 대신 바로 앞 학년 단계에서 잇는 것). 칸을 누르면 그 줄에서 앞뒤로 이어지는 칸이 밝게 남고, 성취기준 전체와 연결된 기출 문항이 열립니다. '기출' 표시는 그 세부 항목으로 분류된 수능 문항 수입니다.</p>
 <div class="scroller"><div id="lanemap"></div></div></section>
+<section id="gichul"><h2>기출 문항</h2>
+<p class="lead">이 영역의 세부 항목으로 분류된 수능·모의고사 문항입니다. 문항을 누르면 기출 찾기 페이지에서 그 세부 항목이 골라진 채로 문항이 열리고, 원문 그림과 성취기준, 문항 파일 링크를 볼 수 있습니다. 성취기준이 두 세부 항목에 걸친 문항은 양쪽에 모두 나옵니다.</p>
+<div class="controls"><div class="chips" id="gmode" role="group" aria-label="묶는 방법" style="margin:0"><button type="button" class="chip" data-m="track" aria-pressed="true">세부 분류별</button><button type="button" class="chip" data-m="subj" aria-pressed="false">과목별</button></div><span id="gnote" class="note"></span></div>
+<div id="glist"></div></section>
 <section id="subjects"><h2>과목 노선도</h2>
 <p class="lead">왼쪽에서 오른쪽으로 학년이 올라갑니다. 같은 구간 안에서는 왼쪽 열을 먼저 배웁니다(예: 공통수학1 다음 공통수학2). 역을 누르면 그 과목 앞뒤로 이어지는 과목만 밝게 남고, 오른쪽에 자세한 내용이 열립니다.</p>
 <label class="toggle"><input type="checkbox" id="expand" checked>단원까지 펼치기</label>
@@ -999,6 +1049,7 @@ def main():
     data = {
         "blob": REPO_BLOB,
         "domains": [{"id": d["id"], "name": d["name"], "page": page_name(d),
+                     "nex": sum(1 for i in items if any(TN[t]["d"] == d["id"] for t in i["tracks"])),
                      "groups": [{"id": g["id"], "name": g["name"], "items": [{"id": it["id"], "name": it["name"]} for it in g["items"]]}
                                 for g in d["tracks"]]} for d in domains],
         "subjects": [subj_out(s) | {"nu": len(s["units"]), "un": [U[u]["name"] for u in s["units"]],

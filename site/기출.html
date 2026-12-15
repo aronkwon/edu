@@ -96,6 +96,18 @@ text-align:left;cursor:pointer;transition:opacity .15s}
 .st .sl::before{content:"· "}
 .st .more{font-size:11px;color:var(--ink-3);margin-top:3px}
 .st .exb{display:inline-block;margin-top:4px;font-size:11px;font-weight:600;padding:0 7px;border-radius:8px;background:color-mix(in srgb,var(--c) 20%,var(--bg));color:var(--ink)}
+/* 영역 페이지의 기출 문항 목록 */
+.gq{border-top:1px solid var(--rule);padding:12px 0 8px}
+.gq>summary{cursor:pointer;display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px;font-size:16px}
+.gq>summary small{color:var(--ink-3);font-size:13px}
+.gq>summary a{margin-left:auto;font-size:13px;color:var(--ink-2)}
+.gq h4{font-size:14px;margin:16px 0 4px;color:var(--ink)}
+.gq h4 small{color:var(--ink-3);font-weight:400;margin-left:4px}
+.ql{margin:0;padding-left:24px;font-size:14px;line-height:1.55;max-width:110ch}
+.ql li{margin:4px 0}
+.ql a{font-weight:600}
+.ql .ty{display:inline-block;font-size:12px;color:var(--ink-2);border:1px solid var(--rule);border-radius:8px;padding:0 6px;margin:0 4px 0 6px}
+.ql .nx{font-size:11.5px;color:var(--ink-3);margin-left:4px}
 /* 기출 찾기 */
 .xp{display:grid;grid-template-columns:minmax(260px,340px) minmax(0,1fr);gap:28px;margin-top:24px;align-items:start}
 .tree{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--rule);border-radius:14px;padding:8px}
@@ -505,10 +517,12 @@ $('#area').addEventListener('change',e=>{area=e.target.value;render()});
 $('#q').addEventListener('input',e=>{q=e.target.value.trim();renderList()});
 $('#only28').addEventListener('change',e=>{only28=e.target.checked;render()});
 // 주소로 들어온 선택
-function fromHash(){const h=decodeURIComponent(location.hash.slice(1));
-  if(h.startsWith('n=')){const k=h.slice(2);if(k==='all'||/^[dgtusc]:/.test(k))sel=k}
+function fromHash(){  // #n=<분야>, #q=<문항>, 또는 #n=<분야>&q=<문항>
+  const ps={};for(const part of location.hash.slice(1).split('&')){const j=part.indexOf('=');if(j>0)ps[part.slice(0,j)]=decodeURIComponent(part.slice(j+1))}
+  if(ps.n&&(ps.n==='all'||/^[dgtusc]:/.test(ps.n)))sel=ps.n;
+  if(ps.q&&ITM.has(ps.q)){const i=ITM.get(ps.q);exSel.add(i.e);if(area&&i.a!==area&&i.a+'|'+i.s!==area)area=''}
   render();
-  if(h.startsWith('q=')){const id=h.slice(2);const i=ITM.get(id);if(i){showItem(id);const b=document.querySelector(`.qr[data-q="${CSS.escape(id)}"]`);b&&b.scrollIntoView({block:'center'})}}
+  if(ps.q&&ITM.has(ps.q)){showItem(ps.q);const b=document.querySelector(`.qr[data-q="${CSS.escape(ps.q)}"]`);b&&b.scrollIntoView({block:'center'})}
 }
 fromHash();window.addEventListener('hashchange',fromHash);
 function origOk(im){const b=im.closest('.orig');b.hidden=false;const n=document.getElementById('orignote');n&&n.remove()}
