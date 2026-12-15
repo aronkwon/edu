@@ -4,16 +4,21 @@
     python3 scripts/make_video.py MATH.SEQ.SEQ            # 영상·자막·썸네일·업로드 정보
     python3 scripts/make_video.py MATH.SEQ.SEQ --check    # 원고 검사와 예상 길이만
     python3 scripts/make_video.py MATH.SEQ.SEQ --stills   # 장면마다 마지막 단계 정지 화면만
+    python3 scripts/make_video.py MATH.SEQ.SEQ --voices   # 목소리 10가지 들어 보기(videos/_업로드/음성샘플/)
 
 입력  videos/<ID>/강의.md      (원고: 장면별 화면 html + 단계별 내레이션)
 출력  videos/<ID>/자막.srt, videos/<ID>/업로드정보.md, videos/videos.csv 한 줄   ← 저장소에 올림
       videos/_업로드/<ID>/<ID> <제목>.mp4, 썸네일.jpg                         ← 올리지 않음(.gitignore)
 
 필요한 것(환경변수로 바꿀 수 있음)
-  ffmpeg, node
+  ffmpeg, node, pip sherpa-onnx(1.12.40 이상)
   VIDEO_NODE_MODULES  puppeteer-core, @sparticuz/chromium(또는 CHROME_PATH), katex 가 든 node_modules
-  TTS_MODEL           sherpa-onnx 한국어 VITS 모델 폴더(vits-mimic3-ko_KO-kss_low), pip sherpa-onnx==1.12.40
+  TTS_MODEL           음성 합성 모델 폴더: Supertonic 3 (Supertone, MIT 라이선스)
+                      sherpa-onnx-supertonic-3-tts-int8-2026-05-11 (github.com/k2-fsa/sherpa-onnx 릴리스 tts-models)
+  ASR_MODEL           (있으면) 발음 검사용 한국어 음성 인식 모델 sherpa-onnx-zipformer-korean-2024-06-24 (릴리스 asr-models)
   VIDEO_WORK          중간 파일 폴더(기본 ~/.cache/edu-video)
+
+목소리는 강의.md 머리말의 `목소리: 여성3` 처럼 고릅니다(여성1~5, 남성1~5).
 """
 import argparse, csv, datetime, hashlib, json, os, re, shutil, subprocess, sys, wave
 from pathlib import Path
@@ -26,10 +31,15 @@ VID = ROOT / "videos"
 REPO_URL = "https://github.com/aronkwon/edu/blob/main/"
 W, H, FPS, FADE = 1920, 1080, 30, 12
 LEAD, GAP, TAIL, SCENE_TAIL = 0.35, 0.3, 0.7, 1.3   # 초: 단계 시작 뒤 말하기 전, 문장 사이, 단계 끝, 장면 끝
-SPEED = 0.88   # 음성 빠르기(1이 기본). 낮을수록 천천히
+SPEED = 1.0      # 음성 빠르기(1이 기본). 낮을수록 천천히
+STEPS = 10       # 음성 합성 단계 수(많을수록 깨끗하고 느림)
+SEED = 7         # 같은 문장은 늘 같은 소리로
+VOICES = {**{f"여성{i + 1}": i for i in range(5)}, **{f"남성{i + 1}": 5 + i for i in range(5)}}
+DEFAULT_VOICE = "여성3"
 HOME = Path.home()
 NODE_MODULES = Path(os.environ.get("VIDEO_NODE_MODULES", HOME / "shot/node_modules"))
-TTS_MODEL = Path(os.environ.get("TTS_MODEL", HOME / "tts/vits-mimic3-ko_KO-kss_low"))
+TTS_MODEL = Path(os.environ.get("TTS_MODEL", HOME / "tts2/sherpa-onnx-supertonic-3-tts-int8-2026-05-11"))
+ASR_MODEL = Path(os.environ.get("ASR_MODEL", HOME / "asr/sherpa-onnx-zipformer-korean-2024-06-24"))
 WORK = Path(os.environ.get("VIDEO_WORK", HOME / ".cache/edu-video"))
 CSV_HEAD = ["세부항목", "제목", "유튜브URL", "길이", "상태", "만든날", "올린날"]
 
@@ -131,20 +141,33 @@ def ts(sec, srt=False):
 _tts = None
 
 
-def synth(text, cache):
+def synth(text, cache, voice=DEFAULT_VOICE):
+    """Supertonic 3 으로 한국어 문장 하나를 읽는다. 같은 문장·목소리·설정은 cache 에서 다시 쓴다."""
     global _tts
-    h = hashlib.sha1(f"{TTS_MODEL.name}|{SPEED}|{text}".encode()).hexdigest()[:16]
+    if voice not in VOICES:
+        sys.exit(f"목소리 '{voice}' 는 없습니다. 고를 수 있는 것: {' '.join(VOICES)}")
+    cache.mkdir(parents=True, exist_ok=True)
+    h = hashlib.sha1(f"{TTS_MODEL.name}|{voice}|{STEPS}|{SPEED}|{SEED}|{text}".encode()).hexdigest()[:16]
     f = cache / f"{h}.wav"
     if not f.exists():
         if _tts is None:
             import sherpa_onnx
             d = TTS_MODEL
-            onnx = next(d.glob("*.onnx"))
+            if not (d / "voice.bin").exists():
+                sys.exit(f"음성 모델이 없습니다: {d}")
+            m = lambda n: str(next(d.glob(n + "*.onnx")))
             cfg = sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(
-                vits=sherpa_onnx.OfflineTtsVitsModelConfig(model=str(onnx), lexicon="", tokens=str(d / "tokens.txt"),
-                                                           data_dir=str(d / "espeak-ng-data")), num_threads=4))
-            _tts = sherpa_onnx.OfflineTts(cfg)
-        a = _tts.generate(text, sid=0, speed=SPEED)
+                supertonic=sherpa_onnx.OfflineTtsSupertonicModelConfig(
+                    duration_predictor=m("duration_predictor"), text_encoder=m("text_encoder"),
+                    vector_estimator=m("vector_estimator"), vocoder=m("vocoder"), tts_json=str(d / "tts.json"),
+                    unicode_indexer=str(d / "unicode_indexer.bin"), voice_style=str(d / "voice.bin")),
+                num_threads=os.cpu_count() or 4))
+            _tts = (sherpa_onnx, sherpa_onnx.OfflineTts(cfg))
+        so, tts = _tts
+        g = so.GenerationConfig()
+        g.sid, g.speed, g.num_steps = VOICES[voice], SPEED, STEPS
+        g.extra = {"lang": "ko", "seed": str(SEED)}
+        a = tts.generate(text, g)
         x = (np.clip(np.array(a.samples), -1, 1) * 32767).astype("<i2")
         tmp = f.with_suffix(".tmp")
         with wave.open(str(tmp), "wb") as w:
@@ -160,7 +183,63 @@ def synth(text, cache):
     return x, sr
 
 
-def plan(scenes, cache):
+# ---------------------------------------------------------------- 발음 검사
+def _norm_ko(t):
+    digits = "영일이삼사오육칠팔구"
+
+    def sino(n):
+        n = int(n)
+        if n == 0:
+            return "영"
+        out = ""
+        for v, u in ((10000, "만"), (1000, "천"), (100, "백"), (10, "십")):
+            q, n = divmod(n, v)
+            if q:
+                out += (sino(q) if u == "만" else "" if q == 1 else digits[q]) + u
+        return out + (digits[n] if n else "")
+    letters = dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ", "에이 비 씨 디 이 에프 지 에이치 아이 제이 케이 엘 엠 엔 오 피 큐 알 에스 티 유 브이 더블유 엑스 와이 지".split()))
+    t = re.sub(r"\d+", lambda m: sino(m.group(0)), t)
+    t = re.sub(r"[A-Za-z]", lambda m: letters[m.group(0).upper()], t)
+    return re.sub(r"[^가-힣]", "", t)
+
+
+def _cer(a, b):
+    d = list(range(len(b) + 1))
+    for i, ca in enumerate(a, 1):
+        p, d[0] = d[0], i
+        for j, cb in enumerate(b, 1):
+            p, d[j] = d[j], min(d[j] + 1, d[j - 1] + 1, p + (ca != cb))
+    return d[-1]
+
+
+def check_audio(steps, sr, out):
+    """만든 음성을 한국어 음성 인식으로 받아써서 원고와 다른 문장을 찾는다(동음이의어·숫자 표기 차이도 잡힘)."""
+    if not (ASR_MODEL / "tokens.txt").exists():
+        print("발음 검사 건너뜀: 음성 인식 모델 없음", ASR_MODEL); return
+    import sherpa_onnx
+    m = lambda n: str(next(ASR_MODEL.glob(n + "-*.int8.onnx")))
+    r = sherpa_onnx.OfflineRecognizer.from_transducer(encoder=m("encoder"), decoder=m("decoder"), joiner=m("joiner"),
+                                                      tokens=str(ASR_MODEL / "tokens.txt"), num_threads=os.cpu_count() or 4)
+    rows, E, N = [], 0, 0
+    for s_ in steps:
+        for se in s_["sents"]:
+            st = r.create_stream()
+            st.accept_waveform(sr, se["pcm"].astype(np.float32) / 32768)
+            r.decode_stream(st)
+            ref, hyp = _norm_ko(se["spoken"]), _norm_ko(st.result.text)
+            e = _cer(ref, hyp); E += e; N += len(ref)
+            rows.append((e / max(1, len(ref)), s_["t0"] + se["start"], se["spoken"], st.result.text.strip()))
+    rows.sort(key=lambda x: -x[0])
+    lines = [f"전체 글자 오류율 {100 * E / max(1, N):.1f}% (음성 인식도 틀리므로 0%가 되지는 않음. 높은 문장부터 들어 보세요)", ""]
+    for c, t, a, b in rows:
+        lines += [f"{100 * c:5.1f}%  {ts(t)}", f"  원고: {a}", f"  인식: {b}", ""]
+    out.write_text("\n".join(lines), encoding="utf-8")
+    print(lines[0])
+    for c, t, a, b in rows[:5]:
+        print(f"  {100 * c:4.0f}% {ts(t)} 원고: {a}\n              인식: {b}")
+
+
+def plan(scenes, cache, voice=DEFAULT_VOICE):
     """단계마다 문장 음성, 화면 길이(프레임 수), 자막 시각을 정한다."""
     t = 0.0
     sr = None
@@ -170,10 +249,10 @@ def plan(scenes, cache):
             cur = LEAD
             sents = []
             for k, sent in enumerate(sentences(line)):
-                x, sr = synth(spoken(sent), cache)
+                x, sr = synth(spoken(sent), cache, voice)
                 if k:
                     cur += GAP
-                sents.append({"shown": shown(sent), "start": cur, "dur": len(x) / sr, "pcm": x})
+                sents.append({"shown": shown(sent), "spoken": spoken(sent), "start": cur, "dur": len(x) / sr, "pcm": x})
                 cur += len(x) / sr
             cur += SCENE_TAIL if st == len(sc["steps"]) else TAIL
             n = max(FADE + 1, round(cur * FPS))
@@ -282,7 +361,7 @@ def write_upload(meta, scenes, steps, total, tid, dom, grp, item, mp4, out):
     if papers:
         desc += ["■ 문제지 원문(한국교육과정평가원)"] + papers + [""]
     desc += ["이 영상의 예시는 모두 새로 만든 것이며 수능 문제 원문을 싣지 않았습니다.",
-             "내레이션은 AI 음성으로 만들었습니다.", "",
+             "내레이션은 AI 음성(Supertone의 공개 모델 Supertonic 3)으로 만들었습니다.", "",
              "#수능수학 #" + item["name"].replace(" ", "")]
     tags = [x.strip() for x in meta.get("태그", "").split(",") if x.strip()]
     title = meta.get("유튜브제목") or meta.get("제목") or item["name"]
@@ -319,9 +398,10 @@ def update_csv(tid, title, total, made):
     row = next((r for r in rows if r["세부항목"] == tid), None)
     if row is None:
         row = {k: "" for k in CSV_HEAD}; row["세부항목"] = tid; rows.append(row)
-    row["제목"], row["길이"], row["만든날"] = title, ts(total), made
-    if not row.get("유튜브URL"):
-        row["상태"] = "제작"
+    if row.get("유튜브URL"):
+        row["상태"] = f"새로 만듦 {made} {ts(total)} (다시 올리면 주소·길이·올린날 바꾸기)"
+    else:
+        row["제목"], row["길이"], row["만든날"], row["상태"] = title, ts(total), made, "제작"
     rows.sort(key=lambda r: r["세부항목"])
     with f.open("w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=CSV_HEAD, lineterminator="\n")
@@ -334,6 +414,7 @@ def main():
     ap.add_argument("track")
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--stills", action="store_true")
+    ap.add_argument("--voices", action="store_true")
     a = ap.parse_args()
     tid = a.track
     src = VID / tid / "강의.md"
@@ -349,6 +430,20 @@ def main():
     print(f"{tid} {item['name']}: 장면 {len(scenes)} · 단계 {sum(len(s['steps']) for s in scenes)} · 읽기 {n_chars}자")
     if a.check:
         return
+    voice = meta.get("목소리", DEFAULT_VOICE)
+
+    if a.voices:
+        out = VID / "_업로드" / "음성샘플"; out.mkdir(parents=True, exist_ok=True)
+        demo = [spoken(x) for x in sentences(scenes[min(3, len(scenes) - 1)]["steps"][0])][:2]
+        for v in VOICES:
+            pcm = []
+            for t in demo:
+                x, sr = synth(t, WORK / "voices", v); pcm += [x, np.zeros(int(.4 * sr), np.int16)]
+            tmpw = WORK / "voices" / "tmp.wav"
+            with wave.open(str(tmpw), "wb") as w:
+                w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(np.concatenate(pcm).tobytes())
+            ff(["-i", tmpw, "-c:a", "libmp3lame", "-q:a", "3", out / f"{v}.mp3"])
+        print("목소리 샘플:", out); return
 
     wd = WORK / tid
     (wd / "tts").mkdir(parents=True, exist_ok=True)
@@ -363,8 +458,8 @@ def main():
         render(job, wd)
         print("정지 화면:", out); return
 
-    steps, sr, total = plan(scenes, wd / "tts")
-    print(f"길이 {ts(total)} ({total:.1f}초)")
+    steps, sr, total = plan(scenes, wd / "tts", voice)
+    print(f"목소리 {voice} · 길이 {ts(total)} ({total:.1f}초)")
 
     frames = wd / "frames"; shutil.rmtree(frames, ignore_errors=True); frames.mkdir()
     job.update(out=str(frames), scenes=scene_jobs(meta, scenes, crumb, tid) + [thumb_job(meta, dom, grp)])
@@ -397,11 +492,23 @@ def main():
     name = re.sub(r"[^\w .\-]", "", f"{tid} {item['name']}").strip() + ".mp4"
     mp4 = outdir / name
     tmp = outdir / (name[:-4] + ".tmp.mp4")
-    ff(["-i", wd / "video.tmp.mp4", "-i", wd / "audio.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy",
-        "-af", "aresample=48000", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-shortest", "-movflags", "+faststart", tmp])
-    tmp.replace(mp4)
+    # 말소리 크기를 -16 LUFS(유튜브는 큰 소리만 줄이고 작은 소리는 키우지 않음)로 맞춘다
+    ff(["-i", wd / "audio.wav", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "48000", wd / "audio48.wav"])
+    ff(["-i", wd / "video.tmp.mp4", "-i", wd / "audio48.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy",
+        "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", tmp])
+    for k in range(1, 20):  # 이전 영상이 다른 프로그램에 열려 있어 바꿀 수 없으면 v2, v3 … 로
+        cand = mp4 if k == 1 else outdir / f"{name[:-4]} v{k}.mp4"
+        try:
+            tmp.replace(cand)
+        except PermissionError:
+            continue
+        if k > 1:
+            print(f"이전 영상 파일이 열려 있어 새 이름으로 저장: {cand.name}")
+        mp4 = cand
+        break
     ff(["-i", frames / "thumb_1_00.jpg", "-vf", "scale=1280:720:flags=lanczos", "-q:v", "2", outdir / "썸네일.jpg"])
 
+    check_audio(steps, sr, outdir / "발음검사.txt")
     write_srt(steps, VID / tid / "자막.srt")
     write_upload(meta, scenes, steps, total, tid, dom, grp, item, mp4, VID / tid / "업로드정보.md")
     update_csv(tid, meta.get("유튜브제목") or item["name"], total, datetime.date.today().isoformat())
