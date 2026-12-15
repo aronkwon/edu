@@ -1,32 +1,32 @@
 {
- "subjects": 203,
- "units": 756,
- "standards": 3504,
- "subject_edges": 203,
- "unit_edges": 756,
+ "subjects": 92,
+ "units": 434,
+ "standards": 1925,
+ "subject_edges": 89,
+ "unit_edges": 537,
  "standard_edges": 513,
  "exams": 1,
  "exam_items": 797,
  "by_domain": {
   "BASE": {
-   "subjects": 3,
-   "units": 12,
-   "standards": 48
+   "subjects": 2,
+   "units": 8,
+   "standards": 32
   },
   "KOR": {
-   "subjects": 15,
-   "units": 45,
-   "standards": 257
+   "subjects": 10,
+   "units": 40,
+   "standards": 216
   },
   "MATH": {
-   "subjects": 19,
-   "units": 69,
-   "standards": 435
+   "subjects": 13,
+   "units": 45,
+   "standards": 345
   },
   "ENG": {
-   "subjects": 18,
-   "units": 31,
-   "standards": 270
+   "subjects": 9,
+   "units": 18,
+   "standards": 159
   },
   "KHIS": {
    "subjects": 3,
@@ -34,14 +34,14 @@
    "standards": 66
   },
   "SOC": {
-   "subjects": 27,
-   "units": 151,
-   "standards": 451
+   "subjects": 19,
+   "units": 115,
+   "standards": 352
   },
   "SCI": {
-   "subjects": 22,
-   "units": 112,
-   "standards": 473
+   "subjects": 17,
+   "units": 99,
+   "standards": 414
   },
   "VOC": {
    "subjects": 1,
@@ -49,14 +49,9 @@
    "standards": 19
   },
   "FL": {
-   "subjects": 44,
-   "units": 142,
-   "standards": 652
-  },
-  "ETC": {
-   "subjects": 51,
-   "units": 169,
-   "standards": 833
+   "subjects": 18,
+   "units": 84,
+   "standards": 322
   }
  }
 }

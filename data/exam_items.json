@@ -20,7 +20,10 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/읽기"
+   "KOR.READ.LIT"
+  ],
+  "rel_tracks": [
+   "KOR.READ.INFER"
   ],
   "domains": [
    "KOR"
@@ -28,9 +31,7 @@
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "읽기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/공통-01.md",
   "local": "exams/_원문/2027학년도_수능/국어/공통-01",
@@ -60,7 +61,11 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/읽기"
+   "KOR.READ.ATT"
+  ],
+  "rel_tracks": [
+   "KOR.MEDIA.READ",
+   "KOR.WRITE.PROC"
   ],
   "domains": [
    "KOR"
@@ -68,9 +73,7 @@
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "읽기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/공통-02.md",
   "local": "exams/_원문/2027학년도_수능/국어/공통-02",
@@ -99,7 +102,10 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/읽기"
+   "KOR.READ.INFER"
+  ],
+  "rel_tracks": [
+   "KOR.READ.LIT"
   ],
   "domains": [
    "KOR"
@@ -107,9 +113,7 @@
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "읽기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/공통-03.md",
   "local": "exams/_원문/2027학년도_수능/국어/공통-03",
@@ -139,7 +143,11 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/읽기"
+   "KOR.READ.SYN"
+  ],
+  "rel_tracks": [
+   "KOR.WRITE.PROC",
+   "KOR.WRITE.INFO"
   ],
   "domains": [
    "KOR"
@@ -147,9 +155,7 @@
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "읽기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/공통-04.md",
   "local": "exams/_원문/2027학년도_수능/국어/공통-04",
@@ -179,7 +185,12 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/읽기"
+   "KOR.READ.LIT",
+   "KOR.READ.FIELD"
+  ],
+  "rel_tracks": [
+   "KOR.WRITE.EXPR",
+   "KOR.READ.INFER"
   ],
   "domains": [
    "KOR"
@@ -187,9 +198,7 @@
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "읽기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/공통-05.md",
   "local": "exams/_원문/2027학년도_수능/국어/공통-05",
@@ -219,7 +228,11 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/읽기"
+   "KOR.READ.CRIT",
+   "KOR.READ.FIELD"
+  ],
+  "rel_tracks": [
+   "KOR.WRITE.EXPR"
   ],
   "domains": [
    "KOR"
@@ -227,9 +240,7 @@
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "읽기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/공통-06.md",
   "local": "exams/_원문/2027학년도_수능/국어/공통-06",
@@ -259,7 +270,12 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/읽기"
+   "KOR.READ.LIT",
+   "KOR.READ.FIELD"
+  ],
+  "rel_tracks": [
+   "KOR.WRITE.EXPR",
+   "KOR.READ.INFER"
   ],
   "domains": [
    "KOR"
@@ -267,9 +283,7 @@
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "읽기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/공통-07.md",
   "local": "exams/_원문/2027학년도_수능/국어/공통-07",
@@ -299,7 +313,12 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/읽기"
+   "KOR.READ.SYN",
+   "KOR.READ.FIELD"
+  ],
+  "rel_tracks": [
+   "KOR.WRITE.INFO",
+   "KOR.WRITE.EXPR"
   ],
   "domains": [
    "KOR"
@@ -307,9 +326,7 @@
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "읽기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/공통-08.md",
   "local": "exams/_원문/2027학년도_수능/국어/공통-08",
@@ -338,7 +355,10 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/읽기"
+   "KOR.READ.LIT"
+  ],
+  "rel_tracks": [
+   "KOR.READ.INFER"
   ],
   "domains": [
    "KOR"
@@ -346,9 +366,7 @@
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "읽기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/공통-09.md",
   "local": "exams/_원문/2027학년도_수능/국어/공통-09",
@@ -378,7 +396,12 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/읽기"
+   "KOR.READ.LIT",
+   "KOR.READ.FIELD"
+  ],
+  "rel_tracks": [
+   "KOR.WRITE.INFO",
+   "KOR.READ.INFER"
   ],
   "domains": [
    "KOR"
@@ -386,9 +409,7 @@
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "읽기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/공통-10.md",
   "local": "exams/_원문/2027학년도_수능/국어/공통-10",
@@ -418,7 +439,12 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/읽기"
+   "KOR.READ.INFER",
+   "KOR.READ.FIELD"
+  ],
+  "rel_tracks": [
+   "KOR.WRITE.INFO",
+   "KOR.READ.LIT"
   ],
   "domains": [
    "KOR"
@@ -426,9 +452,7 @@
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "읽기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/공통-11.md",
   "local": "exams/_원문/2027학년도_수능/국어/공통-11",
@@ -457,7 +481,10 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/읽기"
+   "KOR.READ.FIELD"
+  ],
+  "rel_tracks": [
+   "KOR.WRITE.INFO"
   ],
   "domains": [
    "KOR"
@@ -465,9 +492,7 @@
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "읽기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/공통-12.md",
   "local": "exams/_원문/2027학년도_수능/국어/공통-12",
@@ -496,7 +521,10 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/읽기"
+   "KOR.READ.LIT"
+  ],
+  "rel_tracks": [
+   "KOR.READ.INFER"
   ],
   "domains": [
    "KOR"
@@ -504,9 +532,7 @@
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "읽기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/공통-13.md",
   "local": "exams/_원문/2027학년도_수능/국어/공통-13",
@@ -536,7 +562,12 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/읽기"
+   "KOR.READ.LIT",
+   "KOR.READ.FIELD"
+  ],
+  "rel_tracks": [
+   "KOR.WRITE.ARG",
+   "KOR.READ.INFER"
   ],
   "domains": [
    "KOR"
@@ -544,9 +575,7 @@
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "읽기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/공통-14.md",
   "local": "exams/_원문/2027학년도_수능/국어/공통-14",
@@ -576,7 +605,12 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/읽기"
+   "KOR.READ.LIT",
+   "KOR.READ.FIELD"
+  ],
+  "rel_tracks": [
+   "KOR.WRITE.ARG",
+   "KOR.READ.INFER"
   ],
   "domains": [
    "KOR"
@@ -584,9 +618,7 @@
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "읽기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/공통-15.md",
   "local": "exams/_원문/2027학년도_수능/국어/공통-15",
@@ -616,7 +648,12 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/읽기"
+   "KOR.READ.INFER",
+   "KOR.READ.FIELD"
+  ],
+  "rel_tracks": [
+   "KOR.WRITE.ARG",
+   "KOR.READ.LIT"
   ],
   "domains": [
    "KOR"
@@ -624,9 +661,7 @@
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "읽기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/공통-16.md",
   "local": "exams/_원문/2027학년도_수능/국어/공통-16",
@@ -655,7 +690,10 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/읽기"
+   "KOR.READ.FIELD"
+  ],
+  "rel_tracks": [
+   "KOR.WRITE.ARG"
   ],
   "domains": [
    "KOR"
@@ -663,9 +701,7 @@
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "읽기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/공통-17.md",
   "local": "exams/_원문/2027학년도_수능/국어/공통-17",
@@ -694,8 +730,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/문학"
+   "KOR.LIT.INTERP"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
@@ -731,8 +768,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/문학"
+   "KOR.LIT.INTERP"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
@@ -768,8 +806,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/문학"
+   "KOR.LIT.INTERP"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
@@ -806,8 +845,10 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/문학"
+   "KOR.LIT.INTERP",
+   "KOR.LIT.GENRE"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
@@ -843,8 +884,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/문학"
+   "KOR.LIT.INTERP"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
@@ -880,8 +922,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/문학"
+   "KOR.LIT.INTERP"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
@@ -917,8 +960,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/문학"
+   "KOR.LIT.INTERP"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
@@ -954,8 +998,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/문학"
+   "KOR.LIT.INTERP"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
@@ -992,8 +1037,10 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/문학"
+   "KOR.LIT.INTERP",
+   "KOR.LIT.GENRE"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
@@ -1029,8 +1076,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/문학"
+   "KOR.LIT.INTERP"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
@@ -1066,8 +1114,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/문학"
+   "KOR.LIT.INTERP"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
@@ -1103,8 +1152,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/문학"
+   "KOR.LIT.INTERP"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
@@ -1140,8 +1190,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/문학"
+   "KOR.LIT.INTERP"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
@@ -1178,8 +1229,10 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/문학"
+   "KOR.LIT.INTERP",
+   "KOR.LIT.GENRE"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
@@ -1215,8 +1268,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/문학"
+   "KOR.LIT.INTERP"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
@@ -1252,8 +1306,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/문학"
+   "KOR.LIT.INTERP"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
@@ -1290,8 +1345,10 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/문학"
+   "KOR.LIT.INTERP",
+   "KOR.LIT.GENRE"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
@@ -1327,17 +1384,16 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/듣기·말하기"
+   "KOR.TALK.PRES"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "듣기·말하기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/화법과작문-35.md",
   "local": "exams/_원문/2027학년도_수능/국어/화법과작문-35",
@@ -1366,17 +1422,16 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/듣기·말하기"
+   "KOR.TALK.PRES"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "듣기·말하기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/화법과작문-36.md",
   "local": "exams/_원문/2027학년도_수능/국어/화법과작문-36",
@@ -1405,17 +1460,16 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/듣기·말하기"
+   "KOR.TALK.PRES"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "듣기·말하기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/화법과작문-37.md",
   "local": "exams/_원문/2027학년도_수능/국어/화법과작문-37",
@@ -1444,17 +1498,16 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/듣기·말하기"
+   "KOR.TALK.CONV"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "듣기·말하기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/화법과작문-38.md",
   "local": "exams/_원문/2027학년도_수능/국어/화법과작문-38",
@@ -1483,17 +1536,16 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/쓰기"
+   "KOR.WRITE.INFO"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "쓰기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/화법과작문-39.md",
   "local": "exams/_원문/2027학년도_수능/국어/화법과작문-39",
@@ -1522,17 +1574,16 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/쓰기"
+   "KOR.WRITE.INFO"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "쓰기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/화법과작문-40.md",
   "local": "exams/_원문/2027학년도_수능/국어/화법과작문-40",
@@ -1561,17 +1612,16 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/쓰기"
+   "KOR.WRITE.PROC"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "쓰기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/화법과작문-41.md",
   "local": "exams/_원문/2027학년도_수능/국어/화법과작문-41",
@@ -1600,17 +1650,16 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/쓰기"
+   "KOR.WRITE.PROC"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "쓰기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/화법과작문-42.md",
   "local": "exams/_원문/2027학년도_수능/국어/화법과작문-42",
@@ -1639,17 +1688,16 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/쓰기"
+   "KOR.WRITE.ARG"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "쓰기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/화법과작문-43.md",
   "local": "exams/_원문/2027학년도_수능/국어/화법과작문-43",
@@ -1678,17 +1726,16 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/쓰기"
+   "KOR.WRITE.ARG"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "쓰기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/화법과작문-44.md",
   "local": "exams/_원문/2027학년도_수능/국어/화법과작문-44",
@@ -1718,17 +1765,17 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/쓰기"
+   "KOR.WRITE.ARG",
+   "KOR.WRITE.INFO"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "쓰기"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/화법과작문-45.md",
   "local": "exams/_원문/2027학년도_수능/국어/화법과작문-45",
@@ -1757,17 +1804,16 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/문법"
+   "KOR.GRAM.WORD"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "문법"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/언어와매체-35.md",
   "local": "exams/_원문/2027학년도_수능/국어/언어와매체-35",
@@ -1796,17 +1842,16 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/문법"
+   "KOR.GRAM.WORD"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "문법"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/언어와매체-36.md",
   "local": "exams/_원문/2027학년도_수능/국어/언어와매체-36",
@@ -1835,17 +1880,17 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/문법"
+   "KOR.GRAM.WORD",
+   "KOR.GRAM.SENT"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "문법"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/언어와매체-37.md",
   "local": "exams/_원문/2027학년도_수능/국어/언어와매체-37",
@@ -1874,17 +1919,17 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/문법"
+   "KOR.GRAM.WORD",
+   "KOR.GRAM.SENT"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "문법"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/언어와매체-38.md",
   "local": "exams/_원문/2027학년도_수능/국어/언어와매체-38",
@@ -1913,17 +1958,16 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/문법"
+   "KOR.GRAM.HIST"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "문법"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/언어와매체-39.md",
   "local": "exams/_원문/2027학년도_수능/국어/언어와매체-39",
@@ -1953,8 +1997,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/매체"
+   "KOR.MEDIA.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
@@ -1963,9 +2008,7 @@
   "unit_refs": [
    "매체 의사소통::매체 의사소통"
   ],
-  "track_refs": [
-   "매체"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/언어와매체-40.md",
   "local": "exams/_원문/2027학년도_수능/국어/언어와매체-40",
@@ -1995,8 +2038,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/매체"
+   "KOR.MEDIA.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
@@ -2005,9 +2049,7 @@
   "unit_refs": [
    "매체 의사소통::매체 의사소통"
   ],
-  "track_refs": [
-   "매체"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/언어와매체-41.md",
   "local": "exams/_원문/2027학년도_수능/국어/언어와매체-41",
@@ -2037,8 +2079,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/매체"
+   "KOR.MEDIA.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
@@ -2047,9 +2090,7 @@
   "unit_refs": [
    "매체 의사소통::매체 의사소통"
   ],
-  "track_refs": [
-   "매체"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/언어와매체-42.md",
   "local": "exams/_원문/2027학년도_수능/국어/언어와매체-42",
@@ -2078,17 +2119,16 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/문법"
+   "KOR.GRAM.SENT"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
   "concepts": [],
   "note": "",
   "unit_refs": [],
-  "track_refs": [
-   "문법"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/언어와매체-43.md",
   "local": "exams/_원문/2027학년도_수능/국어/언어와매체-43",
@@ -2118,8 +2158,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/매체"
+   "KOR.MEDIA.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
@@ -2128,9 +2169,7 @@
   "unit_refs": [
    "매체 의사소통::매체 의사소통"
   ],
-  "track_refs": [
-   "매체"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/언어와매체-44.md",
   "local": "exams/_원문/2027학년도_수능/국어/언어와매체-44",
@@ -2160,8 +2199,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KOR/매체"
+   "KOR.MEDIA.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "KOR"
   ],
@@ -2170,9 +2210,7 @@
   "unit_refs": [
    "매체 의사소통::매체 의사소통"
   ],
-  "track_refs": [
-   "매체"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/국어/언어와매체-45.md",
   "local": "exams/_원문/2027학년도_수능/국어/언어와매체-45",
@@ -2202,8 +2240,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.FUNC.EXPLOG"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -2239,8 +2278,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.CALC.DIFF"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -2276,8 +2316,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.SEQ.SEQ"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -2313,8 +2354,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.CALC.LIM"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -2350,8 +2392,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.CALC.INT"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -2387,8 +2430,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.FUNC.TRIG"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -2424,8 +2468,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.CALC.DIFF"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -2461,8 +2506,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.FUNC.EXPLOG"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -2498,8 +2544,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.CALC.INT"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -2535,8 +2582,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.FUNC.TRIG"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -2573,8 +2621,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.CALC.DIFF"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -2610,8 +2659,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.SEQ.SEQ"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -2648,8 +2698,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.CALC.INT"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -2686,8 +2737,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.FUNC.EXPLOG"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -2724,8 +2776,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.CALC.LIM"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -2761,8 +2814,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.FUNC.EXPLOG"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -2798,8 +2852,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.CALC.INT"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -2836,8 +2891,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.SEQ.SEQ"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -2873,8 +2929,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.CALC.DIFF"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -2910,8 +2967,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.FUNC.TRIG"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -2948,8 +3006,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.CALC.DIFF"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -2986,8 +3045,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.SEQ.SEQ"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3023,8 +3083,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/자료와 가능성"
+   "MATH.STAT.COUNT"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3060,8 +3121,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/자료와 가능성"
+   "MATH.STAT.PROB"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3097,8 +3159,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/자료와 가능성"
+   "MATH.STAT.DATA"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3134,8 +3197,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/자료와 가능성"
+   "MATH.STAT.PROB"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3172,8 +3236,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/자료와 가능성"
+   "MATH.STAT.DATA"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3210,8 +3275,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/자료와 가능성"
+   "MATH.STAT.COUNT"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3247,8 +3313,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/자료와 가능성"
+   "MATH.STAT.DATA"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3285,8 +3352,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/자료와 가능성"
+   "MATH.STAT.PROB"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3322,8 +3390,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.CALC.DIFF"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3360,8 +3429,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.CALC.INT"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3397,8 +3467,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.CALC.LIM"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3434,8 +3505,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.CALC.INT"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3472,8 +3544,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.CALC.DIFF"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3510,8 +3583,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.CALC.DIFF"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3548,8 +3622,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.CALC.LIM"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3587,8 +3662,10 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/변화와 관계"
+   "MATH.CALC.INT",
+   "MATH.CALC.DIFF"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3625,8 +3702,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/도형과 측정"
+   "MATH.GEO.VEC"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3662,8 +3740,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/도형과 측정"
+   "MATH.GEO.COORD"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3699,8 +3778,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/도형과 측정"
+   "MATH.GEO.COORD"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3736,8 +3816,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/도형과 측정"
+   "MATH.GEO.COORD"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3773,8 +3854,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/도형과 측정"
+   "MATH.GEO.SOLID"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3810,8 +3892,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/도형과 측정"
+   "MATH.GEO.VEC"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3848,8 +3931,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/도형과 측정"
+   "MATH.GEO.COORD"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3886,8 +3970,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH/도형과 측정"
+   "MATH.GEO.SOLID"
   ],
+  "rel_tracks": [],
   "domains": [
    "MATH"
   ],
@@ -3925,8 +4010,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.INFER"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -3964,8 +4050,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.MAIN"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4003,8 +4090,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.MAIN"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4042,8 +4130,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.DETAIL"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4081,8 +4170,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.DETAIL"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4120,8 +4210,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.DETAIL"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4159,8 +4250,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.LOGIC"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4198,8 +4290,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.DETAIL"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4237,8 +4330,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.DETAIL"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4278,8 +4372,10 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.DETAIL",
+   "ENG.COMP.ATT"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4317,8 +4413,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.INFER"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4356,8 +4453,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.INFER"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4395,8 +4493,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.INFER"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4434,8 +4533,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.INFER"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4473,8 +4573,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.INFER"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4512,8 +4613,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.MAIN"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4551,8 +4653,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.DETAIL"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4590,8 +4693,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.INFER"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4629,8 +4733,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.INFER"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4668,8 +4773,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.MAIN"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4707,8 +4813,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.INFER"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4746,8 +4853,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.MAIN"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4785,8 +4893,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.MAIN"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4824,8 +4933,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.MAIN"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4865,8 +4975,10 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.DETAIL",
+   "ENG.COMP.ATT"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4904,8 +5016,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.DETAIL"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4943,8 +5056,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.DETAIL"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -4982,8 +5096,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.DETAIL"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -5021,8 +5136,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/표현"
+   "ENG.PROD.FORM"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -5060,8 +5176,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.INFER"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -5099,8 +5216,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.LOGIC"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -5138,8 +5256,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.LOGIC"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -5177,8 +5296,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.LOGIC"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -5216,8 +5336,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.LOGIC"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -5255,8 +5376,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.LOGIC"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -5294,8 +5416,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.LOGIC"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -5333,8 +5456,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.LOGIC"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -5372,8 +5496,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.LOGIC"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -5411,8 +5536,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.LOGIC"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -5454,9 +5580,10 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해",
-   "ENG/표현"
+   "ENG.COMP.MAIN",
+   "ENG.PROD.SUM"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -5494,8 +5621,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.MAIN"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -5533,8 +5661,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.INFER"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -5572,8 +5701,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.LOGIC"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -5611,8 +5741,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.DETAIL"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -5650,8 +5781,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "ENG/이해"
+   "ENG.COMP.DETAIL"
   ],
+  "rel_tracks": [],
   "domains": [
    "ENG"
   ],
@@ -5687,8 +5819,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KHIS/전근대 한국사"
+   "KHIS.PRE.ANC"
   ],
+  "rel_tracks": [],
   "domains": [
    "KHIS"
   ],
@@ -5724,8 +5857,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KHIS/전근대 한국사"
+   "KHIS.PRE.ANC"
   ],
+  "rel_tracks": [],
   "domains": [
    "KHIS"
   ],
@@ -5761,8 +5895,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KHIS/전근대 한국사"
+   "KHIS.PRE.THEME"
   ],
+  "rel_tracks": [],
   "domains": [
    "KHIS"
   ],
@@ -5798,8 +5933,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KHIS/전근대 한국사"
+   "KHIS.PRE.JOSEON"
   ],
+  "rel_tracks": [],
   "domains": [
    "KHIS"
   ],
@@ -5835,8 +5971,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KHIS/전근대 한국사"
+   "KHIS.PRE.GORYEO"
   ],
+  "rel_tracks": [],
   "domains": [
    "KHIS"
   ],
@@ -5874,8 +6011,10 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KHIS/전근대 한국사"
+   "KHIS.PRE.JOSEON",
+   "KHIS.PRE.THEME"
   ],
+  "rel_tracks": [],
   "domains": [
    "KHIS"
   ],
@@ -5911,8 +6050,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KHIS/근대 한국사"
+   "KHIS.MOD.OPEN"
   ],
+  "rel_tracks": [],
   "domains": [
    "KHIS"
   ],
@@ -5949,8 +6089,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KHIS/근대 한국사"
+   "KHIS.MOD.OPEN"
   ],
+  "rel_tracks": [],
   "domains": [
    "KHIS"
   ],
@@ -5986,8 +6127,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KHIS/근대 한국사"
+   "KHIS.MOD.OPEN"
   ],
+  "rel_tracks": [],
   "domains": [
    "KHIS"
   ],
@@ -6023,8 +6165,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KHIS/일제 강점기"
+   "KHIS.COL.MOVE"
   ],
+  "rel_tracks": [],
   "domains": [
    "KHIS"
   ],
@@ -6060,8 +6203,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KHIS/일제 강점기"
+   "KHIS.COL.MOVE"
   ],
+  "rel_tracks": [],
   "domains": [
    "KHIS"
   ],
@@ -6097,8 +6241,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KHIS/일제 강점기"
+   "KHIS.COL.MOVE"
   ],
+  "rel_tracks": [],
   "domains": [
    "KHIS"
   ],
@@ -6135,8 +6280,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KHIS/근대 한국사"
+   "KHIS.MOD.OPEN"
   ],
+  "rel_tracks": [],
   "domains": [
    "KHIS"
   ],
@@ -6172,8 +6318,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KHIS/근대 한국사"
+   "KHIS.MOD.DEFEND"
   ],
+  "rel_tracks": [],
   "domains": [
    "KHIS"
   ],
@@ -6209,8 +6356,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KHIS/일제 강점기"
+   "KHIS.COL.RULE"
   ],
+  "rel_tracks": [],
   "domains": [
    "KHIS"
   ],
@@ -6247,8 +6395,10 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KHIS/일제 강점기"
+   "KHIS.COL.RULE",
+   "KHIS.COL.MOVE"
   ],
+  "rel_tracks": [],
   "domains": [
    "KHIS"
   ],
@@ -6284,8 +6434,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KHIS/현대 한국사"
+   "KHIS.CON.DEV"
   ],
+  "rel_tracks": [],
   "domains": [
    "KHIS"
   ],
@@ -6321,8 +6472,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KHIS/현대 한국사"
+   "KHIS.CON.DEV"
   ],
+  "rel_tracks": [],
   "domains": [
    "KHIS"
   ],
@@ -6358,8 +6510,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KHIS/현대 한국사"
+   "KHIS.CON.FOUND"
   ],
+  "rel_tracks": [],
   "domains": [
    "KHIS"
   ],
@@ -6396,8 +6549,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "KHIS/현대 한국사"
+   "KHIS.CON.NOW"
   ],
+  "rel_tracks": [],
   "domains": [
    "KHIS"
   ],
@@ -6433,8 +6587,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.APPLIED"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -6470,8 +6625,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.APPLIED"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -6507,8 +6663,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.APPLIED"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -6544,8 +6701,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.APPLIED"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -6581,8 +6739,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.APPLIED"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -6618,8 +6777,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.APPLIED"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -6655,8 +6815,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.APPLIED"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -6692,8 +6853,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.APPLIED"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -6731,8 +6893,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.APPLIED"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -6768,8 +6931,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.APPLIED"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -6805,8 +6969,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.APPLIED"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -6842,8 +7007,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.APPLIED"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -6879,8 +7045,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.APPLIED"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -6916,8 +7083,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.APPLIED"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -6951,8 +7119,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.APPLIED"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -6990,8 +7159,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.APPLIED"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7025,8 +7195,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.APPLIED"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7064,8 +7235,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.APPLIED"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7099,8 +7271,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.APPLIED"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7138,8 +7311,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.APPLIED"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7175,8 +7349,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7212,8 +7387,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.WEST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7249,8 +7425,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7286,8 +7463,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.WEST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7323,8 +7501,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.WEST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7360,8 +7539,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7399,8 +7579,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.WEST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7436,8 +7617,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7471,8 +7653,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7510,8 +7693,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.WEST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7547,8 +7731,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7584,8 +7769,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7621,8 +7807,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.WEST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7660,8 +7847,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7697,8 +7885,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.WEST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7734,8 +7923,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.WEST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7771,8 +7961,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.WEST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7810,8 +8001,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.WEST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7847,8 +8039,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.WEST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7884,8 +8077,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/윤리"
+   "SOC.ETH.WEST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7921,8 +8115,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.MAP"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7956,8 +8151,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.NAT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -7966,7 +8162,9 @@
   "unit_refs": [
    "한국지리 탐구::환경과 지속가능성 탐구"
   ],
-  "track_refs": [],
+  "track_refs": [
+   "SOC.GEO.NAT"
+  ],
   "exam2028": false,
   "doc": "exams/2027학년도_수능/사회탐구/한국지리-02.md",
   "local": "exams/_원문/2027학년도_수능/사회탐구/한국지리-02",
@@ -7995,8 +8193,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.ENV"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8032,8 +8231,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.ENV"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8069,8 +8269,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.KOR"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8106,8 +8307,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.KOR"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8143,8 +8345,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.ENV"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8178,8 +8381,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.POP"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8217,8 +8421,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.KOR"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8254,8 +8459,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.MAP"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8291,8 +8497,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.MAP"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8328,8 +8535,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.MAP"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8365,8 +8573,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.NAT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8402,8 +8611,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.ENV"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8437,8 +8647,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.NAT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8447,7 +8658,9 @@
   "unit_refs": [
    "한국지리 탐구::환경과 지속가능성 탐구"
   ],
-  "track_refs": [],
+  "track_refs": [
+   "SOC.GEO.NAT"
+  ],
   "exam2028": false,
   "doc": "exams/2027학년도_수능/사회탐구/한국지리-15.md",
   "local": "exams/_원문/2027학년도_수능/사회탐구/한국지리-15",
@@ -8476,8 +8689,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.KOR"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8513,8 +8727,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.MAP"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8550,8 +8765,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.ENV"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8589,8 +8805,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.KOR"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8626,8 +8843,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.KOR"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8663,8 +8881,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.POP"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8700,8 +8919,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.NAT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8737,8 +8957,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.POP"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8774,8 +8995,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.NAT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8815,7 +9037,10 @@
    "세계시민과 지리@고::네트워크 세계, 세계의 인구와 경제 공간"
   ],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.WORLD"
+  ],
+  "rel_tracks": [
+   "SOC.GEO.POP"
   ],
   "domains": [
    "SOC"
@@ -8852,8 +9077,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.POP"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8887,8 +9113,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.WORLD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8926,8 +9153,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.NAT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -8963,8 +9191,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.ENV"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9000,8 +9229,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.POP"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9037,8 +9267,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.NAT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9074,8 +9305,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.POP"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9109,8 +9341,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.WORLD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9148,8 +9381,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.POP"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9185,8 +9419,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.NAT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9226,7 +9461,10 @@
    "세계시민과 지리@고::지속가능한 세계, 세계의 환경 문제와 평화"
   ],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.WORLD"
+  ],
+  "rel_tracks": [
+   "SOC.GEO.ENV"
   ],
   "domains": [
    "SOC"
@@ -9261,8 +9499,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.POP"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9300,8 +9539,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.ENV"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9337,8 +9577,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.ENV"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9374,8 +9615,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/지리"
+   "SOC.GEO.NAT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9411,8 +9653,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9448,8 +9691,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9483,8 +9727,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9522,8 +9767,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9559,8 +9805,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9594,8 +9841,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9635,8 +9883,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9672,8 +9921,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9709,8 +9959,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9746,8 +9997,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9783,8 +10035,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9818,8 +10071,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9855,8 +10109,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9894,8 +10149,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9931,8 +10187,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -9966,8 +10223,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10005,8 +10263,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10040,8 +10299,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10079,8 +10339,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10118,8 +10379,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.EAST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10155,8 +10417,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.WORLD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10192,8 +10455,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.WORLD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10229,8 +10493,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.WORLD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10266,8 +10531,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.WORLD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10303,8 +10569,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.WORLD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10340,8 +10607,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.WORLD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10381,8 +10649,9 @@
    "세계사@고::지역 세계의 형성"
   ],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.WORLD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10418,8 +10687,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.WORLD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10455,8 +10725,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.WORLD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10492,8 +10763,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.WORLD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10529,8 +10801,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.WORLD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10566,8 +10839,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.WORLD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10603,8 +10877,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.WORLD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10638,8 +10913,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.WORLD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10675,8 +10951,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.WORLD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10714,8 +10991,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.WORLD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10751,8 +11029,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.WORLD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10788,8 +11067,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.WORLD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10827,8 +11107,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.WORLD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10864,8 +11145,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/역사"
+   "SOC.HIST.WORLD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10899,8 +11181,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/경제"
+   "SOC.ECON.MARKET"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10938,8 +11221,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/경제"
+   "SOC.ECON.MARKET"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -10977,8 +11261,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/경제"
+   "SOC.ECON.MARKET"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11014,8 +11299,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/경제"
+   "SOC.ECON.MARKET"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11051,8 +11337,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/경제"
+   "SOC.ECON.MARKET"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11088,8 +11375,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/경제"
+   "SOC.ECON.MARKET"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11125,8 +11413,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/경제"
+   "SOC.ECON.MACRO"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11166,8 +11455,9 @@
    "금융과 경제생활@고::저축과 투자"
   ],
   "tracks": [
-   "SOC/경제"
+   "SOC.ECON.FIN"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11205,8 +11495,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/경제"
+   "SOC.ECON.MARKET"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11244,8 +11535,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/경제"
+   "SOC.ECON.MARKET"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11281,8 +11573,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/경제"
+   "SOC.ECON.MACRO"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11320,8 +11613,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/경제"
+   "SOC.ECON.FIN"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11359,8 +11653,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/경제"
+   "SOC.ECON.MACRO"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11396,8 +11691,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/경제"
+   "SOC.ECON.TRADE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11433,8 +11729,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/경제"
+   "SOC.ECON.MACRO"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11470,8 +11767,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/경제"
+   "SOC.ECON.TRADE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11507,8 +11805,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/경제"
+   "SOC.ECON.MACRO"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11546,8 +11845,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/경제"
+   "SOC.ECON.FIN"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11583,8 +11883,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/경제"
+   "SOC.ECON.TRADE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11620,8 +11921,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/경제"
+   "SOC.ECON.TRADE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11657,8 +11959,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/정치·법"
+   "SOC.POL.DEM"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11694,8 +11997,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/정치·법"
+   "SOC.POL.CONST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11731,8 +12035,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/정치·법"
+   "SOC.POL.CONST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11768,8 +12073,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/정치·법"
+   "SOC.POL.CONST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11805,8 +12111,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/정치·법"
+   "SOC.POL.CONST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11842,8 +12149,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/정치·법"
+   "SOC.POL.CONST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11879,8 +12187,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/정치·법"
+   "SOC.POL.LAW"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11916,8 +12225,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/정치·법"
+   "SOC.POL.INTL"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11955,8 +12265,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/정치·법"
+   "SOC.POL.DEM"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -11992,8 +12303,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/정치·법"
+   "SOC.POL.CONST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12029,8 +12341,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/정치·법"
+   "SOC.POL.CONST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12066,8 +12379,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/정치·법"
+   "SOC.POL.LAW"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12105,8 +12419,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/정치·법"
+   "SOC.POL.INTL"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12142,8 +12457,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/정치·법"
+   "SOC.POL.LAW"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12179,8 +12495,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/정치·법"
+   "SOC.POL.LAW"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12216,8 +12533,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/정치·법"
+   "SOC.POL.LAW"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12253,8 +12571,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/정치·법"
+   "SOC.POL.CONST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12292,8 +12611,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/정치·법"
+   "SOC.POL.CONST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12329,8 +12649,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/정치·법"
+   "SOC.POL.CONST"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12366,8 +12687,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/정치·법"
+   "SOC.POL.DEM"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12403,8 +12725,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/사회·문화"
+   "SOC.SOCU.METHOD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12440,8 +12763,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/사회·문화"
+   "SOC.SOCU.STRUCT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12477,8 +12801,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/사회·문화"
+   "SOC.SOCU.STRUCT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12514,8 +12839,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/사회·문화"
+   "SOC.SOCU.STRUCT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12551,8 +12877,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/사회·문화"
+   "SOC.SOCU.METHOD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12588,8 +12915,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/사회·문화"
+   "SOC.SOCU.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12625,8 +12953,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/사회·문화"
+   "SOC.SOCU.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12664,8 +12993,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/사회·문화"
+   "SOC.SOCU.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12701,8 +13031,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/사회·문화"
+   "SOC.SOCU.METHOD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12738,8 +13069,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/사회·문화"
+   "SOC.SOCU.INEQ"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12775,8 +13107,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/사회·문화"
+   "SOC.SOCU.CHANGE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12812,8 +13145,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/사회·문화"
+   "SOC.SOCU.METHOD"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12849,8 +13183,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/사회·문화"
+   "SOC.SOCU.INEQ"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12888,8 +13223,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/사회·문화"
+   "SOC.SOCU.STRUCT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12925,8 +13261,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/사회·문화"
+   "SOC.SOCU.INEQ"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12962,8 +13299,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/사회·문화"
+   "SOC.SOCU.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -12999,8 +13337,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/사회·문화"
+   "SOC.SOCU.CHANGE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -13036,8 +13375,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/사회·문화"
+   "SOC.SOCU.CHANGE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -13073,8 +13413,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/사회·문화"
+   "SOC.SOCU.INEQ"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -13110,8 +13451,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SOC/사회·문화"
+   "SOC.SOCU.CHANGE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SOC"
   ],
@@ -13145,8 +13487,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.WAVE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -13155,7 +13498,9 @@
   "unit_refs": [
    "물리학::빛과 물질"
   ],
-  "track_refs": [],
+  "track_refs": [
+   "SCI.PHY.WAVE"
+  ],
   "exam2028": false,
   "doc": "exams/2027학년도_수능/과학탐구/물리학1-01.md",
   "local": "exams/_원문/2027학년도_수능/과학탐구/물리학1-01",
@@ -13184,8 +13529,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.MOTION"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -13221,8 +13567,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.MODERN"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -13258,8 +13605,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.MODERN"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -13295,8 +13643,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.ELEC"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -13334,8 +13683,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.ENERGY"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -13371,8 +13721,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.MODERN"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -13408,8 +13759,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.MOTION"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -13445,8 +13797,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.WAVE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -13486,7 +13839,10 @@
    "물리학@고::힘과 에너지"
   ],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.ELEC"
+  ],
+  "rel_tracks": [
+   "SCI.PHY.MOTION"
   ],
   "domains": [
    "SCI"
@@ -13523,8 +13879,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.WAVE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -13560,8 +13917,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.MODERN"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -13597,8 +13955,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.WAVE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -13634,8 +13993,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.MOTION"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -13671,8 +14031,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.MODERN"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -13708,8 +14069,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.ELEC"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -13745,8 +14107,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.MOTION"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -13782,8 +14145,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.ELEC"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -13819,8 +14183,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.ELEC"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -13858,8 +14223,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.MOTION"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -13895,8 +14261,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.REACT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -13932,8 +14299,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.ATOM"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -13969,8 +14337,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.REACT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -14006,8 +14375,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.ATOM"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -14043,8 +14413,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.REACT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -14082,8 +14453,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.ATOM"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -14119,17 +14491,16 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.ATOM"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
   "concepts": [],
   "note": "2015 '화학Ⅰ' → 2022 '화학'; 오비탈·전자 배치는 2022 고등 과목에서 빠진 내용",
   "unit_refs": [],
-  "track_refs": [
-   "화학"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/과학탐구/화학1-07.md",
   "local": "exams/_원문/2027학년도_수능/과학탐구/화학1-07",
@@ -14162,17 +14533,16 @@
    "화학@고::물질의 구조와 성질"
   ],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.ATOM"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
   "concepts": [],
   "note": "2015 '화학Ⅰ' → 2022 '화학'; 주기적 성질은 2022 '화학'에서 전기 음성도만 남음",
   "unit_refs": [],
-  "track_refs": [
-   "화학"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/과학탐구/화학1-08.md",
   "local": "exams/_원문/2027학년도_수능/과학탐구/화학1-08",
@@ -14201,8 +14571,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.ATOM"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -14238,8 +14609,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.ACID"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -14273,8 +14645,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.ATOM"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -14284,7 +14657,7 @@
    "통합과학1::물질과 규칙성"
   ],
   "track_refs": [
-   "화학"
+   "SCI.CHEM.ATOM"
   ],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/과학탐구/화학1-11.md",
@@ -14314,17 +14687,16 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.ATOM"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
   "concepts": [],
   "note": "2015 '화학Ⅰ' → 2022 '화학'; 오비탈·전자 배치는 2022 고등 과목에서 빠진 내용",
   "unit_refs": [],
-  "track_refs": [
-   "화학"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/과학탐구/화학1-12.md",
   "local": "exams/_원문/2027학년도_수능/과학탐구/화학1-12",
@@ -14353,17 +14725,16 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.ATOM"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
   "concepts": [],
   "note": "2015 '화학Ⅰ' → 2022 '화학'; 주기적 성질은 2022 '화학'에서 전기 음성도만 남음",
   "unit_refs": [],
-  "track_refs": [
-   "화학"
-  ],
+  "track_refs": [],
   "exam2028": true,
   "doc": "exams/2027학년도_수능/과학탐구/화학1-13.md",
   "local": "exams/_원문/2027학년도_수능/과학탐구/화학1-13",
@@ -14392,8 +14763,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.MATTER"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -14431,8 +14803,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.ACID"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -14468,8 +14841,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.ACID"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -14505,8 +14879,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.ACID"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -14544,8 +14919,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.REACT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -14581,8 +14957,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.REACT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -14618,8 +14995,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.ACID"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -14655,8 +15033,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.CELL"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -14692,8 +15071,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.BODY"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -14731,8 +15111,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.GENE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -14768,8 +15149,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.BODY"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -14807,8 +15189,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.ECO"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -14846,8 +15229,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.BODY"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -14883,8 +15267,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.BODY"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -14920,8 +15305,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.BODY"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -14957,8 +15343,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.BODY"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -14998,7 +15385,10 @@
    "생명과학@고::생명 시스템의 구성"
   ],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.BODY"
+  ],
+  "rel_tracks": [
+   "SCI.BIO.CELL"
   ],
   "domains": [
    "SCI"
@@ -15035,8 +15425,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.BODY"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15072,8 +15463,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.GENE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15111,8 +15503,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.BODY"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15148,8 +15541,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.ECO"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15183,8 +15577,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.BODY"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15226,8 +15621,9 @@
    "생물의 유전@고::유전자와 유전물질"
   ],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.GENE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15265,8 +15661,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.GENE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15302,8 +15699,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.GENE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15339,8 +15737,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.GENE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15376,8 +15775,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.EVOL"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15413,8 +15813,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SOLID"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15450,8 +15851,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SOLID"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15487,8 +15889,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.ATMOS"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15524,8 +15927,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.ATMOS"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15561,8 +15965,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SPACE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15598,8 +16003,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SOLID"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15635,8 +16041,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.ATMOS"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15672,8 +16079,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SPACE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15709,8 +16117,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SOLID"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15746,8 +16155,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SOLID"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15783,8 +16193,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SPACE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15820,8 +16231,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.ATMOS"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15857,8 +16269,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.ATMOS"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15894,8 +16307,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SPACE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15931,8 +16345,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.CLIM"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -15968,8 +16383,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SOLID"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16005,8 +16421,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SOLID"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16042,8 +16459,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SPACE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16079,8 +16497,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SPACE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16116,8 +16535,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SPACE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16157,7 +16577,10 @@
    "전자기와 양자@고::양자와 미시세계"
   ],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.WAVE"
+  ],
+  "rel_tracks": [
+   "SCI.PHY.MODERN"
   ],
   "domains": [
    "SCI"
@@ -16194,8 +16617,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.MODERN"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16231,8 +16655,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.WAVE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16268,8 +16693,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.WAVE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16305,8 +16731,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.ELEC"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16342,8 +16769,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.WAVE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16379,8 +16807,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.ELEC"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16416,8 +16845,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.MOTION"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16453,8 +16883,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.MOTION"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16494,8 +16925,9 @@
    "물리학@고::전기와 자기"
   ],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.ELEC"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16535,8 +16967,9 @@
    "물리학@고::힘과 에너지"
   ],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.MOTION"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16572,7 +17005,10 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.MOTION"
+  ],
+  "rel_tracks": [
+   "SCI.PHY.MODERN"
   ],
   "domains": [
    "SCI"
@@ -16582,7 +17018,9 @@
   "unit_refs": [
    "역학과 에너지::시공간과 운동"
   ],
-  "track_refs": [],
+  "track_refs": [
+   "SCI.PHY.MOTION"
+  ],
   "exam2028": false,
   "doc": "exams/2027학년도_수능/과학탐구/물리학2-12.md",
   "local": "exams/_원문/2027학년도_수능/과학탐구/물리학2-12",
@@ -16611,8 +17049,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.MOTION"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16648,8 +17087,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.ELEC"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16689,8 +17129,9 @@
    "물리학@고::힘과 에너지"
   ],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.MOTION"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16726,8 +17167,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.ELEC"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16763,8 +17205,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.ELEC"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16800,8 +17243,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.ELEC"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16837,8 +17281,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.MOTION"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16874,8 +17319,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/물리"
+   "SCI.PHY.MOTION"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16911,8 +17357,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.REACT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16950,8 +17397,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.ACID"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -16987,8 +17435,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.MATTER"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -17028,8 +17477,9 @@
    "물질과 에너지@고::화학 변화의 자발성"
   ],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.REACT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -17065,8 +17515,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.ACID"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -17102,8 +17553,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.MATTER"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -17139,8 +17591,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.REACT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -17178,8 +17631,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.ACID"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -17215,8 +17669,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.MATTER"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -17254,8 +17709,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.MATTER"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -17295,8 +17751,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.MATTER"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -17332,8 +17789,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.ACID"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -17369,8 +17827,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.MATTER"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -17406,8 +17865,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.REACT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -17443,8 +17903,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.MATTER"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -17480,8 +17941,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.REACT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -17517,8 +17979,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.MATTER"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -17558,7 +18021,10 @@
    "물질과 에너지@고::물질의 세 가지 상태"
   ],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.REACT"
+  ],
+  "rel_tracks": [
+   "SCI.CHEM.MATTER"
   ],
   "domains": [
    "SCI"
@@ -17599,7 +18065,10 @@
    "물질과 에너지@고::물질의 세 가지 상태"
   ],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.REACT"
+  ],
+  "rel_tracks": [
+   "SCI.CHEM.MATTER"
   ],
   "domains": [
    "SCI"
@@ -17636,8 +18105,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/화학"
+   "SCI.CHEM.REACT"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -17673,8 +18143,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.CELL"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -17712,8 +18183,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.CELL"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -17751,8 +18223,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.CELL"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -17788,8 +18261,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.CELL"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -17827,8 +18301,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.CELL"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -17864,8 +18339,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.GENE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -17899,8 +18375,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.EVOL"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -17909,7 +18386,9 @@
   "unit_refs": [
    "생명과학::생명의 연속성과 다양성"
   ],
-  "track_refs": [],
+  "track_refs": [
+   "SCI.BIO.EVOL"
+  ],
   "exam2028": false,
   "doc": "exams/2027학년도_수능/과학탐구/생명과학2-07.md",
   "local": "exams/_원문/2027학년도_수능/과학탐구/생명과학2-07",
@@ -17938,8 +18417,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.CELL"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -17975,8 +18455,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.EVOL"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18014,8 +18495,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.CELL"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18055,8 +18537,9 @@
    "생물의 유전@고::유전자의 발현"
   ],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.GENE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18092,8 +18575,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.CELL"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18129,8 +18613,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.GENE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18166,8 +18651,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.EVOL"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18205,8 +18691,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.CELL"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18242,8 +18729,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.EVOL"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18279,8 +18767,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.GENE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18316,8 +18805,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.GENE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18353,8 +18843,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.EVOL"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18390,8 +18881,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/생명과학"
+   "SCI.BIO.GENE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18425,8 +18917,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SOLID"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18464,8 +18957,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SPACE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18501,8 +18995,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SOLID"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18538,8 +19033,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.ATMOS"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18573,8 +19069,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SOLID"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18612,8 +19109,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.ATMOS"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18647,8 +19145,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SOLID"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18686,8 +19185,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.ATMOS"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18723,8 +19223,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.ATMOS"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18760,8 +19261,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SOLID"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18797,8 +19299,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.ATMOS"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18834,8 +19337,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SPACE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18869,8 +19373,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SOLID"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18908,8 +19413,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SPACE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18945,8 +19451,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.ATMOS"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -18983,8 +19490,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SPACE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -19022,8 +19530,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SPACE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -19057,8 +19566,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.SPACE"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -19096,8 +19606,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.ATMOS"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -19133,8 +19644,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "SCI/지구과학"
+   "SCI.EARTH.ATMOS"
   ],
+  "rel_tracks": [],
   "domains": [
    "SCI"
   ],
@@ -19170,8 +19682,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "VOC/직업 생활"
+   "VOC.WORK.CAREER"
   ],
+  "rel_tracks": [],
   "domains": [
    "VOC"
   ],
@@ -19211,7 +19724,10 @@
    "성공적인 직업 생활@고::일과 직업"
   ],
   "tracks": [
-   "VOC/직업 생활"
+   "VOC.WORK.EMP"
+  ],
+  "rel_tracks": [
+   "VOC.WORK.JOB"
   ],
   "domains": [
    "VOC"
@@ -19248,8 +19764,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "VOC/직업 생활"
+   "VOC.WORK.EMP"
   ],
+  "rel_tracks": [],
   "domains": [
    "VOC"
   ],
@@ -19285,8 +19802,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "VOC/직업 생활"
+   "VOC.WORK.EMP"
   ],
+  "rel_tracks": [],
   "domains": [
    "VOC"
   ],
@@ -19322,8 +19840,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "VOC/직업 생활"
+   "VOC.WORK.SKILL"
   ],
+  "rel_tracks": [],
   "domains": [
    "VOC"
   ],
@@ -19359,8 +19878,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "VOC/직업 생활"
+   "VOC.WORK.JOB"
   ],
+  "rel_tracks": [],
   "domains": [
    "VOC"
   ],
@@ -19396,8 +19916,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "VOC/직업 생활"
+   "VOC.WORK.EMP"
   ],
+  "rel_tracks": [],
   "domains": [
    "VOC"
   ],
@@ -19433,8 +19954,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "VOC/직업 생활"
+   "VOC.WORK.ETHIC"
   ],
+  "rel_tracks": [],
   "domains": [
    "VOC"
   ],
@@ -19470,8 +19992,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "VOC/직업 생활"
+   "VOC.WORK.ETHIC"
   ],
+  "rel_tracks": [],
   "domains": [
    "VOC"
   ],
@@ -19507,8 +20030,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "VOC/직업 생활"
+   "VOC.WORK.ETHIC"
   ],
+  "rel_tracks": [],
   "domains": [
    "VOC"
   ],
@@ -19544,8 +20068,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "VOC/직업 생활"
+   "VOC.WORK.SKILL"
   ],
+  "rel_tracks": [],
   "domains": [
    "VOC"
   ],
@@ -19581,8 +20106,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "VOC/직업 생활"
+   "VOC.WORK.ETHIC"
   ],
+  "rel_tracks": [],
   "domains": [
    "VOC"
   ],
@@ -19616,8 +20142,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "VOC/직업 생활"
+   "VOC.WORK.JOB"
   ],
+  "rel_tracks": [],
   "domains": [
    "VOC"
   ],
@@ -19655,8 +20182,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "VOC/직업 생활"
+   "VOC.WORK.ETHIC"
   ],
+  "rel_tracks": [],
   "domains": [
    "VOC"
   ],
@@ -19694,8 +20222,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "VOC/직업 생활"
+   "VOC.WORK.EMP"
   ],
+  "rel_tracks": [],
   "domains": [
    "VOC"
   ],
@@ -19731,8 +20260,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "VOC/직업 생활"
+   "VOC.WORK.CAREER"
   ],
+  "rel_tracks": [],
   "domains": [
    "VOC"
   ],
@@ -19768,8 +20298,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "VOC/직업 생활"
+   "VOC.WORK.ETHIC"
   ],
+  "rel_tracks": [],
   "domains": [
    "VOC"
   ],
@@ -19803,8 +20334,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "VOC/직업 생활"
+   "VOC.WORK.JOB"
   ],
+  "rel_tracks": [],
   "domains": [
    "VOC"
   ],
@@ -19842,8 +20374,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "VOC/직업 생활"
+   "VOC.WORK.ETHIC"
   ],
+  "rel_tracks": [],
   "domains": [
    "VOC"
   ],
@@ -19879,8 +20412,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "VOC/직업 생활"
+   "VOC.WORK.ETHIC"
   ],
+  "rel_tracks": [],
   "domains": [
    "VOC"
   ],
@@ -19916,8 +20450,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -19953,8 +20488,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -19990,8 +20526,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20027,8 +20564,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20064,8 +20602,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20101,8 +20640,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20138,8 +20678,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20175,8 +20716,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20212,8 +20754,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20249,8 +20792,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20286,8 +20830,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20327,7 +20872,10 @@
    "독일어@고::읽기"
   ],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.SPK"
+  ],
+  "rel_tracks": [
+   "FL.DE.READ"
   ],
   "domains": [
    "FL"
@@ -20364,8 +20912,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20401,8 +20950,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20438,8 +20988,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20475,8 +21026,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20512,8 +21064,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20549,8 +21102,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20586,8 +21140,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20623,8 +21178,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20660,8 +21216,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20697,8 +21254,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20734,8 +21292,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20771,8 +21330,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20808,8 +21368,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20845,8 +21406,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20882,8 +21444,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20919,8 +21482,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20956,8 +21520,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -20993,8 +21558,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/독일어"
+   "FL.DE.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21030,8 +21596,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21067,8 +21634,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21104,8 +21672,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21141,8 +21710,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21178,8 +21748,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21215,8 +21786,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21252,8 +21824,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21289,8 +21862,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21326,8 +21900,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21363,8 +21938,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21400,8 +21976,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21437,8 +22014,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21474,8 +22052,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21511,8 +22090,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21548,8 +22128,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21585,8 +22166,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21622,8 +22204,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21659,8 +22242,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21696,8 +22280,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21737,7 +22322,10 @@
    "프랑스어@고::쓰기"
   ],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.READ"
+  ],
+  "rel_tracks": [
+   "FL.FR.WRT"
   ],
   "domains": [
    "FL"
@@ -21774,8 +22362,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21811,8 +22400,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21848,8 +22438,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21885,8 +22476,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21922,8 +22514,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21959,8 +22552,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -21996,8 +22590,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22033,8 +22628,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22070,8 +22666,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22107,8 +22704,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/프랑스어"
+   "FL.FR.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22144,8 +22742,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22181,8 +22780,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22218,8 +22818,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22255,8 +22856,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22292,8 +22894,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22329,8 +22932,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22366,8 +22970,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22403,8 +23008,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22440,8 +23046,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22477,8 +23084,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22514,8 +23122,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22551,8 +23160,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22588,8 +23198,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22625,8 +23236,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22662,8 +23274,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22699,8 +23312,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22736,8 +23350,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22773,8 +23388,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22814,7 +23430,10 @@
    "스페인어@고::쓰기"
   ],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.SPK"
+  ],
+  "rel_tracks": [
+   "FL.ES.WRT"
   ],
   "domains": [
    "FL"
@@ -22851,8 +23470,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22888,8 +23508,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22925,8 +23546,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22962,8 +23584,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -22999,8 +23622,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23036,8 +23660,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23073,8 +23698,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23110,8 +23736,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23147,8 +23774,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23184,8 +23812,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23221,8 +23850,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/스페인어"
+   "FL.ES.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23258,8 +23888,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23295,8 +23926,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23332,8 +23964,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23369,8 +24002,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23406,8 +24040,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23443,8 +24078,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23480,8 +24116,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23517,8 +24154,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23554,8 +24192,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23591,8 +24230,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23628,8 +24268,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23665,8 +24306,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23702,8 +24344,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23739,8 +24382,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23776,8 +24420,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23813,8 +24458,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23850,8 +24496,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23887,8 +24534,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23924,8 +24572,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23961,8 +24610,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -23998,8 +24648,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24035,8 +24686,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24072,8 +24724,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24109,8 +24762,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24146,8 +24800,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24183,8 +24838,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24220,8 +24876,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24257,8 +24914,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24294,8 +24952,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24331,8 +24990,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/중국어"
+   "FL.ZH.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24368,8 +25028,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24405,8 +25066,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24442,8 +25104,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24479,8 +25142,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24516,8 +25180,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24553,8 +25218,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24590,8 +25256,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24627,8 +25294,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24664,8 +25332,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24701,8 +25370,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24738,8 +25408,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24775,8 +25446,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24812,8 +25484,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24849,8 +25522,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24886,8 +25560,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24923,8 +25598,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24960,8 +25636,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -24997,8 +25674,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -25034,8 +25712,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -25071,8 +25750,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -25108,8 +25788,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -25145,8 +25826,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -25182,8 +25864,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -25219,8 +25902,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -25256,8 +25940,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -25293,8 +25978,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -25330,8 +26016,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -25367,8 +26054,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -25404,8 +26092,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -25441,8 +26130,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/일본어"
+   "FL.JA.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -25478,8 +26168,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -25515,8 +26206,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -25552,8 +26244,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -25589,8 +26282,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -25626,8 +26320,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -25663,8 +26358,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -25700,8 +26396,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -25741,7 +26438,10 @@
    "러시아어@고::문화"
   ],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.READ"
+  ],
+  "rel_tracks": [
+   "FL.RU.CULT"
   ],
   "domains": [
    "FL"
@@ -25778,8 +26478,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -25819,7 +26520,10 @@
    "러시아어@고::읽기"
   ],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.CULT"
+  ],
+  "rel_tracks": [
+   "FL.RU.READ"
   ],
   "domains": [
    "FL"
@@ -25856,8 +26560,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -25893,8 +26598,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -25930,8 +26636,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -25967,8 +26674,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26004,8 +26712,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26041,8 +26750,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26078,8 +26788,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26119,7 +26830,10 @@
    "러시아어@고::읽기"
   ],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.WRT"
+  ],
+  "rel_tracks": [
+   "FL.RU.READ"
   ],
   "domains": [
    "FL"
@@ -26156,8 +26870,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26193,8 +26908,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26230,8 +26946,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26267,8 +26984,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26304,8 +27022,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26341,8 +27060,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26378,8 +27098,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26419,7 +27140,10 @@
    "러시아어@고::읽기"
   ],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.WRT"
+  ],
+  "rel_tracks": [
+   "FL.RU.READ"
   ],
   "domains": [
    "FL"
@@ -26456,8 +27180,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26493,8 +27218,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26530,8 +27256,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26567,8 +27294,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/러시아어"
+   "FL.RU.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26604,8 +27332,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26641,8 +27370,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26678,8 +27408,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26715,8 +27446,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26752,8 +27484,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26789,8 +27522,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26826,8 +27560,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26863,8 +27598,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26900,8 +27636,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26937,8 +27674,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -26974,8 +27712,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27011,8 +27750,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27048,8 +27788,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27085,8 +27826,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27122,8 +27864,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27159,8 +27902,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27196,8 +27940,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27233,8 +27978,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27270,8 +28016,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27307,8 +28054,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27344,8 +28092,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27381,8 +28130,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27418,8 +28168,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27455,8 +28206,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27492,8 +28244,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27529,8 +28282,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27570,7 +28324,10 @@
    "아랍어@고::문화"
   ],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.SPK"
+  ],
+  "rel_tracks": [
+   "FL.AR.CULT"
   ],
   "domains": [
    "FL"
@@ -27607,8 +28364,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27644,8 +28402,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27681,8 +28440,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/아랍어"
+   "FL.AR.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27718,8 +28478,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27755,8 +28516,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27792,8 +28554,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27829,8 +28592,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27866,8 +28630,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27903,8 +28668,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27940,8 +28706,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -27977,8 +28744,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28014,8 +28782,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28051,8 +28820,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28088,8 +28858,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28125,8 +28896,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28162,8 +28934,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28199,8 +28972,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.WRT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28236,8 +29010,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28273,8 +29048,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28310,8 +29086,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28347,8 +29124,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28384,8 +29162,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28421,8 +29200,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28458,8 +29238,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28495,8 +29276,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28532,8 +29314,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28569,8 +29352,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.SPK"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28606,8 +29390,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.READ"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28643,8 +29428,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28680,8 +29466,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28717,8 +29504,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28754,8 +29542,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28791,8 +29580,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/베트남어"
+   "FL.VI.CULT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28828,8 +29618,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.CHAR"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28865,8 +29656,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.SENT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28902,8 +29694,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.CHAR"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28939,8 +29732,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.CHAR"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -28977,8 +29771,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.CHAR"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29014,8 +29809,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.CHAR"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29051,8 +29847,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.CHAR"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29088,8 +29885,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.CHAR"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29125,8 +29923,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.CHAR"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29162,8 +29961,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.CHAR"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29199,8 +29999,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.CHAR"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29236,8 +30037,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.CHAR"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29273,8 +30075,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.SENT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29310,8 +30113,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.SENT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29347,8 +30151,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.CHAR"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29384,8 +30189,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.SENT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29421,8 +30227,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.SENT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29458,8 +30265,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.SENT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29495,8 +30303,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.SENT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29532,8 +30341,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.SENT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29569,8 +30379,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.SENT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29606,8 +30417,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.CHAR"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29643,8 +30455,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.SENT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29680,8 +30493,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.CHAR"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29717,8 +30531,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.SENT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29754,8 +30569,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.SENT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29791,8 +30607,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.SENT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29828,8 +30645,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.CHAR"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29865,8 +30683,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.SENT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],
@@ -29902,8 +30721,9 @@
   ],
   "rel_units": [],
   "tracks": [
-   "FL/한문"
+   "FL.HAN.SENT"
   ],
+  "rel_tracks": [],
   "domains": [
    "FL"
   ],

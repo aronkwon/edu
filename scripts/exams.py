@@ -8,10 +8,10 @@
 
 문항 파일 머리말의 키
     시험·영역·과목·범위·번호·배점·정답·유형·핵심내용·세트       문항 정보
-    성취기준       핵심으로 묻는 성취기준 코드 (예: 12대수03-04). 단원·세부 분류는 여기서 자동으로 정해진다
+    성취기준       핵심으로 묻는 성취기준 코드 (예: 12대수03-04). 단원·세부 항목은 여기서 자동으로 정해진다
     관련성취기준   함께 쓰이거나 바탕이 되는 성취기준(보조 연결)
     단원          성취기준을 특정하기 어려울 때만 '과목::단원'으로 적는다
-    세부분류      단원이 여러 세부 분류에 걸칠 때 좁히고 싶으면 적는다 (예: 읽기)
+    세부항목      세부 항목 ID를 직접 정할 때 적는다 (예: KOR.READ.INFER). 적으면 성취기준에서 정한 값 대신 쓴다
     개념          성취기준보다 잘게 나눈 자유 태그 (예: 시그마의 성질)
 """
 import csv
@@ -24,9 +24,15 @@ AREA_DIR = {a: a.replace("/", "_") for a in AREA_ORDER}
 FULL_MARK = {"국어": 100, "수학": 100, "영어": 100, "한국사": 50, "사회탐구": 50, "과학탐구": 50, "직업탐구": 50,
              "제2외국어/한문": 50}
 COMMON = {"국어", "수학"}  # 공통 + 선택 구조
+# 시험의 출제 범위(머리말 '범위')가 영역 안의 한 갈래를 가리키면, 세부 항목을 그 세부 분류로 좁힌다
+RANGE_GROUPS = {("국어", "독서"): "KOR.READ", ("국어", "문학"): "KOR.LIT", ("국어", "화법"): "KOR.TALK",
+                ("국어", "작문"): "KOR.WRITE", ("국어", "언어"): "KOR.GRAM", ("국어", "매체"): "KOR.MEDIA"}
+# 한 성취기준이 두 세부 항목에 걸칠 때 문항 '유형'으로 고른다: (유형 정규식, 남길 항목, 뺄 항목)
+TYPE_PICK = [(r"내용 (일치|확인)|어휘|서술 방식|개념 비교", "KOR.READ.LIT", "KOR.READ.INFER"),
+             (r"추론|적용", "KOR.READ.INFER", "KOR.READ.LIT")]
 KEYS = ["시험", "영역", "과목", "범위", "번호", "배점", "정답", "유형", "핵심내용", "세트",
-        "성취기준", "관련성취기준", "단원", "세부분류", "개념", "비고"]
-LIST_KEYS = {"성취기준", "관련성취기준", "단원", "세부분류", "개념"}
+        "성취기준", "관련성취기준", "단원", "세부항목", "개념", "비고"]
+LIST_KEYS = {"성취기준", "관련성취기준", "단원", "세부항목", "개념"}
 INT_KEYS = {"번호", "배점"}
 LOCAL = "exams/_원문"
 CONN = "exams/연결"
@@ -152,7 +158,8 @@ def write_item(path, meta, keep_body=True):
 
 
 # ───────────── 불러오기·검증 ─────────────
-def load(root, subjects, units, std_by_key, domains):
+def load(root, subjects, units, std_by_key, tracks):
+    """tracks: 세부 항목 ID → 정보 (build.TRACK)"""
     errs = []
     root = Path(root)
     meta_path = root / "exams" / "exams.json"
@@ -163,7 +170,6 @@ def load(root, subjects, units, std_by_key, domains):
     for sid in subjects:
         by_name.setdefault(sid.split("@")[0], []).append(sid)
     by_code = {s["code"].strip("[]"): k for k, s in std_by_key.items()}
-    track_names = {f"{d}/{t}" for d, ts in domains.items() for t in ts}
 
     def resolve(ref):
         s, _, u = ref.partition("::")
@@ -240,23 +246,38 @@ def load(root, subjects, units, std_by_key, domains):
                 u = std_by_key[k]["unit_id"]
                 if u not in uids and u not in rel_units:
                     rel_units.append(u)
-            all_tracks = []
-            for uid in uids:
-                for t in units[uid]["tracks"]:
-                    if t not in all_tracks:
-                        all_tracks.append(t)
-            if meta.get("세부분류"):
-                tracks = []
-                for n in meta["세부분류"]:
-                    hit = [t for t in all_tracks if t == n or t.split("/", 1)[1] == n]
-                    if not hit:
-                        errs.append(f"{loc}: 세부 분류 '{n}'가 단원의 세부 분류에 없음")
-                    tracks += [t for t in hit if t not in tracks]
+            # 세부 항목: 직접 적은 값 > 핵심 성취기준의 세부 항목 > (성취기준이 없으면) 단원의 세부 항목이 하나일 때 그것
+            explicit = meta.get("세부항목", [])
+            for t in explicit:
+                if t not in tracks:
+                    errs.append(f"{loc}: 없는 세부 항목 ID {t} (data/tracks.json 참고)")
+            from_std = []
+            for k in core:
+                from_std += [t for t in std_by_key[k]["tracks"] if t not in from_std]
+            dropped = []
+            if explicit:
+                item_tracks = list(dict.fromkeys(explicit))
+            elif from_std:
+                item_tracks = from_std
+                g = RANGE_GROUPS.get((area, meta.get("범위", "")))
+                if g and any(t.startswith(g + ".") for t in item_tracks):
+                    dropped = [t for t in item_tracks if not t.startswith(g + ".")]
+                    item_tracks = [t for t in item_tracks if t.startswith(g + ".")]
+                for pat, keep, drop in TYPE_PICK:
+                    if keep in item_tracks and drop in item_tracks and re.search(pat, meta.get("유형", "")):
+                        item_tracks.remove(drop)
+                        dropped.append(drop)
+                        break
             else:
-                tracks = all_tracks
-            for t in tracks:
-                if t not in track_names:
-                    errs.append(f"{loc}: 정의되지 않은 세부 분류 {t}")
+                cand = []
+                for uid in uids:
+                    cand += [t for t in units[uid]["tracks"] if t not in cand]
+                item_tracks = cand if len(cand) == 1 else []
+                if len(cand) > 1:
+                    errs.append(f"{loc}: 성취기준이 없어 세부 항목을 정할 수 없음 — 세부항목에 적으세요 (단원의 세부 항목: {', '.join(cand)})")
+            rel_tracks = [t for t in dropped if t not in item_tracks]
+            for k in related:
+                rel_tracks += [t for t in std_by_key[k]["tracks"] if t not in item_tracks and t not in rel_tracks]
             src = ex["sources"].get(f"{area}|{subj}") or ex["sources"].get(f"{area}|*") or {}
             doms = []
             for uid in uids:
@@ -267,9 +288,9 @@ def load(root, subjects, units, std_by_key, domains):
                 "id": iid, "exam": ex["id"], "area": area, "subject": subj, "range": meta.get("범위", ""),
                 "set": meta.get("세트", ""), "no": no, "points": pts, "answer": str(meta.get("정답", "")),
                 "type": meta.get("유형", ""), "desc": meta.get("핵심내용", ""), "standards": core, "related": related,
-                "units": uids, "rel_units": rel_units, "tracks": tracks, "domains": doms,
+                "units": uids, "rel_units": rel_units, "tracks": item_tracks, "rel_tracks": rel_tracks, "domains": doms,
                 "concepts": meta.get("개념", []), "note": meta.get("비고", ""),
-                "unit_refs": meta.get("단원", []), "track_refs": meta.get("세부분류", []),
+                "unit_refs": meta.get("단원", []), "track_refs": explicit,
                 "exam2028": any(subjects[units[u]["subject_id"]]["suneung_2028"] == "출제" for u in uids),
                 "doc": relp, "local": local_base(relp),
                 "passage": passage_base(relp, rng, subj) if rng else "",
@@ -361,6 +382,8 @@ def write_data(out, exams, items):
                 w.writerow([it["id"], "unit", u, "관련"])
             for t in it["tracks"]:
                 w.writerow([it["id"], "track", t, "핵심"])
+            for t in it["rel_tracks"]:
+                w.writerow([it["id"], "track", t, "관련"])
             for c in it["concepts"]:
                 w.writerow([it["id"], "concept", c, "핵심"])
     export_csv(out / "data" / "exam_items.csv", items)
@@ -539,21 +562,24 @@ def render(out, exams, items, subjects, units, std_by_key, domain_info, rel):
     L = ["# 기출문제 분류\n",
          "> [저장소 처음으로](../README.md) · [기출 찾기(HTML)](../site/기출.html)\n",
          "수능·모의고사 문항을 **문항 하나 = 파일 하나**로 관리하고, 각 문항을 2022 개정 교육과정의 **성취기준**에 연결합니다. "
-         "영역 › 세부 분류 › 과목·단원은 성취기준에서 자동으로 정해지므로, 문항 파일에는 성취기준만 적으면 됩니다.\n",
+         "영역 › 세부 분류 › 세부 항목과 과목·단원은 성취기준에서 자동으로 정해지므로, 문항 파일에는 성취기준만 적으면 됩니다.\n",
          "## 수록 시험\n",
          "| 시험 | 시행일 | 교육과정 | 문항 |\n|---|---|---|---|"]
     for ex in exams:
         n = sum(1 for i in items if i["exam"] == ex["id"])
         L.append(f"| [{ex['name']}]({ex['folder']}/README.md) | {ex['date']} | {ex['curriculum']} | {n} |")
     L.append("")
-    L.append("## 영역·세부 분류별 문항 수\n")
-    L.append("| 영역 | 세부 분류 | " + " | ".join(e["short"] for e in exams) + " |")
-    L.append("|---|---|" + "---|" * len(exams))
+    L.append("## 세부 항목별 문항 수\n")
+    L.append("문항은 성취기준을 거쳐 세부 항목(영역 › 세부 분류 › 세부 항목)에 연결됩니다. 세부 항목 ID는 교육과정이 바뀌어도 그대로라서, "
+             "2015 개정 기출과 2022 개정 기출이 같은 줄에 모입니다.\n")
+    L.append("| 영역 | 세부 분류 | 세부 항목 | " + " | ".join(e["short"] for e in exams) + " |")
+    L.append("|---|---|---|" + "---|" * len(exams))
     for d, info in domain_info.items():
-        for t in info["tracks"]:
-            cnt = [sum(1 for i in items if i["exam"] == e["id"] and f"{d}/{t}" in i["tracks"]) for e in exams]
-            if any(cnt):
-                L.append(f"| {info['name']} | {t} | " + " | ".join(str(c) for c in cnt) + " |")
+        for g in info["groups"]:
+            for t in g["items"]:
+                cnt = [sum(1 for i in items if i["exam"] == e["id"] and t["id"] in i["tracks"]) for e in exams]
+                if any(cnt):
+                    L.append(f"| {info['name']} | {g['name']} | {t['name']} `{t['id']}` | " + " | ".join(str(c) for c in cnt) + " |")
     L.append("")
     L.append("## 교과과정에서 기출로 가는 길: 연결표\n")
     L.append("2022 과목마다 연결표가 하나씩 있습니다. 단원 › 성취기준 순으로 연결된 문항이 모여 있어, 문항이 늘어도 과목 문서는 "
@@ -570,16 +596,16 @@ def render(out, exams, items, subjects, units, std_by_key, domain_info, rel):
              "그 아래 본문에는 풀이나 메모를 자유롭게 적습니다. GitHub에서 열면 머리말이 표로 보입니다.\n")
     L.append("```yaml\n---\n시험: 2027-수능\n영역: 수학\n과목: 공통\n범위: 수학Ⅰ\n번호: 18\n배점: 3\n정답: \"5\"\n"
              "유형: 계산(단답)\n핵심내용: Σ의 성질과 자연수의 거듭제곱의 합\n세트: \"\"\n성취기준:\n  - 12대수03-04\n  - 12대수03-05\n"
-             "관련성취기준: []\n단원: []\n세부분류: []\n개념:\n  - 시그마의 성질\n비고: \"\"\n---\n```\n")
+             "관련성취기준: []\n단원: []\n세부항목: []\n개념:\n  - 시그마의 성질\n비고: \"\"\n---\n```\n")
     L.append("| 키 | 뜻 |\n|---|---|")
-    L.append("| 성취기준 | 문항이 **핵심으로 묻는** 성취기준 코드. 단원·세부 분류·영역은 여기서 자동으로 정해집니다 |")
+    L.append("| 성취기준 | 문항이 **핵심으로 묻는** 성취기준 코드. 단원·세부 항목·영역은 여기서 자동으로 정해집니다 |")
     L.append("| 관련성취기준 | 바탕이 되거나 함께 쓰이는 성취기준(보조 연결). 연결표에 '관련'으로 표시됩니다 |")
     L.append("| 단원 | 성취기준을 특정하기 어려울 때만 `과목::단원`으로 적습니다 (예: `한국지리 탐구::환경과 지속가능성 탐구`) |")
-    L.append("| 세부분류 | 단원이 여러 세부 분류에 걸칠 때 좁힐 이름 (예: 국어 '독서와 작문' → `읽기`) |")
+    L.append("| 세부항목 | 세부 항목 ID를 직접 정할 때 (예: `KOR.READ.INFER`). 성취기준이 없거나, 성취기준의 세부 항목 중 일부만 묻는 문항에 적습니다 |")
     L.append("| 개념 | 성취기준보다 잘게 나눈 자유 태그. 기출 찾기에서 검색·필터에 쓰입니다 |")
     L.append("| 세트 | 국어·영어처럼 지문을 함께 쓰는 문항 묶음 (예: `[1~3] 독서 이론: 디지털 문서 읽기`) |")
     L.append("")
-    L.append("빌드(`python3 scripts/build.py`)할 때 성취기준·단원·세부 분류가 실제로 있는지, 파일 이름과 번호가 맞는지, "
+    L.append("빌드(`python3 scripts/build.py`)할 때 성취기준·단원·세부 항목이 실제로 있는지, 파일 이름과 번호가 맞는지, "
              "배점 합계가 만점과 같은지 검사합니다.\n")
     L.append("## 문항 원문 (내 컴퓨터에만)\n")
     L.append("문제지 저작권은 한국교육과정평가원(지문은 원저작자)에 있어 이 저장소에는 원문을 싣지 않습니다. "
