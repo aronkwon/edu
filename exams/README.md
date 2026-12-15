@@ -35,7 +35,7 @@
 | 국어 영역 | 매체 | 매체 자료 수용·비평 `KOR.MEDIA.READ` | 5 |
 | 수학 영역 | 함수 | 지수함수와 로그함수 `MATH.FUNC.EXPLOG` | 4 |
 | 수학 영역 | 함수 | 삼각함수 `MATH.FUNC.TRIG` | 3 |
-| 수학 영역 | 수열 | 규칙과 수열 `MATH.SEQ.SEQ` | 4 |
+| 수학 영역 | 수열 | 규칙과 수열 `MATH.SEQ.PATTERN` | 4 |
 | 수학 영역 | 미적분 | 극한과 연속 `MATH.CALC.LIM` | 4 |
 | 수학 영역 | 미적분 | 미분 `MATH.CALC.DIFF` | 9 |
 | 수학 영역 | 미적분 | 적분 `MATH.CALC.INT` | 7 |

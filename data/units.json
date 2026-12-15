@@ -1567,7 +1567,7 @@
   "name": "변화와 관계",
   "index": 2,
   "tracks": [
-   "MATH.SEQ.SEQ"
+   "MATH.SEQ.PATTERN"
   ],
   "summary": "물체·무늬·수의 배열에서 규칙 찾고 만들기",
   "strands": [
@@ -1698,7 +1698,7 @@
   "index": 2,
   "tracks": [
    "MATH.EQ.EQN",
-   "MATH.SEQ.SEQ"
+   "MATH.SEQ.PATTERN"
   ],
   "summary": "규칙을 수나 식으로 나타내기, 계산식의 배열, 등호로 두 양의 관계 나타내기",
   "strands": [
@@ -2706,7 +2706,7 @@
   "name": "수열",
   "index": 3,
   "tracks": [
-   "MATH.SEQ.SEQ"
+   "MATH.SEQ.PATTERN"
   ],
   "summary": "",
   "strands": [

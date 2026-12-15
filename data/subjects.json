@@ -659,7 +659,7 @@
   "tracks": [
    "MATH.NUM.SYS",
    "MATH.EQ.EQN",
-   "MATH.SEQ.SEQ",
+   "MATH.SEQ.PATTERN",
    "MATH.GEO.PLANE",
    "MATH.GEO.SOLID",
    "MATH.GEO.MEAS",
@@ -703,7 +703,7 @@
   "tracks": [
    "MATH.NUM.SYS",
    "MATH.EQ.EQN",
-   "MATH.SEQ.SEQ",
+   "MATH.SEQ.PATTERN",
    "MATH.GEO.PLANE",
    "MATH.GEO.MEAS",
    "MATH.GEO.COORD",
@@ -1070,7 +1070,7 @@
   "tracks": [
    "MATH.FUNC.EXPLOG",
    "MATH.FUNC.TRIG",
-   "MATH.SEQ.SEQ"
+   "MATH.SEQ.PATTERN"
   ],
   "summary": "",
   "file": "curriculum/02_수학/09_고_일반선택_대수.md",

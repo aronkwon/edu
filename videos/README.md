@@ -15,18 +15,19 @@
 
 ## 만들기
 
-1. `videos/<세부항목ID>/강의.md` 를 씁니다. 형식은 [MATH.SEQ.SEQ/강의.md](MATH.SEQ.SEQ/강의.md) 머리 주석에 있습니다.
+1. `videos/<세부항목ID>/강의.md` 를 씁니다. 형식은 [MATH.SEQ.PATTERN/강의.md](MATH.SEQ.PATTERN/강의.md) 머리 주석에 있습니다.
    - 번호 목록 한 줄이 한 단계이고, 화면에서 `data-s="n"` 인 부분이 n단계에 나타납니다.
    - 숫자·영문·기호는 `{표시|읽기}` 로 읽는 법을 적습니다. 예: `{aₙ|에이 엔}`. 빠뜨리면 검사에서 멈춥니다.
    - **수능 문제 원문(문장·그림·수식)은 싣지 않습니다.** 예시는 새로 만들고, 기출은 번호와 유형만 말합니다.
 2. 검사와 정지 화면 확인
 
    ```bash
-   python3 scripts/make_video.py MATH.SEQ.SEQ --check
-   python3 scripts/make_video.py MATH.SEQ.SEQ --stills
+   python3 scripts/make_video.py MATH.SEQ.PATTERN --check
+   python3 scripts/make_video.py MATH.SEQ.PATTERN --stills
    ```
-3. 영상 만들기: `python3 scripts/make_video.py MATH.SEQ.SEQ`
+3. 영상 만들기: `python3 scripts/make_video.py MATH.SEQ.PATTERN`
    → `_업로드/` 에 mp4·썸네일·발음검사, 이 폴더에 자막·업로드 정보, `videos.csv` 에 한 줄(상태 `제작`).
+   영상 파일 이름은 `<세부항목ID> <세부 항목 이름>.mp4` 로 늘 같고, 다시 만들면 이전 영상을 지우고 바꿉니다.
    이미 올린 영상이 있으면 `videos.csv` 의 주소·길이는 그대로 두고 상태만 `새로 만듦` 으로 바꿉니다.
 4. YouTube Studio에서 올리고(`업로드정보.md` 를 그대로 복사), 영상 주소를 `videos.csv` 의 `유튜브URL` 칸에 넣고
    `상태` 를 `공개`, `올린날` 을 적은 뒤 `python3 scripts/build.py`.
@@ -35,7 +36,7 @@
 
 - 음성 합성: [Supertonic 3](https://github.com/supertone-inc/supertonic) (Supertone, MIT 라이선스, 한국어 지원, CPU에서 실행).
   sherpa-onnx 릴리스 `tts-models` 의 `sherpa-onnx-supertonic-3-tts-int8-2026-05-11` 을 씁니다.
-- 목소리: `강의.md` 머리말 `목소리: 여성3` (여성1~5, 남성1~5). `--voices` 로 10가지를 미리 들어 볼 수 있습니다.
+- 목소리: `강의.md` 머리말 `목소리: 여성1` (여성1~5, 남성1~5). `--voices` 로 10가지를 미리 들어 볼 수 있습니다.
 - 발음 검사: 영상을 만들 때 음성을 한국어 음성 인식(`sherpa-onnx-zipformer-korean-2024-06-24`, 릴리스 `asr-models`)으로
   다시 받아써서 원고와 다른 문장을 `_업로드/<ID>/발음검사.txt` 에 적습니다. 오류율이 높은 문장부터 들어 보고,
   어색하면 원고의 `{표시|읽기}` 나 문장을 고칩니다. (음성 인식도 틀리므로 0%가 되지는 않습니다.)

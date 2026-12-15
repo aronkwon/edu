@@ -33,7 +33,7 @@
 | 수와 식 | [수 체계와 계산](#math-num-sys)<br>[문자와 식·다항식](#math-num-poly)<br>[행렬](#math-num-mat) |
 | 방정식과 부등식 | [방정식](#math-eq-eqn)<br>[부등식](#math-eq-ineq) |
 | 함수 | [함수와 그래프](#math-func-graph)<br>[지수함수와 로그함수](#math-func-explog)<br>[삼각함수](#math-func-trig) |
-| 수열 | [규칙과 수열](#math-seq-seq) |
+| 수열 | [규칙과 수열](#math-seq-pattern) |
 | 미적분 | [극한과 연속](#math-calc-lim)<br>[미분](#math-calc-diff)<br>[적분](#math-calc-int) |
 | 집합과 명제 | [집합과 명제](#math-logic-set) |
 | 도형과 측정 | [평면도형](#math-geo-plane)<br>[입체도형과 공간도형](#math-geo-solid)<br>[측정](#math-geo-meas)<br>[좌표와 도형의 방정식](#math-geo-coord)<br>[벡터](#math-geo-vec) |
@@ -147,9 +147,9 @@
 
 ### 수열
 
-<a id="math-seq-seq"></a>
+<a id="math-seq-pattern"></a>
 
-#### 규칙과 수열 `MATH.SEQ.SEQ`
+#### 규칙과 수열 `MATH.SEQ.PATTERN`
 
 배열의 규칙 → 등차·등비수열 → 수열의 합·귀납법
 

@@ -5609,7 +5609,7 @@
   "typical_grade": "초1-2",
   "suneung_2028": "기반",
   "tracks": [
-   "MATH.SEQ.SEQ"
+   "MATH.SEQ.PATTERN"
   ],
   "content": "물체, 무늬, 수 등의 배열에서 규칙을 찾아 여러 가지 방법으로 표현할 수 있다.",
   "explanation": "물체, 무늬, 수 등의 배열을 관찰하여 일정하게 반복되거나 증가하는 규칙을 찾고 말, 수, 그림, 기호, 구체물, 행동 등의 다양한 방법으로 표현하게 한다. 그리고 물체, 무늬, 수의 배열에서 다음에 올 것이나 중간에 빠진 것을 추측하게 한다.",
@@ -5632,7 +5632,7 @@
   "typical_grade": "초1-2",
   "suneung_2028": "기반",
   "tracks": [
-   "MATH.SEQ.SEQ"
+   "MATH.SEQ.PATTERN"
   ],
   "content": "자신이 정한 규칙에 따라 물체, 무늬, 수 등을 배열할 수 있다.",
   "explanation": "",
@@ -6493,7 +6493,7 @@
   "typical_grade": "초3-4",
   "suneung_2028": "기반",
   "tracks": [
-   "MATH.SEQ.SEQ"
+   "MATH.SEQ.PATTERN"
   ],
   "content": "다양한 변화 규칙을 찾아 설명하고, 그 규칙을 수나 식으로 나타낼 수 있다.",
   "explanation": "",
@@ -6520,7 +6520,7 @@
   "typical_grade": "초3-4",
   "suneung_2028": "기반",
   "tracks": [
-   "MATH.SEQ.SEQ"
+   "MATH.SEQ.PATTERN"
   ],
   "content": "계산식의 배열에서 규칙을 찾고, 계산 결과를 추측할 수 있다.",
   "explanation": "다양한 규칙을 찾을 수 있는 계산식의 배열, 수의 성질을 탐구할 수 있는 계산식의 배열을 다룬다.",
@@ -12101,7 +12101,7 @@
   "typical_grade": "고2~3",
   "suneung_2028": "출제",
   "tracks": [
-   "MATH.SEQ.SEQ"
+   "MATH.SEQ.PATTERN"
   ],
   "content": "수열의 뜻을 설명할 수 있다.",
   "explanation": "",
@@ -12129,7 +12129,7 @@
   "typical_grade": "고2~3",
   "suneung_2028": "출제",
   "tracks": [
-   "MATH.SEQ.SEQ"
+   "MATH.SEQ.PATTERN"
   ],
   "content": "등차수열의 뜻을 알고, 일반항, 첫째항부터 제n항까지의 합을 구할 수 있다.",
   "explanation": "",
@@ -12157,7 +12157,7 @@
   "typical_grade": "고2~3",
   "suneung_2028": "출제",
   "tracks": [
-   "MATH.SEQ.SEQ"
+   "MATH.SEQ.PATTERN"
   ],
   "content": "등비수열의 뜻을 알고, 일반항, 첫째항부터 제n항까지의 합을 구할 수 있다.",
   "explanation": "",
@@ -12187,7 +12187,7 @@
   "typical_grade": "고2~3",
   "suneung_2028": "출제",
   "tracks": [
-   "MATH.SEQ.SEQ"
+   "MATH.SEQ.PATTERN"
   ],
   "content": "∑의 뜻과 성질을 이해하고, 이를 활용하여 문제를 해결할 수 있다.",
   "explanation": "",
@@ -12217,7 +12217,7 @@
   "typical_grade": "고2~3",
   "suneung_2028": "출제",
   "tracks": [
-   "MATH.SEQ.SEQ"
+   "MATH.SEQ.PATTERN"
   ],
   "content": "여러 가지 수열의 첫째항부터 제n항까지의 합을 구하는 방법을 설명할 수 있다.",
   "explanation": "여러 가지 수열의 합에서는 자연수의 거듭제곱의 합 ∑ₖ₌₁ⁿ k, ∑ₖ₌₁ⁿ k², ∑ₖ₌₁ⁿ k³과 수열의 합이 간단한 것만 다룬다.",
@@ -12244,7 +12244,7 @@
   "typical_grade": "고2~3",
   "suneung_2028": "출제",
   "tracks": [
-   "MATH.SEQ.SEQ"
+   "MATH.SEQ.PATTERN"
   ],
   "content": "수열의 귀납적 정의를 설명할 수 있다.",
   "explanation": "",
@@ -12272,7 +12272,7 @@
   "typical_grade": "고2~3",
   "suneung_2028": "출제",
   "tracks": [
-   "MATH.SEQ.SEQ"
+   "MATH.SEQ.PATTERN"
   ],
   "content": "수학적 귀납법의 원리를 이해하고, 이를 이용하여 명제를 증명할 수 있다.",
   "explanation": "수학적 귀납법을 이용한 증명은 원리를 이해할 수 있는 정도로 간단히 다룬다.",

@@ -250,7 +250,9 @@ def load(root, subjects, units, std_by_key, tracks):
             explicit = meta.get("세부항목", [])
             for t in explicit:
                 if t not in tracks:
-                    errs.append(f"{loc}: 없는 세부 항목 ID {t} (data/tracks.json 참고)")
+                    import track_config
+                    hint = f" → 바뀐 ID {track_config.RENAMED[t]}" if t in track_config.RENAMED else ""
+                    errs.append(f"{loc}: 없는 세부 항목 ID {t}{hint} (data/tracks.json 참고)")
             from_std = []
             for k in core:
                 from_std += [t for t in std_by_key[k]["tracks"] if t not in from_std]

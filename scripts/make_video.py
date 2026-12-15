@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """세부 항목 강의 영상 만들기.
 
-    python3 scripts/make_video.py MATH.SEQ.SEQ            # 영상·자막·썸네일·업로드 정보
-    python3 scripts/make_video.py MATH.SEQ.SEQ --check    # 원고 검사와 예상 길이만
-    python3 scripts/make_video.py MATH.SEQ.SEQ --stills   # 장면마다 마지막 단계 정지 화면만
-    python3 scripts/make_video.py MATH.SEQ.SEQ --voices   # 목소리 10가지 들어 보기(videos/_업로드/음성샘플/)
+    python3 scripts/make_video.py MATH.SEQ.PATTERN            # 영상·자막·썸네일·업로드 정보
+    python3 scripts/make_video.py MATH.SEQ.PATTERN --check    # 원고 검사와 예상 길이만
+    python3 scripts/make_video.py MATH.SEQ.PATTERN --stills   # 장면마다 마지막 단계 정지 화면만
+    python3 scripts/make_video.py MATH.SEQ.PATTERN --voices   # 목소리 10가지 들어 보기(videos/_업로드/음성샘플/)
 
 입력  videos/<ID>/강의.md      (원고: 장면별 화면 html + 단계별 내레이션)
 출력  videos/<ID>/자막.srt, videos/<ID>/업로드정보.md, videos/videos.csv 한 줄   ← 저장소에 올림
@@ -18,7 +18,7 @@
   ASR_MODEL           (있으면) 발음 검사용 한국어 음성 인식 모델 sherpa-onnx-zipformer-korean-2024-06-24 (릴리스 asr-models)
   VIDEO_WORK          중간 파일 폴더(기본 ~/.cache/edu-video)
 
-목소리는 강의.md 머리말의 `목소리: 여성3` 처럼 고릅니다(여성1~5, 남성1~5).
+목소리는 강의.md 머리말의 `목소리: 여성1` 처럼 고릅니다(여성1~5, 남성1~5).
 """
 import argparse, csv, datetime, hashlib, json, os, re, shutil, subprocess, sys, wave
 from pathlib import Path
@@ -35,7 +35,7 @@ SPEED = 1.0      # 음성 빠르기(1이 기본). 낮을수록 천천히
 STEPS = 10       # 음성 합성 단계 수(많을수록 깨끗하고 느림)
 SEED = 7         # 같은 문장은 늘 같은 소리로
 VOICES = {**{f"여성{i + 1}": i for i in range(5)}, **{f"남성{i + 1}": 5 + i for i in range(5)}}
-DEFAULT_VOICE = "여성3"
+DEFAULT_VOICE = "여성1"
 HOME = Path.home()
 NODE_MODULES = Path(os.environ.get("VIDEO_NODE_MODULES", HOME / "shot/node_modules"))
 TTS_MODEL = Path(os.environ.get("TTS_MODEL", HOME / "tts2/sherpa-onnx-supertonic-3-tts-int8-2026-05-11"))
@@ -496,16 +496,16 @@ def main():
     ff(["-i", wd / "audio.wav", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "48000", wd / "audio48.wav"])
     ff(["-i", wd / "video.tmp.mp4", "-i", wd / "audio48.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy",
         "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", tmp])
-    for k in range(1, 20):  # 이전 영상이 다른 프로그램에 열려 있어 바꿀 수 없으면 v2, v3 … 로
-        cand = mp4 if k == 1 else outdir / f"{name[:-4]} v{k}.mp4"
-        try:
-            tmp.replace(cand)
-        except PermissionError:
+    # 이전 영상은 지우고 늘 같은 이름으로 둔다(버전 표시 없음). 열려 있어 지울 수 없으면 멈춘다.
+    for old in list(outdir.glob("*.mp4")):
+        if old == tmp:
             continue
-        if k > 1:
-            print(f"이전 영상 파일이 열려 있어 새 이름으로 저장: {cand.name}")
-        mp4 = cand
-        break
+        try:
+            old.unlink()
+        except PermissionError:
+            tmp.unlink(missing_ok=True)
+            sys.exit(f"이전 영상 '{old.name}' 이(가) 다른 프로그램에 열려 있어 지울 수 없습니다. 닫고 다시 실행하세요.")
+    tmp.replace(mp4)
     ff(["-i", frames / "thumb_1_00.jpg", "-vf", "scale=1280:720:flags=lanczos", "-q:v", "2", outdir / "썸네일.jpg"])
 
     check_audio(steps, sr, outdir / "발음검사.txt")

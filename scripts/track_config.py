@@ -3,6 +3,8 @@
 
 - TAXONOMY : 세부 분류·세부 항목 목록. 세부 항목 ID(예: KOR.READ.INFER)는 교육과정이 바뀌어도 그대로 둔다.
              이름과 설명은 고쳐도 되지만, ID를 바꾸거나 지우면 기출 문항 연결이 끊긴다.
+             ID 세 마디(영역.세부 분류.세부 항목)는 서로 달라야 한다(예: MATH.SEQ.SEQ 처럼 겹치면 빌드 오류).
+             어쩔 수 없이 ID를 바꿨으면 RENAMED 에 '옛 ID: 새 ID' 를 남긴다(옛 ID를 쓰면 새 ID를 알려 줌).
              없어진 내용은 지우지 말고 '| 2022 개정에 없음'처럼 설명에 남긴다.
 - MAPS     : 교육과정 판마다 '성취기준 → 세부 항목' 대응 규칙. 새 교육과정이 나오면 판을 하나 더 만든다.
              규칙은 (단원 범위, 정하는 법) 목록이고 위에서부터 처음 맞는 범위를 쓴다.
@@ -12,6 +14,11 @@
 결과 대응표: data/track_map_<판>.csv (빌드할 때 생성)
 """
 import re
+
+# 바뀐 세부 항목 ID (옛 ID → 새 ID)
+RENAMED = {
+    "MATH.SEQ.SEQ": "MATH.SEQ.PATTERN",  # 2026-12-15: 세부 분류 코드와 겹쳐 구분이 어려움
+}
 
 TAXONOMY = """
 BASE 초1-2 통합교과
@@ -77,7 +84,7 @@ MATH 수학
     EXPLOG 지수함수와 로그함수 | 지수법칙 → 지수·로그 → 지수·로그함수
     TRIG 삼각함수 | 삼각비 → 삼각함수 → 사인·코사인법칙
   SEQ 수열
-    SEQ 규칙과 수열 | 배열의 규칙 → 등차·등비수열 → 수열의 합·귀납법
+    PATTERN 규칙과 수열 | 배열의 규칙 → 등차·등비수열 → 수열의 합·귀납법
   CALC 미적분
     LIM 극한과 연속 | 함수의 극한·연속, 수열의 극한·급수
     DIFF 미분 | 미분계수·도함수 → 여러 가지 미분법·활용
@@ -236,6 +243,12 @@ def parse_taxonomy(text=TAXONOMY):
         else:
             g = doms[-1]["groups"][-1]
             g["items"].append({"id": f"{g['id']}.{code}", "name": node["name"], "desc": node["desc"]})
+    for d in doms:  # ID 세 마디가 겹치면 구분이 어려우므로 막는다
+        for g in d["groups"]:
+            for it in g["items"]:
+                parts = it["id"].split(".")
+                if len(set(parts)) != len(parts):
+                    raise ValueError(f"세부 항목 ID '{it['id']}' 안에 같은 코드가 겹칩니다. 다른 코드를 쓰세요(track_config.py).")
     for d in doms:  # 외국어는 언어마다 같은 다섯 항목
         for g in d["groups"]:
             if not g["items"] and g["id"].split(".")[1] in FL_LANGS:
@@ -273,7 +286,7 @@ HWAEON = TALK[:4] + [(r"담화 관습|의사소통 문화", K + "TALK.ATT")] + G
 M = "MATH."
 M_RELATION = [(r"함수|그래프|좌표|정비례|반비례|대응|비례|비율|비의 개념", M + "FUNC.GRAPH"), (r"부등식", M + "EQ.INEQ"),
               (r"방정식|등식|등호", M + "EQ.EQN"), (r"지수법칙", [M + "NUM.POLY", M + "FUNC.EXPLOG"]),
-              (r"규칙", M + "SEQ.SEQ"), (r"식|다항식|인수분해", M + "NUM.POLY"), (None, M + "FUNC.GRAPH")]
+              (r"규칙", M + "SEQ.PATTERN"), (r"식|다항식|인수분해", M + "NUM.POLY"), (None, M + "FUNC.GRAPH")]
 M_GEO = [(r"삼각비", M + "FUNC.TRIG"),
          (r"길이 단위|길이를|길이의 덧셈|들이|무게|시각|시간|넓이|부피|둘레|각도기|원주|겉넓이", M + "GEO.MEAS"),
          (r"직육면체|정육면체|원기둥|원뿔|구의|구를|쌓기나무|입체|각기둥|각뿔|다면체|회전체|전개도", M + "GEO.SOLID"),
@@ -313,7 +326,7 @@ MAP_2022 = [
                                   (r"이차함수", M + "FUNC.GRAPH"), (r"부등식", M + "EQ.INEQ"), (None, M + "EQ.EQN")]),
     (r"::경우의 수$", M + "STAT.COUNT"), (r"::행렬$", M + "NUM.MAT"), (r"::도형의 방정식$|::이차곡선$", M + "GEO.COORD"),
     (r"::집합과 명제$", M + "LOGIC.SET"), (r"::함수와 그래프$", M + "FUNC.GRAPH"),
-    (r"::지수함수와 로그함수$", M + "FUNC.EXPLOG"), (r"::삼각함수$", M + "FUNC.TRIG"), (r"^대수@.*::수열$", M + "SEQ.SEQ"),
+    (r"::지수함수와 로그함수$", M + "FUNC.EXPLOG"), (r"::삼각함수$", M + "FUNC.TRIG"), (r"^대수@.*::수열$", M + "SEQ.PATTERN"),
     (r"::함수의 극한과 연속$|::수열의 극한$", M + "CALC.LIM"), (r"::미분$|::미분법$", M + "CALC.DIFF"),
     (r"::적분$|::적분법$", M + "CALC.INT"), (r"^확률과 통계@.*::확률$", M + "STAT.PROB"),
     (r"^확률과 통계@.*::통계$", M + "STAT.DATA"),

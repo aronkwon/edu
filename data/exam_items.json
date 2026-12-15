@@ -2316,7 +2316,7 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH.SEQ.SEQ"
+   "MATH.SEQ.PATTERN"
   ],
   "rel_tracks": [],
   "domains": [
@@ -2659,7 +2659,7 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH.SEQ.SEQ"
+   "MATH.SEQ.PATTERN"
   ],
   "rel_tracks": [],
   "domains": [
@@ -2891,7 +2891,7 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH.SEQ.SEQ"
+   "MATH.SEQ.PATTERN"
   ],
   "rel_tracks": [],
   "domains": [
@@ -3045,7 +3045,7 @@
   ],
   "rel_units": [],
   "tracks": [
-   "MATH.SEQ.SEQ"
+   "MATH.SEQ.PATTERN"
   ],
   "rel_tracks": [],
   "domains": [

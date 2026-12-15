@@ -58,7 +58,8 @@ def load_videos():
         for n, r in enumerate(csv.DictReader(fp), 2):
             tid, u = (r.get("세부항목") or "").strip(), (r.get("유튜브URL") or "").strip()
             if tid not in TRACK:
-                errs.append(f"videos/videos.csv {n}행: 없는 세부 항목 ID '{tid}'")
+                hint = f" (바뀐 ID: {tcfg.RENAMED[tid]})" if tid in tcfg.RENAMED else ""
+                errs.append(f"videos/videos.csv {n}행: 없는 세부 항목 ID '{tid}'{hint}")
                 continue
             if not u:
                 continue
