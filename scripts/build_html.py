@@ -947,7 +947,7 @@ def main():
             "sedges": [e for e in sedges if e["f"] in sub_ids and e["t"] in sub_ids and (e["f"] in mine_ids or e["t"] in mine_ids)],
             "strands": [{"name": k, "edges": v} for k, v in strands.items()],
             "tracks": d["tracks"],
-            "rowEdges": {t: ROWS[t] for t in my_tracks},
+            "rowEdges": {it["id"]: ROWS[it["id"]] for g in d["tracks"] for it in g["items"]},
             "tnames": TN,
             "uedges": [[f, t] for f, t, _ in uedges if f in unit_ids and t in unit_ids],
             "defaultStd": "[12미적Ⅰ-02-05]",
