@@ -96,6 +96,16 @@ text-align:left;cursor:pointer;transition:opacity .15s}
 .st .sl::before{content:"· "}
 .st .more{font-size:11px;color:var(--ink-3);margin-top:3px}
 .st .exb{display:inline-block;margin-top:4px;font-size:11px;font-weight:600;padding:0 7px;border-radius:8px;background:color-mix(in srgb,var(--c) 20%,var(--bg));color:var(--ink)}
+/* 강의 영상 링크 */
+a.vid{display:inline-block;font-size:12px;font-weight:600;line-height:1.5;padding:0 8px;border-radius:9px;color:#fff;background:var(--c);text-decoration:none;white-space:nowrap}
+a.vid::before{content:"▶ ";font-size:.85em}
+a.vid:hover,a.vid:focus-visible{background:var(--ink)}
+.bandlabel .lk{display:flex;flex-wrap:wrap;gap:4px 6px;margin-top:5px}
+.bandlabel .lk a.ex{font-size:12px;font-weight:600;color:var(--ink-2)}
+.bandlabel li a.vid{font-size:10.5px;padding:0 6px;margin-left:4px;vertical-align:1px}
+.bandlabel li a.vid::before{content:"▶";font-size:1em}
+.gq h4 a.vid{margin-left:8px;vertical-align:1px}
+.qhead a.vid{font-size:13px;padding:1px 10px}
 /* 영역 페이지의 기출 문항 목록 */
 .gq{border-top:1px solid var(--rule);padding:12px 0 8px}
 .gq>summary{cursor:pointer;display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px;font-size:16px}
@@ -497,12 +507,15 @@ function renderSubjects(){
 }
 let laneMap;
 const CELL=new Map();
+const vlink=(v,txt)=>v?`<a class="vid" href="${esc(v.url)}" target="_blank" rel="noopener" title="${esc(v.title||'강의 영상')} (YouTube)">${txt}</a>`:'';
 function renderLanes(){
+  const NEX={};for(const i of D.items||[])for(const t of i.tr)NEX[t]=(NEX[t]||0)+1;
   const nodes=[],edges=[],bands=[];CELL.clear();
   D.tracks.forEach((g,gi)=>g.items.forEach((it,ii)=>{
     const last=ii===g.items.length-1;
     bands.push({id:it.id,dom:DOM.id,gap:last?34:10,cls:ii===0?'first':'',
-      html:`${ii===0?`<span class="grp">${esc(g.name)}</span>`:''}<b>${esc(it.name)}</b>${it.desc?`<small>${esc(it.desc)}</small>`:''}`});
+      html:`${ii===0?`<span class="grp">${esc(g.name)}</span>`:''}<b>${esc(it.name)}</b>${it.desc?`<small>${esc(it.desc)}</small>`:''}`+
+        (it.video||NEX[it.id]?`<span class="lk">${vlink(it.video,'강의'+(it.video&&it.video.length?' '+esc(it.video.length):''))}${NEX[it.id]?`<a class="ex" href="#g-${esc(it.id)}">기출 ${NEX[it.id]}</a>`:''}</span>`:'')});
     for(const c of it.cells){const s=SUBJ.get(c.s);if(!s)continue;
       const id=it.id+'§'+c.s;CELL.set(id,{it,g,s,k:c.k});
       const ex=new Set();for(const k of c.k){const t=STD.get(k);for(const x of (t&&t.ex)||[]){const i=EXI.get(x);if(i&&i.tr.includes(it.id))ex.add(x)}}
@@ -529,7 +542,7 @@ function showCell(id){
     return `<li><code>${esc(t.c)}</code>${esc(t.t)}${uu?` <button type="button" class="go d-${s.d}" data-go="unit" data-id="${esc(t.u)}">${esc(uu.name)}</button>`:''}${exn}</li>`}).join('');
   openDrawer(s.d,esc(it.name),`${esc(g.name)} · ${esc(s.name)} (${esc(STAGE[s.st])})`,
     `<p class="note"><code>${esc(it.id)}</code>${it.desc?' '+esc(it.desc):''}</p><h5>성취기준 ${c.k.length}개</h5><ol>${stds}</ol>${examList(ex,'t:'+it.id)}
-     <div class="links"><a href="${D.blob}${s.file}" target="_blank" rel="noopener">과목 문서 보기 (GitHub)</a></div>`);
+     <div class="links">${it.video?`<a href="${esc(it.video.url)}" target="_blank" rel="noopener">▶ ${esc(it.name)} 강의 영상 (YouTube)</a>`:''}<a href="${D.blob}${s.file}" target="_blank" rel="noopener">과목 문서 보기 (GitHub)</a></div>`);
 }
 function pickStrand(i){
   curStrand=i;
@@ -622,7 +635,7 @@ function renderExams(){
       const gi=GX.filter(i=>i.tr.some(t=>t.startsWith(g.id+'.')));if(!gi.length)continue;
       h+=`<details class="gq" open><summary><b>${esc(g.name)}</b><small>${gi.length}문항</small><a href="기출.html#n=${encodeURIComponent('g:'+g.id)}">기출 찾기에서 모아 보기</a></summary>`;
       for(const it of g.items){const ti=GX.filter(i=>i.tr.includes(it.id));if(!ti.length)continue;
-        h+=`<h4 id="g-${esc(it.id)}">${esc(it.name)}<small>${ti.length}문항</small></h4><ol class="ql">${ti.map(i=>qrow(i,'t:'+it.id)).join('')}</ol>`}
+        h+=`<h4 id="g-${esc(it.id)}">${esc(it.name)}<small>${ti.length}문항</small>${vlink(it.video,'강의 영상')}</h4><ol class="ql">${ti.map(i=>qrow(i,'t:'+it.id)).join('')}</ol>`}
       h+='</details>';
     }
   }else{

@@ -44,6 +44,36 @@ TRACK_ORDER = {t: i for i, t in enumerate(TRACK)}
 assert list(TAX_BY_DOM) == DOMAIN_ORDER, "track_config 영역 순서가 curriculum_config.DOMAINS와 달라요"
 
 
+# 세부 항목별 강의 영상 (videos/videos.csv: 유튜브URL 칸이 채워진 줄만 링크)
+VIDEO_CSV = ROOT / "videos" / "videos.csv"
+YT_URL = re.compile(r"^https://(www\.youtube\.com/watch\?v=|youtube\.com/watch\?v=|youtu\.be/)[\w-]{11}([&?][\w=&.-]*)?$")
+VIDEOS = {}
+
+
+def load_videos():
+    errs = []
+    if not VIDEO_CSV.exists():
+        return errs
+    with VIDEO_CSV.open(encoding="utf-8-sig", newline="") as fp:
+        for n, r in enumerate(csv.DictReader(fp), 2):
+            tid, u = (r.get("세부항목") or "").strip(), (r.get("유튜브URL") or "").strip()
+            if tid not in TRACK:
+                errs.append(f"videos/videos.csv {n}행: 없는 세부 항목 ID '{tid}'")
+                continue
+            if not u:
+                continue
+            if not YT_URL.match(u):
+                errs.append(f"videos/videos.csv {n}행: 유튜브 주소 형식이 아님 '{u}'")
+            if tid in VIDEOS:
+                errs.append(f"videos/videos.csv {n}행: {tid} 가 두 번 나옴")
+            VIDEOS[tid] = {"url": u, "title": (r.get("제목") or "").strip(), "length": (r.get("길이") or "").strip()}
+    return errs
+
+
+def video_of(tid):
+    return {"video": VIDEOS[tid]} if tid in VIDEOS else {}
+
+
 def track_label(tid, dom=None):
     """'독서 › 추론적 읽기' (다른 영역이면 앞에 영역 이름)"""
     t = TRACK[tid]
@@ -786,6 +816,9 @@ def render_domain_readme(subjects, units, unit_edges, subj_edges, dom, stats):
             L.append(f"#### {it['name']} `{it['id']}`\n")
             if it["desc"]:
                 L.append(f"{it['desc']}\n")
+            if it["id"] in VIDEOS:
+                v = VIDEOS[it["id"]]
+                L.append(f"▶ **강의 영상**: [{it['name']} (YouTube)]({v['url']})" + (f" · {v['length']}" if v["length"] else "") + "\n")
             cells = track_cells(subjects, std, it["id"])
             if not cells:
                 L.append("_2022 개정 교육과정에는 이 세부 항목에 해당하는 성취기준이 없습니다._\n")
@@ -813,7 +846,7 @@ def render_domain_readme(subjects, units, unit_edges, subj_edges, dom, stats):
         L.append("수능·모의고사 문항을 성취기준과 세부 항목에 연결한 결과입니다. 과목 이름을 누르면 그 과목의 "
                  "단원 › 성취기준별로 연결 문항을 모아 둔 연결표가 열립니다. 문항 분류 방법은 [기출문제 분류]("
                  + rel(f, "exams/README.md") + ")에 있습니다.\n")
-        L.append("| 세부 분류 | 세부 항목 | " + " | ".join(e["short"] for e in exs) + " | 연결표 |\n|---|---|" + "---|" * len(exs) + "---|")
+        L.append("| 세부 분류 | 세부 항목 | " + " | ".join(e["short"] for e in exs) + " | 연결표 | 강의 |\n|---|---|" + "---|" * len(exs) + "---|---|")
         for g in TAX_BY_DOM[dom]["groups"]:
             for it in g["items"]:
                 its = [i for i in dom_items if it["id"] in i["tracks"]]
@@ -828,7 +861,8 @@ def render_domain_readme(subjects, units, unit_edges, subj_edges, dom, stats):
                 sids.sort(key=lambda x: subjects[x]["file"])
                 cnt = [sum(1 for i in its if i["exam"] == e["id"]) for e in exs]
                 links = ", ".join(f"[{subjects[x]['name']}]({rel(f, exm.conn_path(subjects[x]))})" for x in sids)
-                L.append(f"| {g['name']} | {it['name']} | " + " | ".join(str(c) for c in cnt) + f" | {links} |")
+                vid = f"[▶ 영상]({VIDEOS[it['id']]['url']})" if it["id"] in VIDEOS else ""
+                L.append(f"| {g['name']} | {it['name']} | " + " | ".join(str(c) for c in cnt) + f" | {links} | {vid} |")
         L.append("")
     L.append("## 과목 계통도\n")
     L.append("노란색 = 2028 수능 출제, 파란색 = 출제 과목으로 이어지는 기반 과목, 보라색 = 2025~2027 수능 출제 과목(2015 개정)에 대응하는 과목, 점선 상자 = 다른 영역 과목. "
@@ -927,6 +961,10 @@ def main():
     exm.attach(items, units, std_by_key)
     EXAM["items"] = {i["id"]: i for i in items}
     EXAM["exams"] = {e["id"]: e for e in exams}
+    verrs = load_videos()
+    if verrs:
+        print("\n".join("ERROR " + e for e in verrs))
+        sys.exit(1)
 
     # ---- data ----
     (out / "data").mkdir(parents=True, exist_ok=True)
@@ -935,7 +973,7 @@ def main():
         ids = cfg.SUBJECTS[d]
         domains_out.append({**DOMAIN[d], "suneung_2028_subjects": cfg.SUNEUNG_2028.get(d, []),
                             "tracks": [{"id": g["id"], "name": g["name"], "desc": g["desc"],
-                                        "items": [{"id": it["id"], "name": it["name"], "desc": it["desc"],
+                                        "items": [{"id": it["id"], "name": it["name"], "desc": it["desc"], **video_of(it["id"]),
                                                    "cells": [{"s": sid, "k": ks} for sid, ks in track_cells(subjects, std_by_key, it["id"])]}
                                                   for it in g["items"]]}
                                        for g in TAX_BY_DOM[d]["groups"]],
@@ -986,7 +1024,7 @@ def main():
         "domains": [{"id": d["id"], "name": DOMAIN[d["id"]]["name"],
                      "groups": [{"id": g["id"], "name": g["name"], "desc": g["desc"],
                                  "items": [{"id": it["id"], "name": it["name"], "desc": it["desc"],
-                                            "n_standards": n_std[it["id"]], "n_exam_items": n_item[it["id"]]}
+                                            "n_standards": n_std[it["id"]], "n_exam_items": n_item[it["id"]], **video_of(it["id"])}
                                            for it in g["items"]]} for g in d["groups"]]} for d in TAX],
     }, ensure_ascii=False, indent=1), encoding="utf-8")
     for old in (out / "data").glob("track_map_*.csv"):
@@ -1220,6 +1258,9 @@ def render_root_readme(out, subjects, stats, _):
     L.append("│   │   └── crops.json            ← 문항별 자르기 좌표 (원문 없이 좌표만)")
     L.append("│   ├── 연결/                     ← 2022 과목별 단원 › 성취기준 › 연결 문항 (자동 생성)")
     L.append("│   └── _원문/                    ← 문제지 PDF·문항별 이미지·텍스트 (내 컴퓨터에만, 저장소 제외)")
+    L.append("├── videos/                       ← 세부 항목별 강의 영상 (원고·자막·업로드 정보, 영상 파일은 제외)")
+    L.append("│   ├── videos.csv                ← 세부 항목 ↔ 유튜브 주소 (직접 관리, 빌드하면 링크가 붙음)")
+    L.append("│   └── <세부항목ID>/강의.md       ← 원고. scripts/make_video.py 가 영상·자막·썸네일을 만듦")
     L.append("├── site/                         ← 노선도·기출 찾기 HTML (자동 생성)")
     L.append("├── content/                      ← 학습 콘텐츠를 쌓아 갈 곳 (성취기준 1개 = 파일 1개)")
     L.append("├── templates/                    ← 학습 콘텐츠 템플릿")
@@ -1398,7 +1439,7 @@ def render_design_doc(out, subjects, units, subj_edges, unit_edges, std_edges, r
     L.append("| `data/units.json` | 단원(영역) | `id`, `subject_id`, `name`, `index`, `tracks`, `strands`, `prerequisites`, `next`, `standards`, `application_notes` |")
     L.append("| `data/standards.json` | 성취기준 | `key`, `code`, `subject_id`, `unit_id`, `order`, `content`, `explanation`, "
              "`tracks`(세부 항목 ID), `prerequisites`, `dependents`(수학), `typical_grade`(중학교 수학은 참고 학년), `suneung_2028`, `source_book` |")
-    L.append("| `data/tracks.json` | 세부 분류 체계 | `domains[].groups[].items[]` — `id`(고정), `name`, `desc`, `n_standards`, `n_exam_items` |")
+    L.append("| `data/tracks.json` | 세부 분류 체계 | `domains[].groups[].items[]` — `id`(고정), `name`, `desc`, `n_standards`, `n_exam_items`, `video`(강의 영상이 있을 때 `url`·`title`·`length`) |")
     L.append(f"| `data/track_map_{tcfg.CURRENT.replace(' ', '')}.csv` | 성취기준 → 세부 항목 대응표 | `성취기준`, `과목`, `단원`, `세부항목ID`, `세부항목`, `근거`(정한 규칙) |")
     L.append("| `data/edges.csv` | 모든 관계 | `level`(subject/unit/standard), `from`, `to`, `type`, `strands`, `basis` |")
     L.append("")

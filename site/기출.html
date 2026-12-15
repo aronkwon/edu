@@ -96,6 +96,16 @@ text-align:left;cursor:pointer;transition:opacity .15s}
 .st .sl::before{content:"· "}
 .st .more{font-size:11px;color:var(--ink-3);margin-top:3px}
 .st .exb{display:inline-block;margin-top:4px;font-size:11px;font-weight:600;padding:0 7px;border-radius:8px;background:color-mix(in srgb,var(--c) 20%,var(--bg));color:var(--ink)}
+/* 강의 영상 링크 */
+a.vid{display:inline-block;font-size:12px;font-weight:600;line-height:1.5;padding:0 8px;border-radius:9px;color:#fff;background:var(--c);text-decoration:none;white-space:nowrap}
+a.vid::before{content:"▶ ";font-size:.85em}
+a.vid:hover,a.vid:focus-visible{background:var(--ink)}
+.bandlabel .lk{display:flex;flex-wrap:wrap;gap:4px 6px;margin-top:5px}
+.bandlabel .lk a.ex{font-size:12px;font-weight:600;color:var(--ink-2)}
+.bandlabel li a.vid{font-size:10.5px;padding:0 6px;margin-left:4px;vertical-align:1px}
+.bandlabel li a.vid::before{content:"▶";font-size:1em}
+.gq h4 a.vid{margin-left:8px;vertical-align:1px}
+.qhead a.vid{font-size:13px;padding:1px 10px}
 /* 영역 페이지의 기출 문항 목록 */
 .gq{border-top:1px solid var(--rule);padding:12px 0 8px}
 .gq>summary{cursor:pointer;display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px;font-size:16px}
@@ -389,7 +399,8 @@ const sub=i=>i.s==='공통'?i.a+' 공통':(i.s===i.a?i.a:i.s);
 const ilab=i=>`${EX.get(i.e).short} ${sub(i)} ${i.no}번`;
 function base(){return IT.filter(i=>exSel.has(i.e)&&(!area||i.a===area||i.a+'|'+i.s===area)&&(!only28||i.x28))}
 function split(v){const p=v.indexOf('|');return [v.slice(0,p),v.slice(p+1)]}
-const TN={},GN={};for(const d of D.domains)for(const g of d.groups){GN[g.id]={n:g.name,d:d.id};for(const it of g.items)TN[it.id]={n:it.name,g:g.id,gn:g.name,d:d.id}}
+const TN={},GN={};for(const d of D.domains)for(const g of d.groups){GN[g.id]={n:g.name,d:d.id};for(const it of g.items)TN[it.id]={n:it.name,g:g.id,gn:g.name,d:d.id,v:it.v}}
+const vlink=(v,txt)=>v?`<a class="vid" href="${esc(v.url)}" target="_blank" rel="noopener" title="${esc(v.title||'강의 영상')} (YouTube)">${txt}</a>`:'';
 const tlab=t=>TN[t]?`${TN[t].gn} › ${TN[t].n}`:t;
 function match(i,k){
   if(k==='all')return true;
@@ -465,7 +476,8 @@ function row(i){
 function renderList(){
   const ql=q.toLowerCase();
   const B=base().filter(i=>match(i,sel)&&(!ql||[i.de,i.ty,i.nt,i.set,sub(i)].join(' ').toLowerCase().includes(ql)));
-  let h=`<div class="qhead"><h2>${esc(pathOf(sel))}</h2><span class="cnt">문항 ${B.length}개</span>${sel!=='all'?'<button type="button" data-k="all">전체 보기</button>':''}</div>`;
+  const st_=where(sel)[2],sv=st_&&TN[st_]?TN[st_].v:null;
+  let h=`<div class="qhead"><h2>${esc(pathOf(sel))}</h2><span class="cnt">문항 ${B.length}개</span>${sv?`<span class="d-${TN[st_].d}">${vlink(sv,'이 세부 항목 강의 영상'+(sv.length?' · '+esc(sv.length):''))}</span>`:''}${sel!=='all'?'<button type="button" data-k="all">전체 보기</button>':''}</div>`;
   if(!B.length)h+='<p class="empty">조건에 맞는 문항이 없습니다. 시험이나 과목 선택을 넓히거나 검색어를 지워 보세요.</p>';
   let g=null,st=null;
   for(const i of B){
@@ -485,7 +497,7 @@ function showItem(id){
   const i=ITM.get(id);if(!i)return;curQ=id;
   document.querySelectorAll('.qr').forEach(b=>b.classList.toggle('on',b.dataset.q===id));
   const go=(k,l,d)=>`<button type="button" class="go d-${d}" data-k="${esc(k)}">${l}</button>`;
-  const tr=i.tr.map(t=>go('t:'+t,esc(TN[t]?`${DN[TN[t].d]} › ${tlab(t)}`:t),TN[t]?TN[t].d:'BASE')).join('')+
+  const tr=i.tr.map(t=>go('t:'+t,esc(TN[t]?`${DN[TN[t].d]} › ${tlab(t)}`:t),TN[t]?TN[t].d:'BASE')+(TN[t]&&TN[t].v?`<span class="d-${TN[t].d}">${vlink(TN[t].v,'강의 영상')}</span>`:'')).join('')+
     (i.rt||[]).map(t=>go('t:'+t,'관련 '+esc(tlab(t)),TN[t]?TN[t].d:'BASE')).join('');
   const un=i.u.map(u=>go('u:*|'+u,`${esc(S[U[u].s].n)} · ${esc(U[u].n)}`,U[u].d)+`<a class="note" href="${D.pages[U[u].d]}" style="font-size:12.5px">노선도</a><br>`).join('');
   const sli=(x,role)=>`<li><code>${esc(T[x].c)}</code>${role?`<b>${role}</b> `:''}${esc(T[x].t)} ${go('s:*|'+x,'이 성취기준의 기출',U[T[x].u].d)}</li>`;

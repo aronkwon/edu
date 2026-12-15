@@ -125,6 +125,16 @@ text-align:left;cursor:pointer;transition:opacity .15s}
 .st .sl::before{content:"· "}
 .st .more{font-size:11px;color:var(--ink-3);margin-top:3px}
 .st .exb{display:inline-block;margin-top:4px;font-size:11px;font-weight:600;padding:0 7px;border-radius:8px;background:color-mix(in srgb,var(--c) 20%,var(--bg));color:var(--ink)}
+/* 강의 영상 링크 */
+a.vid{display:inline-block;font-size:12px;font-weight:600;line-height:1.5;padding:0 8px;border-radius:9px;color:#fff;background:var(--c);text-decoration:none;white-space:nowrap}
+a.vid::before{content:"▶ ";font-size:.85em}
+a.vid:hover,a.vid:focus-visible{background:var(--ink)}
+.bandlabel .lk{display:flex;flex-wrap:wrap;gap:4px 6px;margin-top:5px}
+.bandlabel .lk a.ex{font-size:12px;font-weight:600;color:var(--ink-2)}
+.bandlabel li a.vid{font-size:10.5px;padding:0 6px;margin-left:4px;vertical-align:1px}
+.bandlabel li a.vid::before{content:"▶";font-size:1em}
+.gq h4 a.vid{margin-left:8px;vertical-align:1px}
+.qhead a.vid{font-size:13px;padding:1px 10px}
 /* 영역 페이지의 기출 문항 목록 */
 .gq{border-top:1px solid var(--rule);padding:12px 0 8px}
 .gq>summary{cursor:pointer;display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px;font-size:16px}
@@ -485,12 +495,15 @@ function renderSubjects(){
 }
 let laneMap;
 const CELL=new Map();
+const vlink=(v,txt)=>v?`<a class="vid" href="${esc(v.url)}" target="_blank" rel="noopener" title="${esc(v.title||'강의 영상')} (YouTube)">${txt}</a>`:'';
 function renderLanes(){
+  const NEX={};for(const i of D.items||[])for(const t of i.tr)NEX[t]=(NEX[t]||0)+1;
   const nodes=[],edges=[],bands=[];CELL.clear();
   D.tracks.forEach((g,gi)=>g.items.forEach((it,ii)=>{
     const last=ii===g.items.length-1;
     bands.push({id:it.id,dom:DOM.id,gap:last?34:10,cls:ii===0?'first':'',
-      html:`${ii===0?`<span class="grp">${esc(g.name)}</span>`:''}<b>${esc(it.name)}</b>${it.desc?`<small>${esc(it.desc)}</small>`:''}`});
+      html:`${ii===0?`<span class="grp">${esc(g.name)}</span>`:''}<b>${esc(it.name)}</b>${it.desc?`<small>${esc(it.desc)}</small>`:''}`+
+        (it.video||NEX[it.id]?`<span class="lk">${vlink(it.video,'강의'+(it.video&&it.video.length?' '+esc(it.video.length):''))}${NEX[it.id]?`<a class="ex" href="#g-${esc(it.id)}">기출 ${NEX[it.id]}</a>`:''}</span>`:'')});
     for(const c of it.cells){const s=SUBJ.get(c.s);if(!s)continue;
       const id=it.id+'§'+c.s;CELL.set(id,{it,g,s,k:c.k});
       const ex=new Set();for(const k of c.k){const t=STD.get(k);for(const x of (t&&t.ex)||[]){const i=EXI.get(x);if(i&&i.tr.includes(it.id))ex.add(x)}}
@@ -517,7 +530,7 @@ function showCell(id){
     return `<li><code>${esc(t.c)}</code>${esc(t.t)}${uu?` <button type="button" class="go d-${s.d}" data-go="unit" data-id="${esc(t.u)}">${esc(uu.name)}</button>`:''}${exn}</li>`}).join('');
   openDrawer(s.d,esc(it.name),`${esc(g.name)} · ${esc(s.name)} (${esc(STAGE[s.st])})`,
     `<p class="note"><code>${esc(it.id)}</code>${it.desc?' '+esc(it.desc):''}</p><h5>성취기준 ${c.k.length}개</h5><ol>${stds}</ol>${examList(ex,'t:'+it.id)}
-     <div class="links"><a href="${D.blob}${s.file}" target="_blank" rel="noopener">과목 문서 보기 (GitHub)</a></div>`);
+     <div class="links">${it.video?`<a href="${esc(it.video.url)}" target="_blank" rel="noopener">▶ ${esc(it.name)} 강의 영상 (YouTube)</a>`:''}<a href="${D.blob}${s.file}" target="_blank" rel="noopener">과목 문서 보기 (GitHub)</a></div>`);
 }
 function pickStrand(i){
   curStrand=i;
@@ -610,7 +623,7 @@ function renderExams(){
       const gi=GX.filter(i=>i.tr.some(t=>t.startsWith(g.id+'.')));if(!gi.length)continue;
       h+=`<details class="gq" open><summary><b>${esc(g.name)}</b><small>${gi.length}문항</small><a href="기출.html#n=${encodeURIComponent('g:'+g.id)}">기출 찾기에서 모아 보기</a></summary>`;
       for(const it of g.items){const ti=GX.filter(i=>i.tr.includes(it.id));if(!ti.length)continue;
-        h+=`<h4 id="g-${esc(it.id)}">${esc(it.name)}<small>${ti.length}문항</small></h4><ol class="ql">${ti.map(i=>qrow(i,'t:'+it.id)).join('')}</ol>`}
+        h+=`<h4 id="g-${esc(it.id)}">${esc(it.name)}<small>${ti.length}문항</small>${vlink(it.video,'강의 영상')}</h4><ol class="ql">${ti.map(i=>qrow(i,'t:'+it.id)).join('')}</ol>`}
       h+='</details>';
     }
   }else{
@@ -644,7 +657,7 @@ function render(){
     const last=gi===d.groups.length-1;
     bands.push({id:g.id,dom:d.id,gap:last?30:12,cls:gi===0?'first':'',
       html:(gi===0?`<span class="dom"><span class="bar"></span><b><a href="${d.page}">${esc(d.name)}</a></b><a href="${d.page}#lanes">노선도 보기</a>${d.nex?`<a href="${d.page}#gichul">기출 ${d.nex}문항</a>`:''}</span>`:'')+
-        `<span class="grp">${esc(g.name)}</span><ul>${g.items.map(it=>`<li>${esc(it.name)}</li>`).join('')}</ul>`});
+        `<span class="grp">${esc(g.name)}</span><ul>${g.items.map(it=>`<li>${esc(it.name)}${it.v?`<a class="vid" href="${esc(it.v)}" target="_blank" rel="noopener" title="${esc(it.name)} 강의 영상 (YouTube)" aria-label="${esc(it.name)} 강의 영상"></a>`:''}</li>`).join('')}</ul>`});
     const ids=new Set(g.items.map(it=>it.id));
     for(const s of D.subjects){
       const has=new Set(s.tracks.filter(t=>ids.has(t)));if(!has.size)continue;
@@ -691,7 +704,8 @@ const sub=i=>i.s==='공통'?i.a+' 공통':(i.s===i.a?i.a:i.s);
 const ilab=i=>`${EX.get(i.e).short} ${sub(i)} ${i.no}번`;
 function base(){return IT.filter(i=>exSel.has(i.e)&&(!area||i.a===area||i.a+'|'+i.s===area)&&(!only28||i.x28))}
 function split(v){const p=v.indexOf('|');return [v.slice(0,p),v.slice(p+1)]}
-const TN={},GN={};for(const d of D.domains)for(const g of d.groups){GN[g.id]={n:g.name,d:d.id};for(const it of g.items)TN[it.id]={n:it.name,g:g.id,gn:g.name,d:d.id}}
+const TN={},GN={};for(const d of D.domains)for(const g of d.groups){GN[g.id]={n:g.name,d:d.id};for(const it of g.items)TN[it.id]={n:it.name,g:g.id,gn:g.name,d:d.id,v:it.v}}
+const vlink=(v,txt)=>v?`<a class="vid" href="${esc(v.url)}" target="_blank" rel="noopener" title="${esc(v.title||'강의 영상')} (YouTube)">${txt}</a>`:'';
 const tlab=t=>TN[t]?`${TN[t].gn} › ${TN[t].n}`:t;
 function match(i,k){
   if(k==='all')return true;
@@ -767,7 +781,8 @@ function row(i){
 function renderList(){
   const ql=q.toLowerCase();
   const B=base().filter(i=>match(i,sel)&&(!ql||[i.de,i.ty,i.nt,i.set,sub(i)].join(' ').toLowerCase().includes(ql)));
-  let h=`<div class="qhead"><h2>${esc(pathOf(sel))}</h2><span class="cnt">문항 ${B.length}개</span>${sel!=='all'?'<button type="button" data-k="all">전체 보기</button>':''}</div>`;
+  const st_=where(sel)[2],sv=st_&&TN[st_]?TN[st_].v:null;
+  let h=`<div class="qhead"><h2>${esc(pathOf(sel))}</h2><span class="cnt">문항 ${B.length}개</span>${sv?`<span class="d-${TN[st_].d}">${vlink(sv,'이 세부 항목 강의 영상'+(sv.length?' · '+esc(sv.length):''))}</span>`:''}${sel!=='all'?'<button type="button" data-k="all">전체 보기</button>':''}</div>`;
   if(!B.length)h+='<p class="empty">조건에 맞는 문항이 없습니다. 시험이나 과목 선택을 넓히거나 검색어를 지워 보세요.</p>';
   let g=null,st=null;
   for(const i of B){
@@ -787,7 +802,7 @@ function showItem(id){
   const i=ITM.get(id);if(!i)return;curQ=id;
   document.querySelectorAll('.qr').forEach(b=>b.classList.toggle('on',b.dataset.q===id));
   const go=(k,l,d)=>`<button type="button" class="go d-${d}" data-k="${esc(k)}">${l}</button>`;
-  const tr=i.tr.map(t=>go('t:'+t,esc(TN[t]?`${DN[TN[t].d]} › ${tlab(t)}`:t),TN[t]?TN[t].d:'BASE')).join('')+
+  const tr=i.tr.map(t=>go('t:'+t,esc(TN[t]?`${DN[TN[t].d]} › ${tlab(t)}`:t),TN[t]?TN[t].d:'BASE')+(TN[t]&&TN[t].v?`<span class="d-${TN[t].d}">${vlink(TN[t].v,'강의 영상')}</span>`:'')).join('')+
     (i.rt||[]).map(t=>go('t:'+t,'관련 '+esc(tlab(t)),TN[t]?TN[t].d:'BASE')).join('');
   const un=i.u.map(u=>go('u:*|'+u,`${esc(S[U[u].s].n)} · ${esc(U[u].n)}`,U[u].d)+`<a class="note" href="${D.pages[U[u].d]}" style="font-size:12.5px">노선도</a><br>`).join('');
   const sli=(x,role)=>`<li><code>${esc(T[x].c)}</code>${role?`<b>${role}</b> `:''}${esc(T[x].t)} ${go('s:*|'+x,'이 성취기준의 기출',U[T[x].u].d)}</li>`;
@@ -1050,7 +1065,8 @@ def main():
         "blob": REPO_BLOB,
         "domains": [{"id": d["id"], "name": d["name"], "page": page_name(d),
                      "nex": sum(1 for i in items if any(TN[t]["d"] == d["id"] for t in i["tracks"])),
-                     "groups": [{"id": g["id"], "name": g["name"], "items": [{"id": it["id"], "name": it["name"]} for it in g["items"]]}
+                     "groups": [{"id": g["id"], "name": g["name"],
+                                 "items": [{"id": it["id"], "name": it["name"], **({"v": it["video"]["url"]} if "video" in it else {})} for it in g["items"]]}
                                 for g in d["tracks"]]} for d in domains],
         "subjects": [subj_out(s) | {"nu": len(s["units"]), "un": [U[u]["name"] for u in s["units"]],
                                      "us": [U[u]["summary"] for u in s["units"]]} for s in subjects],
@@ -1110,7 +1126,8 @@ def main():
             "blob": REPO_BLOB, "pages": pages,
             "exams": [{"id": e["id"], "short": e["short"], "name": e["name"], "n": e["n_items"]} for e in exams],
             "domains": [{"id": d["id"], "name": d["name"],
-                         "groups": [{"id": g["id"], "name": g["name"], "items": [{"id": it["id"], "name": it["name"]} for it in g["items"]]}
+                         "groups": [{"id": g["id"], "name": g["name"],
+                                     "items": [{"id": it["id"], "name": it["name"], **({"v": it["video"]} if "video" in it else {})} for it in g["items"]]}
                                     for g in d["tracks"]]} for d in domains],
             "areas": areas,
             "units": {u: {"n": U[u]["name"], "s": U[u]["subject_id"], "d": U[u]["domain"], "tr": U[u]["tracks"]} for u in used_u},

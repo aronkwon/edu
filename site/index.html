@@ -96,6 +96,16 @@ text-align:left;cursor:pointer;transition:opacity .15s}
 .st .sl::before{content:"· "}
 .st .more{font-size:11px;color:var(--ink-3);margin-top:3px}
 .st .exb{display:inline-block;margin-top:4px;font-size:11px;font-weight:600;padding:0 7px;border-radius:8px;background:color-mix(in srgb,var(--c) 20%,var(--bg));color:var(--ink)}
+/* 강의 영상 링크 */
+a.vid{display:inline-block;font-size:12px;font-weight:600;line-height:1.5;padding:0 8px;border-radius:9px;color:#fff;background:var(--c);text-decoration:none;white-space:nowrap}
+a.vid::before{content:"▶ ";font-size:.85em}
+a.vid:hover,a.vid:focus-visible{background:var(--ink)}
+.bandlabel .lk{display:flex;flex-wrap:wrap;gap:4px 6px;margin-top:5px}
+.bandlabel .lk a.ex{font-size:12px;font-weight:600;color:var(--ink-2)}
+.bandlabel li a.vid{font-size:10.5px;padding:0 6px;margin-left:4px;vertical-align:1px}
+.bandlabel li a.vid::before{content:"▶";font-size:1em}
+.gq h4 a.vid{margin-left:8px;vertical-align:1px}
+.qhead a.vid{font-size:13px;padding:1px 10px}
 /* 영역 페이지의 기출 문항 목록 */
 .gq{border-top:1px solid var(--rule);padding:12px 0 8px}
 .gq>summary{cursor:pointer;display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px;font-size:16px}
@@ -411,7 +421,7 @@ function render(){
     const last=gi===d.groups.length-1;
     bands.push({id:g.id,dom:d.id,gap:last?30:12,cls:gi===0?'first':'',
       html:(gi===0?`<span class="dom"><span class="bar"></span><b><a href="${d.page}">${esc(d.name)}</a></b><a href="${d.page}#lanes">노선도 보기</a>${d.nex?`<a href="${d.page}#gichul">기출 ${d.nex}문항</a>`:''}</span>`:'')+
-        `<span class="grp">${esc(g.name)}</span><ul>${g.items.map(it=>`<li>${esc(it.name)}</li>`).join('')}</ul>`});
+        `<span class="grp">${esc(g.name)}</span><ul>${g.items.map(it=>`<li>${esc(it.name)}${it.v?`<a class="vid" href="${esc(it.v)}" target="_blank" rel="noopener" title="${esc(it.name)} 강의 영상 (YouTube)" aria-label="${esc(it.name)} 강의 영상"></a>`:''}</li>`).join('')}</ul>`});
     const ids=new Set(g.items.map(it=>it.id));
     for(const s of D.subjects){
       const has=new Set(s.tracks.filter(t=>ids.has(t)));if(!has.size)continue;

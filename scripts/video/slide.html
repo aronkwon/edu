@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="{{KATEX}}/katex.min.css">
+<style>
+:root{--bg:#f6f7f9;--paper:#ffffff;--ink:#15191e;--ink2:#56606b;--ink3:#8b949e;--rule:#dfe3e8;--c:#e8561c;--c2:#fff2ea;--c3:#f6c2a6;--blue:#1f5fcf}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:{{W}}px;height:{{H}}px;overflow:hidden;background:var(--bg);color:var(--ink);
+  font-family:"Noto Sans CJK KR","Noto Sans KR",sans-serif;word-break:keep-all}
+#frame{position:absolute;inset:0;padding:70px 120px 90px;display:flex;flex-direction:column}
+header{display:flex;justify-content:space-between;align-items:baseline;font-size:26px;color:var(--ink2);margin-bottom:34px}
+header .id{font-family:"Noto Sans Mono CJK KR",monospace;font-size:22px;color:var(--ink3);letter-spacing:.02em}
+h2.ttl{font-size:60px;font-weight:700;line-height:1.2;margin-bottom:46px}
+h2.ttl::before{content:"";display:block;width:84px;height:10px;border-radius:5px;background:var(--c);margin-bottom:22px}
+main{flex:1;font-size:38px;line-height:1.55;position:relative}
+footer{position:absolute;left:120px;right:120px;bottom:40px;display:flex;justify-content:space-between;font-size:22px;color:var(--ink3)}
+b{font-weight:700}
+.katex{font-size:1.06em}
+/* 표지 */
+.cover h2.ttl,.cover header{display:none}
+.titlecard{height:100%;display:flex;flex-direction:column;justify-content:center;padding-bottom:40px}
+.titlecard .kicker{font-size:38px;font-weight:700;color:var(--c);margin-bottom:18px}
+.titlecard h1{font-size:132px;line-height:1.1;font-weight:800;letter-spacing:-.02em}
+.titlecard .sub{font-size:44px;color:var(--ink2);margin-top:26px}
+.flow{list-style:none;display:flex;gap:0;margin-top:80px}
+.flow li{font-size:28px;color:var(--ink2);line-height:1.4;padding:18px 34px 20px;background:var(--paper);border:2px solid var(--rule);border-radius:18px;position:relative;margin-right:58px}
+.flow li b{font-size:34px;color:var(--ink)}
+.flow li:not(:last-child)::after{content:"→";position:absolute;right:-48px;top:50%;transform:translateY(-50%);font-size:40px;color:var(--c)}
+.flow li:last-child{border-color:var(--c);background:var(--c2)}
+/* 공통 상자 */
+.box{background:var(--paper);border:2px solid var(--rule);border-left:10px solid var(--c);border-radius:16px;padding:26px 36px;margin-bottom:30px;font-size:36px}
+.formula{font-size:46px;margin:6px 0 26px}
+.formula.big{font-size:60px}
+.ex{background:var(--c2);border:2px solid var(--c3);border-radius:18px;padding:26px 38px;font-size:40px;line-height:1.75}
+.ex .label{font-size:26px;font-weight:700;color:var(--c);letter-spacing:.04em;margin-bottom:6px}
+.two{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:start}
+.warn{color:#b3261e}
+.note{font-size:28px;color:var(--ink2);margin-top:30px}
+/* 수 늘어놓기 */
+.seq{display:flex;align-items:center;gap:22px;margin-bottom:34px}
+.seq span{min-width:118px;height:118px;padding:0 18px;border-radius:59px;background:var(--paper);border:3px solid var(--ink);display:flex;align-items:center;justify-content:center;font-size:58px;font-weight:700}
+.seq span.more{border:0;background:none;min-width:0;color:var(--ink3)}
+.seq em{font-style:normal;font-size:40px;font-weight:700;color:var(--c);margin-left:26px}
+.seq.small span{min-width:84px;height:84px;font-size:40px;border-width:2px}
+.seq.cyc span.again{border-color:var(--c);color:var(--c)}
+/* 학년 흐름 */
+.timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;align-items:stretch;margin-top:10px}
+.timeline .col{min-height:470px}
+.timeline .col{background:var(--paper);border:2px solid var(--rule);border-top:10px solid var(--c);border-radius:16px;padding:28px 26px;font-size:28px;line-height:1.5}
+.timeline .col h3{font-size:36px;margin-bottom:16px}
+.timeline .col p{margin-bottom:12px}
+.timeline .col code{display:inline-block;margin-top:10px;font-family:"Noto Sans Mono CJK KR",monospace;font-size:21px;color:var(--ink3)}
+.timeline .col.dim{border-top-color:var(--rule);color:var(--ink2)}
+.timeline .col.hot{background:var(--c2);border-color:var(--c3);border-top-color:var(--c)}
+/* 카드 */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:var(--paper);border:2px solid var(--rule);border-radius:18px;padding:28px 36px}
+.card .no{font-size:26px;font-weight:700;color:var(--c);margin-bottom:6px}
+.card h4{font-size:40px;line-height:1.3;margin-bottom:8px}
+.card p{font-size:30px;color:var(--ink2)}
+/* 정리 */
+.check{list-style:none;font-size:42px;line-height:1.5}
+.check li{position:relative;padding-left:66px;margin-bottom:20px}
+.check li::before{content:"";position:absolute;left:0;top:.28em;width:38px;height:38px;border-radius:10px;background:var(--c)}
+.check li::after{content:"";position:absolute;left:11px;top:.42em;width:12px;height:22px;border:solid #fff;border-width:0 5px 5px 0;transform:rotate(45deg)}
+.next{margin-top:40px;font-size:34px;font-weight:700;color:var(--blue)}
+.timeline .col p.tag{display:inline-block;font-size:22px;font-weight:700;color:var(--c);background:var(--c2);border-radius:8px;padding:2px 10px}
+/* 썸네일(1920x1080으로 그려 1280x720으로 줄임) */
+.thumbcard{height:100%;display:flex;flex-direction:column;justify-content:center;padding-bottom:20px}
+.thumbcard .kicker{font-size:60px;font-weight:700;color:var(--c);margin-bottom:10px}
+.thumbcard h1{font-size:230px;line-height:1.05;font-weight:800;letter-spacing:-.03em}
+.thumbcard .sub{font-size:76px;font-weight:700;color:var(--ink2);margin-top:30px}
+.thumbcard .badge{align-self:flex-start;margin-top:54px;font-size:56px;font-weight:700;color:#fff;background:var(--c);border-radius:20px;padding:12px 34px}
+.thumbcard .bar{position:absolute;right:0;top:0;bottom:0;width:40px;background:var(--c)}
+</style></head>
+<body>
+<div id="frame"><header><span class="crumb"></span><span class="id"></span></header>
+<h2 class="ttl"></h2><main id="body"></main>
+<footer><span class="foot"></span><span class="right"></span></footer></div>
+<script src="{{KATEX}}/katex.min.js"></script>
+<script src="{{KATEX}}/contrib/auto-render.min.js"></script>
+<script>
+function setScene(o){
+  const f=document.getElementById('frame');f.classList.toggle('cover',!!o.cover);
+  document.querySelector('.crumb').textContent=o.crumb;document.querySelector('.id').textContent=o.id;
+  const t=document.querySelector('.ttl');t.textContent=o.title;t.dataset.s='1';
+  const b=document.getElementById('body');b.innerHTML='<div data-s="1" class="wrap" style="height:100%">'+o.html+'</div>';
+  document.querySelector('.foot').textContent=o.foot||'';document.querySelector('.right').textContent=o.right||'';
+  renderMathInElement(b,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:true});
+}
+function setStep(step,t){
+  const e=t<1?1-Math.pow(1-t,3):1;
+  document.querySelectorAll('[data-s]').forEach(el=>{const s=+el.dataset.s;
+    el.style.opacity=s<step?1:s===step?e:0;el.style.transform=s===step&&e<1?`translateY(${(1-e)*16}px)`:'none'});
+}
+</script></body></html>
