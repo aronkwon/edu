@@ -44,7 +44,7 @@ WORK = Path(os.environ.get("VIDEO_WORK", HOME / ".cache/edu-video"))
 CSV_HEAD = ["세부항목", "제목", "유튜브URL", "길이", "상태", "만든날", "올린날"]
 
 PAIR = re.compile(r"\{([^{}|]*)\|([^{}]*)\}")
-NEEDS_READING = re.compile(r"[A-Za-z0-9ₙ₀-₉₊∑Σ=+×÷/^−√]")
+NEEDS_READING = re.compile(r"[ⅠⅡA-Za-z0-9ₙ₀-₉₊∑Σ=+×÷/^−√²³⁴⁵⁶⁷⁸⁹⁰¹ⁿˣ⁻⁺πθσ∫∞≤≥≠<>%!′]")
 
 
 def shown(t): return PAIR.sub(r"\1", t)
@@ -86,6 +86,9 @@ def check(scenes):
     for sc in scenes:
         if not sc["steps"]:
             errs.append(f"[{sc['title']}] 내레이션이 없습니다")
+        for m in re.finditer(r"\\\((.*?)\\\)|\\\[(.*?)\\\]", sc["html"], re.S):
+            if re.search(r"<[A-Za-z!/]", m.group(0)):
+                errs.append(f"[{sc['title']}] 수식 안의 '<' 뒤에 글자가 오면 HTML 태그로 읽힘: \\lt 를 쓰세요 → {m.group(0)[:40]}")
         top = max([int(x) for x in re.findall(r'data-s="(\d+)"', sc["html"])] or [1])
         if top > len(sc["steps"]):
             errs.append(f"[{sc['title']}] 화면 단계 data-s={top} 인데 내레이션은 {len(sc['steps'])}단계")
@@ -93,6 +96,8 @@ def check(scenes):
             rest = PAIR.sub("", t)
             if "{" in rest or "}" in rest or "|" in rest:
                 errs.append(f"[{sc['title']}] {j}: {{표시|읽기}} 짝이 맞지 않음")
+            if re.search(r"['\"‘’“”]", spoken(t)):
+                errs.append(f"[{sc['title']}] {j}: 내레이션의 따옴표는 빼세요(음성 합성이 낱말을 건너뛸 수 있음)")
             bad = sorted(set(NEEDS_READING.findall(spoken(t))))
             if bad:
                 errs.append(f"[{sc['title']}] {j}: 읽는 법을 {{표시|읽기}}로 적어야 함 → {' '.join(bad)}")
@@ -141,13 +146,14 @@ def ts(sec, srt=False):
 _tts = None
 
 
-def synth(text, cache, voice=DEFAULT_VOICE):
+def synth(text, cache, voice=DEFAULT_VOICE, seed=None):
     """Supertonic 3 으로 한국어 문장 하나를 읽는다. 같은 문장·목소리·설정은 cache 에서 다시 쓴다."""
     global _tts
     if voice not in VOICES:
         sys.exit(f"목소리 '{voice}' 는 없습니다. 고를 수 있는 것: {' '.join(VOICES)}")
     cache.mkdir(parents=True, exist_ok=True)
-    h = hashlib.sha1(f"{TTS_MODEL.name}|{voice}|{STEPS}|{SPEED}|{SEED}|{text}".encode()).hexdigest()[:16]
+    seed = SEED if seed is None else seed
+    h = hashlib.sha1(f"{TTS_MODEL.name}|{voice}|{STEPS}|{SPEED}|{seed}|{text}".encode()).hexdigest()[:16]
     f = cache / f"{h}.wav"
     if not f.exists():
         if _tts is None:
@@ -166,7 +172,7 @@ def synth(text, cache, voice=DEFAULT_VOICE):
         so, tts = _tts
         g = so.GenerationConfig()
         g.sid, g.speed, g.num_steps = VOICES[voice], SPEED, STEPS
-        g.extra = {"lang": "ko", "seed": str(SEED)}
+        g.extra = {"lang": "ko", "seed": str(seed)}
         a = tts.generate(text, g)
         x = (np.clip(np.array(a.samples), -1, 1) * 32767).astype("<i2")
         tmp = f.with_suffix(".tmp")
@@ -184,6 +190,48 @@ def synth(text, cache, voice=DEFAULT_VOICE):
 
 
 # ---------------------------------------------------------------- 발음 검사
+_asr = None
+
+
+def asr_text(x, sr):
+    """한국어 음성 인식으로 받아쓴 글. 모델이 없으면 None."""
+    global _asr
+    if _asr is None:
+        if not (ASR_MODEL / "tokens.txt").exists():
+            _asr = False
+        else:
+            import sherpa_onnx
+            m = lambda n: str(next(ASR_MODEL.glob(n + "-*.int8.onnx")))
+            _asr = sherpa_onnx.OfflineRecognizer.from_transducer(
+                encoder=m("encoder"), decoder=m("decoder"), joiner=m("joiner"),
+                tokens=str(ASR_MODEL / "tokens.txt"), num_threads=os.cpu_count() or 4)
+    if _asr is False:
+        return None
+    st = _asr.create_stream()
+    st.accept_waveform(sr, x.astype(np.float32) / 32768)
+    _asr.decode_stream(st)
+    return st.result.text.strip()
+
+
+def synth_checked(text, cache, voice):
+    """문장을 읽힌 뒤 받아써 보고, 빠진 글자가 많으면(받아쓴 길이가 원고의 85% 미만) 다른 시드로 다시 만들어
+    가장 원고에 가까운 것을 쓴다. 음성 합성은 가끔 수식 읽기 같은 낱말을 건너뛴다."""
+    ref = _norm_ko(text)
+    best = None
+    for seed in (SEED, 11, 23, 37):
+        x, sr = synth(text, cache, voice, seed)
+        hyp = asr_text(x, sr)
+        if hyp is None:
+            return x, sr, None
+        h = _norm_ko(hyp)
+        cand = (_cer(ref, h) / max(1, len(ref)), x, sr, hyp)
+        if best is None or cand[0] < best[0]:
+            best = cand
+        if len(h) >= .85 * len(ref) or len(ref) < 8:
+            break
+    return best[1], best[2], best[3]
+
+
 def _norm_ko(t):
     digits = "영일이삼사오육칠팔구"
 
@@ -213,30 +261,30 @@ def _cer(a, b):
 
 
 def check_audio(steps, sr, out):
-    """만든 음성을 한국어 음성 인식으로 받아써서 원고와 다른 문장을 찾는다(동음이의어·숫자 표기 차이도 잡힘)."""
-    if not (ASR_MODEL / "tokens.txt").exists():
-        print("발음 검사 건너뜀: 음성 인식 모델 없음", ASR_MODEL); return
-    import sherpa_onnx
-    m = lambda n: str(next(ASR_MODEL.glob(n + "-*.int8.onnx")))
-    r = sherpa_onnx.OfflineRecognizer.from_transducer(encoder=m("encoder"), decoder=m("decoder"), joiner=m("joiner"),
-                                                      tokens=str(ASR_MODEL / "tokens.txt"), num_threads=os.cpu_count() or 4)
+    """만든 음성을 한국어 음성 인식으로 받아써서 원고와 다른 문장을 찾는다(동음이의어·숫자 표기 차이도 잡힘).
+    받아쓴 글이 원고보다 크게 짧으면 낱말을 건너뛰었을 수 있으므로 '건너뜀 의심'으로 따로 표시한다."""
     rows, E, N = [], 0, 0
     for s_ in steps:
         for se in s_["sents"]:
-            st = r.create_stream()
-            st.accept_waveform(sr, se["pcm"].astype(np.float32) / 32768)
-            r.decode_stream(st)
-            ref, hyp = _norm_ko(se["spoken"]), _norm_ko(st.result.text)
-            e = _cer(ref, hyp); E += e; N += len(ref)
-            rows.append((e / max(1, len(ref)), s_["t0"] + se["start"], se["spoken"], st.result.text.strip()))
-    rows.sort(key=lambda x: -x[0])
-    lines = [f"전체 글자 오류율 {100 * E / max(1, N):.1f}% (음성 인식도 틀리므로 0%가 되지는 않음. 높은 문장부터 들어 보세요)", ""]
-    for c, t, a, b in rows:
-        lines += [f"{100 * c:5.1f}%  {ts(t)}", f"  원고: {a}", f"  인식: {b}", ""]
+            hyp = se.get("hyp")
+            if hyp is None:
+                hyp = asr_text(se["pcm"], sr)
+            if hyp is None:
+                print("발음 검사 건너뜀: 음성 인식 모델 없음", ASR_MODEL); return
+            ref, h = _norm_ko(se["spoken"]), _norm_ko(hyp)
+            e = _cer(ref, h); E += e; N += len(ref)
+            skip = len(ref) >= 8 and len(h) < .8 * len(ref)
+            rows.append((e / max(1, len(ref)), s_["t0"] + se["start"], se["spoken"], hyp, skip))
+    rows.sort(key=lambda x: (not x[4], -x[0]))
+    nskip = sum(r[4] for r in rows)
+    lines = [f"전체 글자 오류율 {100 * E / max(1, N):.1f}% · 건너뜀 의심 {nskip}문장 "
+             "(음성 인식도 틀리므로 0%가 되지는 않음. 건너뜀 의심과 오류율이 높은 문장부터 들어 보세요)", ""]
+    for c, t, a, b, sk in rows:
+        lines += [f"{100 * c:5.1f}%  {ts(t)}{'  ※ 건너뜀 의심' if sk else ''}", f"  원고: {a}", f"  인식: {b}", ""]
     out.write_text("\n".join(lines), encoding="utf-8")
     print(lines[0])
-    for c, t, a, b in rows[:5]:
-        print(f"  {100 * c:4.0f}% {ts(t)} 원고: {a}\n              인식: {b}")
+    for c, t, a, b, sk in rows[:5]:
+        print(f"  {100 * c:4.0f}% {ts(t)}{' ※건너뜀' if sk else ''} 원고: {a}\n              인식: {b}")
 
 
 def plan(scenes, cache, voice=DEFAULT_VOICE):
@@ -249,10 +297,10 @@ def plan(scenes, cache, voice=DEFAULT_VOICE):
             cur = LEAD
             sents = []
             for k, sent in enumerate(sentences(line)):
-                x, sr = synth(spoken(sent), cache, voice)
+                x, sr, hyp = synth_checked(spoken(sent), cache, voice)
                 if k:
                     cur += GAP
-                sents.append({"shown": shown(sent), "spoken": spoken(sent), "start": cur, "dur": len(x) / sr, "pcm": x})
+                sents.append({"shown": shown(sent), "spoken": spoken(sent), "hyp": hyp, "start": cur, "dur": len(x) / sr, "pcm": x})
                 cur += len(x) / sr
             cur += SCENE_TAIL if st == len(sc["steps"]) else TAIL
             n = max(FADE + 1, round(cur * FPS))
