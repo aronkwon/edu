@@ -420,14 +420,24 @@
        "name": "지수함수와 로그함수",
        "desc": "지수법칙 → 지수·로그 → 지수·로그함수",
        "n_standards": 9,
-       "n_exam_items": 4
+       "n_exam_items": 4,
+       "video": {
+        "url": "https://youtu.be/YrzGWt1xpOw",
+        "title": "[수능 수학] 지수함수와 로그함수 | 거듭제곱근, 로그의 성질, 그래프 (2027 수능 공통 1·8·14·16번)",
+        "length": "5:27"
+       }
       },
       {
        "id": "MATH.FUNC.TRIG",
        "name": "삼각함수",
        "desc": "삼각비 → 삼각함수 → 사인·코사인법칙",
        "n_standards": 5,
-       "n_exam_items": 3
+       "n_exam_items": 3,
+       "video": {
+        "url": "https://youtu.be/OkBKW7YaNpw",
+        "title": "[수능 수학] 삼각함수 | 호도법, 삼각함수의 그래프, 사인법칙·코사인법칙 (2027 수능 공통 6·10·20번)",
+        "length": "5:08"
+       }
       }
      ]
     },
@@ -460,21 +470,36 @@
        "name": "극한과 연속",
        "desc": "함수의 극한·연속, 수열의 극한·급수",
        "n_standards": 9,
-       "n_exam_items": 4
+       "n_exam_items": 4,
+       "video": {
+        "url": "https://youtu.be/_Iu42dR-6uk",
+        "title": "[수능 수학] 극한과 연속 | 함수의 극한, 좌극한·우극한, 연속, 사잇값 정리 (2027 수능 공통 4·15번)",
+        "length": "5:06"
+       }
       },
       {
        "id": "MATH.CALC.DIFF",
        "name": "미분",
        "desc": "미분계수·도함수 → 여러 가지 미분법·활용",
        "n_standards": 21,
-       "n_exam_items": 9
+       "n_exam_items": 9,
+       "video": {
+        "url": "https://youtu.be/mvLYfCeaSZ8",
+        "title": "[수능 수학] 미분 | 미분계수, 도함수, 접선, 극대·극소, 방정식의 실근 (2027 수능 공통 2·7·11·19·21번)",
+        "length": "5:21"
+       }
       },
       {
        "id": "MATH.CALC.INT",
        "name": "적분",
        "desc": "부정적분·정적분 → 여러 가지 적분법·활용",
        "n_standards": 13,
-       "n_exam_items": 7
+       "n_exam_items": 7,
+       "video": {
+        "url": "https://youtu.be/fruSV-DQ5yU",
+        "title": "[수능 수학] 적분 | 부정적분, 정적분, 넓이, 속도와 거리 (2027 수능 공통 5·9·13·17번)",
+        "length": "5:41"
+       }
       }
      ]
     },
@@ -544,21 +569,36 @@
        "name": "경우의 수",
        "desc": "경우의 수 → 순열·조합·이항정리",
        "n_standards": 10,
-       "n_exam_items": 2
+       "n_exam_items": 2,
+       "video": {
+        "url": "https://youtu.be/nELbrR8yO-Y",
+        "title": "[수능 수학] 경우의 수 | 순열, 조합, 중복순열, 중복조합, 이항정리 (2027 수능 확률과 통계 23·28번)",
+        "length": "5:13"
+       }
       },
       {
        "id": "MATH.STAT.PROB",
        "name": "확률",
        "desc": "가능성 → 확률 → 조건부확률",
        "n_standards": 10,
-       "n_exam_items": 3
+       "n_exam_items": 3,
+       "video": {
+        "url": "https://youtu.be/xJP9UHHBVUk",
+        "title": "[수능 수학] 확률 | 덧셈정리, 여사건, 조건부확률, 독립, 독립시행 (2027 수능 확률과 통계 24·26·30번)",
+        "length": "5:09"
+       }
       },
       {
        "id": "MATH.STAT.DATA",
        "name": "자료와 통계",
        "desc": "표·그래프 → 대푯값·산포도 → 확률분포·통계적 추정",
        "n_standards": 23,
-       "n_exam_items": 3
+       "n_exam_items": 3,
+       "video": {
+        "url": "https://youtu.be/oUNupElU5js",
+        "title": "[수능 수학] 자료와 통계 | 대푯값·산포도, 확률분포, 이항분포, 정규분포, 추정 (2027 수능 확률과 통계 25·27·29번)",
+        "length": "5:24"
+       }
       }
      ]
     }
