@@ -416,8 +416,8 @@ def write_upload(meta, scenes, steps, total, tid, dom, grp, item, mp4, out):
     md = [f"# 업로드 정보 · {item['name']} `{tid}`", "",
           "`python3 scripts/make_video.py " + tid + "` 가 만든 파일입니다. 고칠 것은 `강의.md` 에서 고친 뒤 다시 만드세요.", "",
           f"- 영상 파일: `videos/_업로드/{tid}/{mp4.name}` (저장소에 올리지 않음)",
-          f"- 썸네일: `videos/_업로드/{tid}/썸네일.jpg` (1280×720)",
-          f"- 자막: `videos/{tid}/자막.srt` (한국어)",
+          f"- 썸네일: `videos/_업로드/{tid}/{mp4.stem} 썸네일.jpg` (1280×720)",
+          f"- 자막: `videos/_업로드/{tid}/{mp4.stem} 자막.srt` (한국어, `videos/{tid}/자막.srt` 와 같음)",
           f"- 길이: {ts(total)}", "",
           f"## 제목 ({len(title)}자 / 최대 100자)", "", "```", title, "```", "",
           "## 설명", "", "```", *desc, "```", "",
@@ -429,7 +429,7 @@ def write_upload(meta, scenes, steps, total, tid, dom, grp, item, mp4, out):
           "| 재생목록 | " + dom["name"] + " |",
           "| 카테고리 | 교육 |",
           "| 동영상 언어 · 자막 언어 | 한국어 |",
-          "| 자막 | 자막 › 추가 › 파일 업로드 › 타이밍 포함 › 자막.srt |",
+          f"| 자막 | 자막 › 추가 › 파일 업로드 › 타이밍 포함 › `{mp4.stem} 자막.srt` |",
           "| 변경되거나 합성된 콘텐츠 | 아니요 (실제 인물·사건처럼 보이는 합성이 아님. AI 음성은 설명란에 밝힘) |",
           "| 라이선스 | 표준 YouTube 라이선스 |",
           "| 퍼가기 허용 | 예 |", "",
@@ -554,10 +554,14 @@ def main():
             tmp.unlink(missing_ok=True)
             sys.exit(f"이전 영상 '{old.name}' 이(가) 다른 프로그램에 열려 있어 지울 수 없습니다. 닫고 다시 실행하세요.")
     tmp.replace(mp4)
-    ff(["-i", frames / "thumb_1_00.jpg", "-vf", "scale=1280:720:flags=lanczos", "-q:v", "2", outdir / "썸네일.jpg"])
+    # 올릴 때 다른 영상의 파일을 고르지 않도록 썸네일·자막 이름에 세부 항목을 넣는다
+    base = name[:-4]
+    (outdir / "썸네일.jpg").unlink(missing_ok=True)
+    ff(["-i", frames / "thumb_1_00.jpg", "-vf", "scale=1280:720:flags=lanczos", "-q:v", "2", outdir / f"{base} 썸네일.jpg"])
 
     check_audio(steps, sr, outdir / "발음검사.txt")
     write_srt(steps, VID / tid / "자막.srt")
+    shutil.copyfile(VID / tid / "자막.srt", outdir / f"{base} 자막.srt")
     write_upload(meta, scenes, steps, total, tid, dom, grp, item, mp4, VID / tid / "업로드정보.md")
     update_csv(tid, meta.get("유튜브제목") or item["name"], total, datetime.date.today().isoformat())
     print("완료:", mp4)
