@@ -503,7 +503,7 @@ function renderLanes(){
     const last=ii===g.items.length-1;
     bands.push({id:it.id,dom:DOM.id,gap:last?34:10,cls:ii===0?'first':'',
       html:`${ii===0?`<span class="grp">${esc(g.name)}</span>`:''}<b>${esc(it.name)}</b>${it.desc?`<small>${esc(it.desc)}</small>`:''}`+
-        (it.video||NEX[it.id]?`<span class="lk">${vlink(it.video,'강의'+(it.video&&it.video.length?' '+esc(it.video.length):''))}${NEX[it.id]?`<a class="ex" href="#g-${esc(it.id)}">기출 ${NEX[it.id]}</a>`:''}</span>`:'')});
+        (it.video||NEX[it.id]||it.n_problems?`<span class="lk">${vlink(it.video,'강의'+(it.video&&it.video.length?' '+esc(it.video.length):''))}${NEX[it.id]?`<a class="ex" href="#g-${esc(it.id)}">기출 ${NEX[it.id]}</a>`:''}${it.n_problems?`<a class="ex" href="연습문제.html#q-${esc(it.id.toLowerCase().replace(/\./g,'-'))}">연습 ${it.n_problems}</a>`:''}</span>`:'')});
     for(const c of it.cells){const s=SUBJ.get(c.s);if(!s)continue;
       const id=it.id+'§'+c.s;CELL.set(id,{it,g,s,k:c.k});
       const ex=new Set();for(const k of c.k){const t=STD.get(k);for(const x of (t&&t.ex)||[]){const i=EXI.get(x);if(i&&i.tr.includes(it.id))ex.add(x)}}
@@ -1029,8 +1029,9 @@ def main():
 <label>뒤로 <select id="dndepth"><option value="0">0</option><option>1</option><option selected>2</option><option>3</option><option value="99">끝까지</option></select> 단계</label>
 <span id="stdnote" class="note" style="color:var(--ink-3)"></span></div>
 <div class="scroller"><div id="stdmap"></div></div></section>"""
+        prob_crumb = ' · <a href="연습문제.html">연습 문제</a>' if any(it.get("n_problems") for g in d["tracks"] for it in g["items"]) else ""
         body = f"""<main class="page d-{did}">
-<p class="crumb"><a href="index.html">전체 노선도</a> · <a href="#gichul">이 영역의 기출 문항</a> · <a href="기출.html#n={urllib.parse.quote('d:' + did)}">{d['name']} 기출 찾기</a></p>
+<p class="crumb"><a href="index.html">전체 노선도</a> · <a href="#gichul">이 영역의 기출 문항</a> · <a href="기출.html#n={urllib.parse.quote('d:' + did)}">{d['name']} 기출 찾기</a>{prob_crumb}</p>
 <div class="title"><span class="bar"></span><h1>{d['name']} 노선도</h1></div>
 {exam_html}
 <div class="facts"><span>과목 <b>{len(mine)}</b>개</span><span>단원 <b>{n_units}</b>개</span><span>성취기준 <b>{n_std}</b>개</span></div>
@@ -1082,7 +1083,9 @@ def main():
     n_std = len(stds)
     exam_section = (f'<h2>기출문제 분류</h2><p class="lead">{", ".join(e["name"] for e in exams)} 문항 {len(items)}개를 '
                     f'영역 › 세부 분류 › 세부 항목 › 성취기준으로 분류했습니다. 분야를 고르면 관련 기출을 모아 볼 수 있습니다.</p>'
-                    f'<p><a class="pill" style="--c:var(--ink)" href="기출.html">기출 찾기</a></p>') if items else ""
+                    f'<p><a class="pill" style="--c:var(--ink)" href="기출.html">기출 찾기</a>'
+                    + (f' <a class="pill" style="--c:#f47230" href="연습문제.html">연습 문제 {sum(it.get("n_problems", 0) for d in domains for g in d["tracks"] for it in g["items"])}문항</a>' if any(it.get("n_problems") for d in domains for g in d["tracks"] for it in g["items"]) else "")
+                    + '</p>') if items else ""
     body = f"""<main class="page">
 <h1>초1부터 수능까지, 교육과정 노선도</h1>
 <p class="lead">2022 개정 교육과정의 과목 {len(subjects)}개를 2028학년도 수능 영역별 노선으로 그렸습니다. 영역마다 세부 분류가 한 줄씩이고, 왼쪽에서 오른쪽으로 학년이 올라갑니다. 역(과목) 안의 작은 줄이 세부 항목이며, 점이 찍힌 항목이 그 과목에서 배우는 것입니다. 화살표는 같은 세부 항목끼리 이어 주므로, 예를 들어 국어 '독서' 줄에서 '추론적 읽기'가 초등학교부터 독서와 작문까지 어떻게 이어지는지 따라갈 수 있습니다. 역을 누르면 그 과목이 들어 있는 모든 줄에서 앞뒤로 이어지는 과목이 밝게 남습니다. 수능에 나오지 않는 교과와 과목은 넣지 않았습니다.</p>
@@ -1143,7 +1146,7 @@ def main():
         n28 = sum(1 for i in items if i["exam2028"])
         ex_names = ", ".join(e["name"] for e in exams)
         body = f"""<main class="page">
-<p class="crumb"><a href="index.html">전체 노선도</a></p>
+<p class="crumb"><a href="index.html">전체 노선도</a> · <a href="연습문제.html">연습 문제</a></p>
 <h1>기출문제 분류</h1>
 <p class="lead">{ex_names} 문항을 2022 개정 교육과정 기준으로 분류했습니다. 왼쪽에서 분야(영역 › 세부 분류 › 세부 항목 › 성취기준)를 고르면 그 분야의 문항이 모이고, 문항을 누르면 어떤 분야로 분류됐는지와 문항 원문 그림이 열립니다. 원문 그림은 내 컴퓨터의 <code>exams/_원문</code>에서 불러오며(저장소에는 없음), 없으면 평가원 원본 문제지 링크를 쓰세요.</p>
 <div class="facts"><span>시험 <b>{len(exams)}</b>개</span><span>문항 <b>{len(items)}</b>개</span><span>2028 수능 출제 과목 범위 <b>{n28}</b>문항</span></div>
@@ -1156,7 +1159,7 @@ def main():
 핵심 내용 요약과 2022 개정 교육과정 기준 분류는 <a href="{REPO_BLOB}exams/README.md">이 저장소</a>가 작성한 것입니다. 2015 개정 교육과정으로 출제된 시험이므로 2022 교육과정에서 빠지거나 옮겨진 내용은 비고에 적었습니다.</footer>
 </main>"""
         (out_dir / "기출.html").write_text(html_page("기출문제 분류 — 교육과정 지도", body, data, EXAM_JS), encoding="utf-8")
-    keep = {page_name(d) for d in domains} | {"index.html"} | ({"기출.html"} if items else set())
+    keep = {page_name(d) for d in domains} | {"index.html"} | ({"기출.html"} if items else set()) | {"연습문제.html"}
     for p in out_dir.glob("*.html"):  # 없어진 영역의 옛 페이지 정리
         if p.name not in keep:
             p.unlink()

@@ -57,3 +57,10 @@
 
 - `유튜브URL` 은 `https://youtu.be/<ID>` 또는 `https://www.youtube.com/watch?v=<ID>`. 비어 있으면 링크를 달지 않습니다.
 - 없는 세부 항목 ID나 잘못된 주소는 빌드에서 오류로 멈춥니다.
+
+## 영상과 함께 보는 연습 문제
+
+같은 세부 항목의 연습·변형 문항은 `problems/<세부항목ID>/`에 있습니다(직접 관리, 목록은 빌드가 생성).
+영상 주소가 있는 세부 항목은 노선도·기출 찾기·영역 README에 `▶ 강의` 링크가, 영역 README와 연습 문제 페이지에는 `✏️ 연습문제` 링크가 나란히 붙습니다.
+예) [problems/MATH.SEQ.PATTERN](../problems/MATH.SEQ.PATTERN/README.md) · [site/연습문제.html](../site/연습문제.html)
+문항 작성 규칙은 [problems/README.md](../problems/README.md)에 있습니다.

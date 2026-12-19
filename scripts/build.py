@@ -19,6 +19,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import curriculum_config as cfg  # noqa: E402
 import detail_config as dcfg  # noqa: E402
 import exams as exm  # noqa: E402
+import problems as prb  # noqa: E402
 import track_config as tcfg  # noqa: E402
 
 EXAM = {"items": {}, "exams": {}}
@@ -48,6 +49,11 @@ assert list(TAX_BY_DOM) == DOMAIN_ORDER, "track_config 영역 순서가 curricul
 VIDEO_CSV = ROOT / "videos" / "videos.csv"
 YT_URL = re.compile(r"^https://(www\.youtube\.com/watch\?v=|youtube\.com/watch\?v=|youtu\.be/)[\w-]{11}([&?][\w=&.-]*)?$")
 VIDEOS = {}
+
+# 세부 항목별 연습 문제 (problems/<세부항목ID>/*.md — scripts/problems.py)
+PROBLEMS = []
+PROB_BY_TRACK = {}
+PROB_BY_STD = {}
 
 
 def load_videos():
@@ -679,6 +685,10 @@ def render_subject(subjects, units, std_by_key, sid, out=None):
                 meta.append(f"참고 학년: {cfg.MATH_M_GRADE[st['code']]}")
             if st.get("exams"):
                 meta.append(f"[기출 {len(st['exams'])}]({rel(f, exm.conn_path(s), 's-' + st['code'].strip('[]'))})")
+            pl = PROB_BY_STD.get(st["code"])
+            if pl:
+                target = pl[0]["file"] if len(pl) == 1 else f"problems/{pl[0]['track']}/README.md"
+                meta.append(f"[연습 {len(pl)}]({rel(f, target)})")
             if meta:
                 L.append("  - " + " · ".join(meta))
             if st["explanation"]:
@@ -820,6 +830,13 @@ def render_domain_readme(subjects, units, unit_edges, subj_edges, dom, stats):
             if it["id"] in VIDEOS:
                 v = VIDEOS[it["id"]]
                 L.append(f"▶ **강의 영상**: [{it['name']} (YouTube)]({v['url']})" + (f" · {v['length']}" if v["length"] else "") + "\n")
+            pset = PROB_BY_TRACK.get(it["id"])
+            if pset:
+                n_d = collections.Counter(p["difficulty"] for p in pset)
+                pfile = f"{prb.DIR}/{it['id']}/README.md"
+                L.append(f"✏️ **연습문제**: [{len(pset)}문항]({rel(f, pfile)})"
+                         + " (" + " · ".join(f"{k} {n_d[k]}" for k in prb.DIFF if n_d[k]) + ")"
+                         + " — 자체 제작, 정답·풀이·오답 포인트 포함\n")
             cells = track_cells(subjects, std, it["id"])
             if not cells:
                 L.append("_2022 개정 교육과정에는 이 세부 항목에 해당하는 성취기준이 없습니다._\n")
@@ -967,6 +984,19 @@ def main():
         print("\n".join("ERROR " + e for e in verrs))
         sys.exit(1)
 
+    # ---- 연습 문제 ----
+    global PROBLEMS, PROB_BY_TRACK, PROB_BY_STD
+    PROBLEMS, perrs = prb.load(ROOT, std_by_key, TRACK)
+    if perrs:
+        print("\n".join("ERROR " + e for e in perrs))
+        print(f"연습 문제 오류 {len(perrs)}건")
+        sys.exit(1)
+    PROB_BY_TRACK = prb.group_by_track(PROBLEMS)
+    PROB_BY_STD = {}
+    for _p in PROBLEMS:
+        for _c in _p["standards"]:
+            PROB_BY_STD.setdefault(f"[{_c}]", []).append(_p)
+
     # ---- data ----
     (out / "data").mkdir(parents=True, exist_ok=True)
     domains_out = []
@@ -975,6 +1005,7 @@ def main():
         domains_out.append({**DOMAIN[d], "suneung_2028_subjects": cfg.SUNEUNG_2028.get(d, []),
                             "tracks": [{"id": g["id"], "name": g["name"], "desc": g["desc"],
                                         "items": [{"id": it["id"], "name": it["name"], "desc": it["desc"], **video_of(it["id"]),
+                                                   "n_problems": len(PROB_BY_TRACK.get(it["id"], [])),
                                                    "cells": [{"s": sid, "k": ks} for sid, ks in track_cells(subjects, std_by_key, it["id"])]}
                                                   for it in g["items"]]}
                                        for g in TAX_BY_DOM[d]["groups"]],
@@ -1025,7 +1056,8 @@ def main():
         "domains": [{"id": d["id"], "name": DOMAIN[d["id"]]["name"],
                      "groups": [{"id": g["id"], "name": g["name"], "desc": g["desc"],
                                  "items": [{"id": it["id"], "name": it["name"], "desc": it["desc"],
-                                            "n_standards": n_std[it["id"]], "n_exam_items": n_item[it["id"]], **video_of(it["id"])}
+                                            "n_standards": n_std[it["id"]], "n_exam_items": n_item[it["id"]],
+                                            "n_problems": len(PROB_BY_TRACK.get(it["id"], [])), **video_of(it["id"])}
                                            for it in g["items"]]} for g in d["groups"]]} for d in TAX],
     }, ensure_ascii=False, indent=1), encoding="utf-8")
     for old in (out / "data").glob("track_map_*.csv"):
@@ -1049,11 +1081,13 @@ def main():
             w.writerow(["standard", e["from"], e["to"], e["type"], "", "curated"])
 
     exm.write_data(out, exams, items)
+    prb.write_data(out, PROBLEMS)
 
     # ---- markdown ----
     exm.render(out, exams, items, subjects, units, std_by_key,
                {d: {"name": DOMAIN[d]["name"], "groups": TAX_BY_DOM[d]["groups"]} for d in DOMAIN_ORDER},
                rel)
+    prb.render(out, PROBLEMS, subjects, std_by_key, TRACK, VIDEOS, {d: DOMAIN[d]["name"] for d in DOMAIN_ORDER})
     written = set()
     for d in DOMAIN_ORDER:
         folder = out / "curriculum" / DOMAIN[d]["folder"]
@@ -1077,13 +1111,14 @@ def main():
     stats = {
         "subjects": len(subjects), "units": len(units), "standards": len(standards),
         "subject_edges": len(subj_edges), "unit_edges": len(unit_edges), "standard_edges": len(std_edges),
-        "exams": len(exams), "exam_items": len(items),
+        "exams": len(exams), "exam_items": len(items), "problem_items": len(PROBLEMS),
         "by_domain": {d: {"subjects": len(cfg.SUBJECTS[d]),
                           "units": sum(len(subjects[x]["units"]) for x in cfg.SUBJECTS[d]),
                           "standards": sum(len(subjects[x]["standards"]) for x in cfg.SUBJECTS[d])} for d in DOMAIN_ORDER},
     }
     (out / "data/stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding="utf-8")
     render_root_readme(out, subjects, stats, out)
+    prb.render_site(out, PROBLEMS, subjects, std_by_key, TRACK, VIDEOS, {d: DOMAIN[d]["name"] for d in DOMAIN_ORDER})
     import build_html
     build_html.ROOT = out
     build_html.main()
@@ -1262,8 +1297,11 @@ def render_root_readme(out, subjects, stats, _):
     L.append("├── videos/                       ← 세부 항목별 강의 영상 (원고·자막·업로드 정보, 영상 파일은 제외)")
     L.append("│   ├── videos.csv                ← 세부 항목 ↔ 유튜브 주소 (직접 관리, 빌드하면 링크가 붙음)")
     L.append("│   └── <세부항목ID>/강의.md       ← 원고. scripts/make_video.py 가 영상·자막·썸네일을 만듦")
-    L.append("├── site/                         ← 노선도·기출 찾기 HTML (자동 생성)")
+    L.append("├── site/                         ← 노선도·기출 찾기·연습 문제 HTML (자동 생성)")
     L.append("├── content/                      ← 학습 콘텐츠를 쌓아 갈 곳 (성취기준 1개 = 파일 1개)")
+    L.append("├── problems/                     ← 세부 항목별 연습·변형 문항 (문항 1개 = 파일 1개, 직접 관리)")
+    L.append("│   ├── README.md                 ← 문항 작성 규칙·머리말 키·검산 규칙 (직접 관리)")
+    L.append("│   └── <세부항목ID>/             ← <번호>_<난이도>_<주제>.md + README.md(자동: 목록·정답·검산)")
     L.append("├── templates/                    ← 학습 콘텐츠 템플릿")
     L.append("└── scripts/")
     L.append("    ├── curriculum_config.py      ← 분류·관계를 사람이 관리하는 설정 파일")
@@ -1272,6 +1310,7 @@ def render_root_readme(out, subjects, stats, _):
     L.append("    ├── build.py                  ← 원천 데이터 + 설정 → curriculum/, data/, docs/04 생성")
     L.append("    ├── build_html.py             ← data/ → site/*.html (노선도·기출 찾기)")
     L.append("    ├── exams.py                  ← 문항 파일 검증 → data/, exams/ 목록·연결표")
+    L.append("    ├── problems.py               ← 연습 문제 검증 → data/, problems/ 목록·사이트 페이지")
     L.append("    ├── exam_tools.py             ← 문항 파일 ↔ CSV 가져오기·내보내기")
     L.append("    ├── crop_papers.py            ← 내가 받은 평가원 PDF + crops.json 좌표 → 문항별 그림·텍스트")
     L.append("    ├── validate.py               ← 참조 무결성·순환 검사")
@@ -1300,6 +1339,12 @@ def render_root_readme(out, subjects, stats, _):
     L.append("- `build.py`를 다시 실행하면 콘텐츠가 있는 성취기준은 과목 문서에서 체크(☑)되고 링크가 붙습니다.")
     L.append(f"- 현재 작성된 콘텐츠: {count_content(out, subjects)}개 / {stats['standards']}개")
     L.append("- 자세한 규칙: [content/README.md](content/README.md)\n")
+    L.append("## 연습 문제 (problems/)\n")
+    L.append("- 세부 항목마다 자체 제작 연습·변형 문항을 문항 하나 = 파일 하나로 둡니다: `problems/<세부항목ID>/<번호>_<난이도>_<주제>.md`")
+    L.append("- 기출과 달리 문제·정답·단계별 풀이·오답 포인트를 모두 싣고, 막혔을 때 돌아갈 선수 성취기준을 링크합니다.")
+    L.append(f"- 현재 연습 문제: {len(PROBLEMS)}문항 / 세부 항목 {len(PROB_BY_TRACK)}개"
+             + (" — " + ", ".join(f"[{TRACK[t]['name']}](problems/{t}/README.md) {len(v)}문항" for t, v in PROB_BY_TRACK.items()) if PROB_BY_TRACK else ""))
+    L.append(f"- 브라우저에서 풀어 보기: [site/연습문제.html](site/연습문제.html) · 목록·정답: [problems/](problems/README.md)\n")
     L.append("## 다시 생성하기\n")
     L.append("```bash\npython3 scripts/build.py      # source/standards.json이 없으면 고정된 원천 커밋에서 내려받음\npython3 scripts/validate.py\n```\n")
     L.append("## 출처와 라이선스\n")
@@ -1443,6 +1488,7 @@ def render_design_doc(out, subjects, units, subj_edges, unit_edges, std_edges, r
     L.append("| `data/tracks.json` | 세부 분류 체계 | `domains[].groups[].items[]` — `id`(고정), `name`, `desc`, `n_standards`, `n_exam_items`, `video`(강의 영상이 있을 때 `url`·`title`·`length`) |")
     L.append(f"| `data/track_map_{tcfg.CURRENT.replace(' ', '')}.csv` | 성취기준 → 세부 항목 대응표 | `성취기준`, `과목`, `단원`, `세부항목ID`, `세부항목`, `근거`(정한 규칙) |")
     L.append("| `data/edges.csv` | 모든 관계 | `level`(subject/unit/standard), `from`, `to`, `type`, `strands`, `basis` |")
+    L.append("| `data/problems.json` | 연습·변형 문항(자체 제작) | `items[]` — `id`, `track`(세부 항목), `order`, `file`, `title`, `difficulty`, `type`, `answer`, `standards`, `related`, `prerequisites`, `concepts`, `source`, `check` |")
     L.append("")
     L.append("## 6. 원천 데이터 보정 내역\n")
     L.append("원천 데이터([greatsong/k-curriculum-2022](https://github.com/greatsong/k-curriculum-2022))의 성취기준 본문·해설은 그대로 두고, "

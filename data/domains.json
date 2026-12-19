@@ -15,6 +15,7 @@
       "id": "BASE.LIFE.HABIT",
       "name": "나와 생활 습관",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "바른 생활@초1-2",
@@ -32,6 +33,7 @@
       "id": "BASE.LIFE.REL",
       "name": "관계와 공동체",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "바른 생활@초1-2",
@@ -52,6 +54,7 @@
       "id": "BASE.LIFE.ECO",
       "name": "생태와 지속가능한 삶",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "바른 생활@초1-2",
@@ -74,6 +77,7 @@
       "id": "BASE.EXPL.SOC",
       "name": "사람과 사회 탐색",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "슬기로운 생활@초1-2",
@@ -95,6 +99,7 @@
       "id": "BASE.EXPL.NAT",
       "name": "자연과 계절 탐색",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "슬기로운 생활@초1-2",
@@ -110,6 +115,7 @@
       "id": "BASE.EXPL.INQ",
       "name": "탐구와 표현",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "슬기로운 생활@초1-2",
@@ -152,6 +158,7 @@
       "id": "KOR.TALK.CONV",
       "name": "대화·공감·갈등 조정",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초1-2",
@@ -198,6 +205,7 @@
       "id": "KOR.TALK.LISTEN",
       "name": "듣기: 내용 파악·추론·평가",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초1-2",
@@ -232,6 +240,7 @@
       "id": "KOR.TALK.PRES",
       "name": "발표·연설",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초1-2",
@@ -276,6 +285,7 @@
       "id": "KOR.TALK.DISC",
       "name": "토의·토론",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초3-4",
@@ -316,6 +326,7 @@
       "id": "KOR.TALK.NEGO",
       "name": "면담·협상",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초5-6",
@@ -347,6 +358,7 @@
       "id": "KOR.TALK.ATT",
       "name": "화법의 원리·태도·담화 관습",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초1-2",
@@ -392,6 +404,7 @@
       "id": "KOR.READ.BASIC",
       "name": "읽기 기초·유창성",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초1-2",
@@ -412,6 +425,7 @@
       "id": "KOR.READ.LIT",
       "name": "사실적 읽기·요약",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초1-2",
@@ -449,6 +463,7 @@
       "id": "KOR.READ.INFER",
       "name": "추론적 읽기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초1-2",
@@ -486,6 +501,7 @@
       "id": "KOR.READ.CRIT",
       "name": "비판적 읽기·평가",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초3-4",
@@ -531,6 +547,7 @@
       "id": "KOR.READ.SYN",
       "name": "주제 통합적 읽기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초5-6",
@@ -568,6 +585,7 @@
       "id": "KOR.READ.FIELD",
       "name": "분야별 글 읽기",
       "desc": "인문·예술, 사회·문화, 과학·기술",
+      "n_problems": 0,
       "cells": [
        {
         "s": "독서와 작문@고",
@@ -583,6 +601,7 @@
       "id": "KOR.READ.ATT",
       "name": "독서 태도·독서 문화",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초1-2",
@@ -637,6 +656,7 @@
       "id": "KOR.WRITE.BASIC",
       "name": "쓰기 기초",
       "desc": "글자·문장·문단",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초1-2",
@@ -657,6 +677,7 @@
       "id": "KOR.WRITE.INFO",
       "name": "정보 전달 글",
       "desc": "설명·소개·보고",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초1-2",
@@ -703,6 +724,7 @@
       "id": "KOR.WRITE.ARG",
       "name": "설득·논증 글",
       "desc": "의견·주장·논증",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초3-4",
@@ -748,6 +770,7 @@
       "id": "KOR.WRITE.EXPR",
       "name": "정서 표현·성찰 글",
       "desc": "겪은 일·감상·성찰",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초1-2",
@@ -793,6 +816,7 @@
       "id": "KOR.WRITE.PROC",
       "name": "쓰기 과정·고쳐쓰기·쓰기 윤리",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초3-4",
@@ -843,6 +867,7 @@
       "id": "KOR.GRAM.PHON",
       "name": "음운·발음·문자",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초1-2",
@@ -875,6 +900,7 @@
       "id": "KOR.GRAM.WORD",
       "name": "단어·어휘",
       "desc": "짜임·품사·의미 관계",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초3-4",
@@ -910,6 +936,7 @@
       "id": "KOR.GRAM.SENT",
       "name": "문장·문법 요소",
       "desc": "문장 성분·짜임·높임·시간·피동·인용",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초1-2",
@@ -957,6 +984,7 @@
       "id": "KOR.GRAM.DISC",
       "name": "담화",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "화법과 언어@고",
@@ -970,6 +998,7 @@
       "id": "KOR.GRAM.NORM",
       "name": "국어 규범",
       "desc": "맞춤법·표준어·띄어쓰기",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초5-6",
@@ -996,6 +1025,7 @@
       "id": "KOR.GRAM.HIST",
       "name": "국어의 변화",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "공통국어2@고",
@@ -1015,6 +1045,7 @@
       "id": "KOR.GRAM.LIFE",
       "name": "언어와 국어생활",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초3-4",
@@ -1060,6 +1091,7 @@
       "id": "KOR.LIT.POEM",
       "name": "시·노래",
       "desc": "운율·비유·상징",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초1-2",
@@ -1092,6 +1124,7 @@
       "id": "KOR.LIT.NARR",
       "name": "이야기·소설·극",
       "desc": "인물·사건·배경·갈등",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초3-4",
@@ -1118,6 +1151,7 @@
       "id": "KOR.LIT.INTERP",
       "name": "작품 감상과 해석",
       "desc": "맥락·관점·비평",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초1-2",
@@ -1174,6 +1208,7 @@
       "id": "KOR.LIT.GENRE",
       "name": "갈래와 한국 문학사",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "공통국어1@고",
@@ -1202,6 +1237,7 @@
       "id": "KOR.LIT.CREATE",
       "name": "창작",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초1-2",
@@ -1234,6 +1270,7 @@
       "id": "KOR.LIT.VALUE",
       "name": "문학의 가치와 태도",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초1-2",
@@ -1288,6 +1325,7 @@
       "id": "KOR.MEDIA.READ",
       "name": "매체 자료 수용·비평",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초3-4",
@@ -1341,6 +1379,7 @@
       "id": "KOR.MEDIA.MAKE",
       "name": "매체 자료 제작",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초1-2",
@@ -1390,6 +1429,7 @@
       "id": "KOR.MEDIA.CULT",
       "name": "매체 환경·문화·윤리",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "국어@초1-2",
@@ -1471,6 +1511,7 @@
       "id": "MATH.NUM.SYS",
       "name": "수 체계와 계산",
       "desc": "자연수 → 분수·소수 → 정수·유리수 → 실수 → 복소수",
+      "n_problems": 0,
       "cells": [
        {
         "s": "수학@초1-2",
@@ -1555,6 +1596,7 @@
       "id": "MATH.NUM.POLY",
       "name": "문자와 식·다항식",
       "desc": "문자와 식 → 다항식 연산 → 인수분해·나머지정리",
+      "n_problems": 0,
       "cells": [
        {
         "s": "수학@중",
@@ -1589,6 +1631,7 @@
       "id": "MATH.NUM.MAT",
       "name": "행렬",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "공통수학1@고",
@@ -1617,6 +1660,7 @@
       "id": "MATH.EQ.EQN",
       "name": "방정식",
       "desc": "□가 있는 식 → 일차·연립 → 이차·고차방정식",
+      "n_problems": 0,
       "cells": [
        {
         "s": "수학@초1-2",
@@ -1666,6 +1710,7 @@
       "id": "MATH.EQ.INEQ",
       "name": "부등식",
       "desc": "일차부등식 → 이차·연립부등식",
+      "n_problems": 0,
       "cells": [
        {
         "s": "수학@중",
@@ -1704,6 +1749,7 @@
       "id": "MATH.FUNC.GRAPH",
       "name": "함수와 그래프",
       "desc": "대응·비례 → 일차·이차함수 → 합성·역·유리·무리함수",
+      "n_problems": 0,
       "cells": [
        {
         "s": "수학@초5-6",
@@ -1779,6 +1825,7 @@
        "title": "[수능 수학] 지수함수와 로그함수 | 거듭제곱근, 로그의 성질, 그래프 (2027 수능 공통 1·8·14·16번)",
        "length": "5:27"
       },
+      "n_problems": 0,
       "cells": [
        {
         "s": "수학@중",
@@ -1810,6 +1857,7 @@
        "title": "[수능 수학] 삼각함수 | 호도법, 삼각함수의 그래프, 사인법칙·코사인법칙 (2027 수능 공통 6·10·20번)",
        "length": "5:08"
       },
+      "n_problems": 0,
       "cells": [
        {
         "s": "수학@중",
@@ -1844,6 +1892,7 @@
        "title": "[수능 수학] 규칙과 수열 | 등차·등비수열, ∑, 귀납적 정의 (2027 수능 공통 3·12·18·22번)",
        "length": "5:29"
       },
+      "n_problems": 6,
       "cells": [
        {
         "s": "수학@초1-2",
@@ -1889,6 +1938,7 @@
        "title": "[수능 수학] 극한과 연속 | 함수의 극한, 좌극한·우극한, 연속, 사잇값 정리 (2027 수능 공통 4·15번)",
        "length": "5:06"
       },
+      "n_problems": 0,
       "cells": [
        {
         "s": "미적분Ⅰ@고",
@@ -1920,6 +1970,7 @@
        "title": "[수능 수학] 미분 | 미분계수, 도함수, 접선, 극대·극소, 방정식의 실근 (2027 수능 공통 2·7·11·19·21번)",
        "length": "5:21"
       },
+      "n_problems": 0,
       "cells": [
        {
         "s": "미적분Ⅰ@고",
@@ -1963,6 +2014,7 @@
        "title": "[수능 수학] 적분 | 부정적분, 정적분, 넓이, 속도와 거리 (2027 수능 공통 5·9·13·17번)",
        "length": "5:41"
       },
+      "n_problems": 0,
       "cells": [
        {
         "s": "미적분Ⅰ@고",
@@ -2000,6 +2052,7 @@
       "id": "MATH.LOGIC.SET",
       "name": "집합과 명제",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "공통수학2@고",
@@ -2037,6 +2090,7 @@
       "id": "MATH.GEO.PLANE",
       "name": "평면도형",
       "desc": "모양 → 선·각·다각형·원 → 합동·닮음·피타고라스 정리",
+      "n_problems": 0,
       "cells": [
        {
         "s": "수학@초1-2",
@@ -2094,6 +2148,7 @@
       "id": "MATH.GEO.SOLID",
       "name": "입체도형과 공간도형",
       "desc": "직육면체·각기둥 → 다면체·회전체 → 공간도형",
+      "n_problems": 0,
       "cells": [
        {
         "s": "수학@초1-2",
@@ -2136,6 +2191,7 @@
       "id": "MATH.GEO.MEAS",
       "name": "측정",
       "desc": "길이·시각·들이·무게 → 각도·둘레·넓이·부피",
+      "n_problems": 0,
       "cells": [
        {
         "s": "수학@초1-2",
@@ -2195,6 +2251,7 @@
       "id": "MATH.GEO.COORD",
       "name": "좌표와 도형의 방정식",
       "desc": "위치 → 좌표평면 → 도형의 방정식·이차곡선·공간좌표",
+      "n_problems": 0,
       "cells": [
        {
         "s": "수학@초3-4",
@@ -2248,6 +2305,7 @@
       "id": "MATH.GEO.VEC",
       "name": "벡터",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "기하@고",
@@ -2277,6 +2335,7 @@
        "title": "[수능 수학] 경우의 수 | 순열, 조합, 중복순열, 중복조합, 이항정리 (2027 수능 확률과 통계 23·28번)",
        "length": "5:13"
       },
+      "n_problems": 0,
       "cells": [
        {
         "s": "수학@중",
@@ -2319,6 +2378,7 @@
        "title": "[수능 수학] 확률 | 덧셈정리, 여사건, 조건부확률, 독립, 독립시행 (2027 수능 확률과 통계 24·26·30번)",
        "length": "5:09"
       },
+      "n_problems": 0,
       "cells": [
        {
         "s": "수학@초5-6",
@@ -2356,6 +2416,7 @@
        "title": "[수능 수학] 자료와 통계 | 대푯값·산포도, 확률분포, 이항분포, 정규분포, 추정 (2027 수능 확률과 통계 25·27·29번)",
        "length": "5:24"
       },
+      "n_problems": 0,
       "cells": [
        {
         "s": "수학@초1-2",
@@ -2447,6 +2508,7 @@
       "id": "ENG.COMP.BASIC",
       "name": "소리·철자·낱말 이해",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "영어@초3-4",
@@ -2478,6 +2540,7 @@
       "id": "ENG.COMP.DETAIL",
       "name": "세부 정보 파악",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "영어@초3-4",
@@ -2539,6 +2602,7 @@
       "id": "ENG.COMP.MAIN",
       "name": "중심 내용 파악",
       "desc": "주제·요지",
+      "n_problems": 0,
       "cells": [
        {
         "s": "영어@초5-6",
@@ -2594,6 +2658,7 @@
       "id": "ENG.COMP.INFER",
       "name": "심정·의도·함축 추론",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "영어@중",
@@ -2649,6 +2714,7 @@
       "id": "ENG.COMP.LOGIC",
       "name": "논리적 관계·글의 구조",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "영어@초5-6",
@@ -2710,6 +2776,7 @@
       "id": "ENG.COMP.ATT",
       "name": "이해 전략·태도",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "영어@초3-4",
@@ -2794,6 +2861,7 @@
       "id": "ENG.PROD.BASIC",
       "name": "소리·철자 표현",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "영어@초3-4",
@@ -2824,6 +2892,7 @@
       "id": "ENG.PROD.DESC",
       "name": "묘사·설명·정보 전달",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "영어@초3-4",
@@ -2899,6 +2968,7 @@
       "id": "ENG.PROD.OPIN",
       "name": "의견·감정·설득",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "영어@초3-4",
@@ -2963,6 +3033,7 @@
       "id": "ENG.PROD.SUM",
       "name": "요약",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "영어@중",
@@ -3000,6 +3071,7 @@
       "id": "ENG.PROD.FORM",
       "name": "실용 글·서식·고쳐 쓰기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "영어@초5-6",
@@ -3059,6 +3131,7 @@
       "id": "ENG.PROD.ATT",
       "name": "표현 전략·태도",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "영어@초3-4",
@@ -3164,6 +3237,7 @@
       "id": "KHIS.INQ.METHOD",
       "name": "역사의 의미와 탐구 방법",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초3-4",
@@ -3192,6 +3266,7 @@
       "id": "KHIS.INQ.HERITAGE",
       "name": "문화유산과 생활사",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초3-4",
@@ -3216,6 +3291,7 @@
       "id": "KHIS.PRE.ANC",
       "name": "선사·고대",
       "desc": "선사 → 고조선·삼국 → 통일신라·발해",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초5-6",
@@ -3247,6 +3323,7 @@
       "id": "KHIS.PRE.GORYEO",
       "name": "고려",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초5-6",
@@ -3275,6 +3352,7 @@
       "id": "KHIS.PRE.JOSEON",
       "name": "조선",
       "desc": "조선 전기 → 조선 후기",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초5-6",
@@ -3307,6 +3385,7 @@
       "id": "KHIS.PRE.THEME",
       "name": "전근대 주제사",
       "desc": "대외 관계·경제·사회·사상과 문화",
+      "n_problems": 0,
       "cells": [
        {
         "s": "한국사1@고",
@@ -3330,6 +3409,7 @@
       "id": "KHIS.MOD.OPEN",
       "name": "개항과 근대 국가 수립 운동",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초5-6",
@@ -3357,6 +3437,7 @@
       "id": "KHIS.MOD.DEFEND",
       "name": "국권 침탈과 국권 수호 운동",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "한국사1@고",
@@ -3377,6 +3458,7 @@
       "id": "KHIS.COL.RULE",
       "name": "식민 통치와 사회·경제 변화",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초5-6",
@@ -3397,6 +3479,7 @@
       "id": "KHIS.COL.MOVE",
       "name": "민족 운동과 독립 국가 건설 운동",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초5-6",
@@ -3431,6 +3514,7 @@
       "id": "KHIS.CON.FOUND",
       "name": "광복·정부 수립·6·25 전쟁",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초5-6",
@@ -3451,6 +3535,7 @@
       "id": "KHIS.CON.DEV",
       "name": "민주화와 산업화",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초5-6",
@@ -3478,6 +3563,7 @@
       "id": "KHIS.CON.NOW",
       "name": "오늘날의 대한민국·평화 통일",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초5-6",
@@ -3531,6 +3617,7 @@
       "id": "SOC.GEO.MAP",
       "name": "지도와 공간 정보",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초3-4",
@@ -3554,6 +3641,7 @@
       "id": "SOC.GEO.NAT",
       "name": "자연환경과 인간 생활",
       "desc": "기후·지형",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초3-4",
@@ -3603,6 +3691,7 @@
       "id": "SOC.GEO.POP",
       "name": "인구·도시·생활공간",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초5-6",
@@ -3647,6 +3736,7 @@
       "id": "SOC.GEO.KOR",
       "name": "국토와 지역",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초3-4",
@@ -3696,6 +3786,7 @@
       "id": "SOC.GEO.WORLD",
       "name": "세계의 지역과 문화",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초5-6",
@@ -3750,6 +3841,7 @@
       "id": "SOC.GEO.ENV",
       "name": "환경 문제와 지속가능성",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초5-6",
@@ -3806,6 +3898,7 @@
       "id": "SOC.POL.DEM",
       "name": "민주주의와 정치 참여",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초3-4",
@@ -3853,6 +3946,7 @@
       "id": "SOC.POL.CONST",
       "name": "헌법·인권·국가 기관",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초5-6",
@@ -3904,6 +3998,7 @@
       "id": "SOC.POL.LAW",
       "name": "생활과 법",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초5-6",
@@ -3939,6 +4034,7 @@
       "id": "SOC.POL.INTL",
       "name": "국제 정치와 평화",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@중",
@@ -3984,6 +4080,7 @@
       "id": "SOC.ECON.MARKET",
       "name": "경제 활동과 시장",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초3-4",
@@ -4033,6 +4130,7 @@
       "id": "SOC.ECON.MACRO",
       "name": "국민 경제",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초5-6",
@@ -4061,6 +4159,7 @@
       "id": "SOC.ECON.TRADE",
       "name": "국제 경제와 무역",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초5-6",
@@ -4094,6 +4193,7 @@
       "id": "SOC.ECON.FIN",
       "name": "금융과 경제생활",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "통합사회2@고",
@@ -4131,6 +4231,7 @@
       "id": "SOC.SOCU.METHOD",
       "name": "사회 탐구 방법",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회와 문화@고",
@@ -4147,6 +4248,7 @@
       "id": "SOC.SOCU.STRUCT",
       "name": "개인과 사회 구조",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@중",
@@ -4170,6 +4272,7 @@
       "id": "SOC.SOCU.CULT",
       "name": "문화와 다양성",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초3-4",
@@ -4209,6 +4312,7 @@
       "id": "SOC.SOCU.INEQ",
       "name": "사회 불평등과 복지",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "통합사회2@고",
@@ -4230,6 +4334,7 @@
       "id": "SOC.SOCU.CHANGE",
       "name": "사회 변동과 세계화",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "사회@초3-4",
@@ -4271,6 +4376,7 @@
       "id": "SOC.ETH.SELF",
       "name": "자신과의 관계",
       "desc": "도덕적 삶, 자아, 행복",
+      "n_problems": 0,
       "cells": [
        {
         "s": "도덕@초3-4",
@@ -4307,6 +4413,7 @@
       "id": "SOC.ETH.OTHER",
       "name": "타인과의 관계",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "도덕@초3-4",
@@ -4341,6 +4448,7 @@
       "id": "SOC.ETH.COMM",
       "name": "사회·공동체와의 관계",
       "desc": "인권, 정의, 통일, 세계 시민",
+      "n_problems": 0,
       "cells": [
        {
         "s": "도덕@초3-4",
@@ -4377,6 +4485,7 @@
       "id": "SOC.ETH.NATURE",
       "name": "자연과의 관계",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "도덕@초3-4",
@@ -4411,6 +4520,7 @@
       "id": "SOC.ETH.JUST",
       "name": "정의와 공정",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "통합사회2@고",
@@ -4425,6 +4535,7 @@
       "id": "SOC.ETH.APPLIED",
       "name": "현대 사회의 윤리 문제",
       "desc": "생명·과학·민주시민·문화·평화 윤리",
+      "n_problems": 0,
       "cells": [
        {
         "s": "현대사회와 윤리@고",
@@ -4454,6 +4565,7 @@
       "id": "SOC.ETH.EAST",
       "name": "동양·한국 윤리 사상",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "윤리와 사상@고",
@@ -4472,6 +4584,7 @@
       "id": "SOC.ETH.WEST",
       "name": "서양 윤리 사상과 사회사상",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "윤리와 사상@고",
@@ -4500,6 +4613,7 @@
       "id": "SOC.HIST.WORLD",
       "name": "세계사",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "역사@중",
@@ -4548,6 +4662,7 @@
       "id": "SOC.HIST.EAST",
       "name": "동아시아사",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "통합사회2@고",
@@ -4585,6 +4700,7 @@
       "id": "SOC.INT.VIEW",
       "name": "통합적 관점",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "통합사회1@고",
@@ -4599,6 +4715,7 @@
       "id": "SOC.INT.HAPPY",
       "name": "행복한 삶",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "통합사회1@고",
@@ -4655,6 +4772,7 @@
       "id": "SCI.PHY.MOTION",
       "name": "힘과 운동",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "과학@초3-4",
@@ -4718,6 +4836,7 @@
       "id": "SCI.PHY.ENERGY",
       "name": "열과 에너지",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "과학@초5-6",
@@ -4770,6 +4889,7 @@
       "id": "SCI.PHY.ELEC",
       "name": "전기와 자기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "과학@초3-4",
@@ -4838,6 +4958,7 @@
       "id": "SCI.PHY.WAVE",
       "name": "파동·빛·소리",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "과학@초3-4",
@@ -4897,6 +5018,7 @@
       "id": "SCI.PHY.MODERN",
       "name": "현대 물리",
       "desc": "상대성·양자·반도체",
+      "n_problems": 0,
       "cells": [
        {
         "s": "물리학@고",
@@ -4936,6 +5058,7 @@
       "id": "SCI.CHEM.MATTER",
       "name": "물질의 성질과 상태",
       "desc": "상태 변화·기체·용액·혼합물",
+      "n_problems": 0,
       "cells": [
        {
         "s": "과학@초3-4",
@@ -5002,6 +5125,7 @@
       "id": "SCI.CHEM.ATOM",
       "name": "원자와 화학 결합",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "과학@중",
@@ -5036,6 +5160,7 @@
       "id": "SCI.CHEM.REACT",
       "name": "화학 반응",
       "desc": "양적 관계·반응 속도·평형·에너지",
+      "n_problems": 0,
       "cells": [
        {
         "s": "과학@초5-6",
@@ -5102,6 +5227,7 @@
       "id": "SCI.CHEM.ACID",
       "name": "산·염기와 산화·환원",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "과학@초5-6",
@@ -5155,6 +5281,7 @@
       "id": "SCI.BIO.CELL",
       "name": "세포와 물질대사",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "과학@초5-6",
@@ -5218,6 +5345,7 @@
       "id": "SCI.BIO.BODY",
       "name": "몸의 기능과 항상성",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "과학@초3-4",
@@ -5268,6 +5396,7 @@
       "id": "SCI.BIO.GENE",
       "name": "생식과 유전",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "과학@초3-4",
@@ -5328,6 +5457,7 @@
       "id": "SCI.BIO.EVOL",
       "name": "생물의 다양성과 진화",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "과학@초3-4",
@@ -5372,6 +5502,7 @@
       "id": "SCI.BIO.ECO",
       "name": "생태계와 환경",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "과학@초3-4",
@@ -5408,6 +5539,7 @@
       "id": "SCI.EARTH.SOLID",
       "name": "지구의 구조와 지각 변동",
       "desc": "암석·지층·화석·판구조",
+      "n_problems": 0,
       "cells": [
        {
         "s": "과학@초3-4",
@@ -5474,6 +5606,7 @@
       "id": "SCI.EARTH.ATMOS",
       "name": "대기와 해양",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "과학@초3-4",
@@ -5534,6 +5667,7 @@
       "id": "SCI.EARTH.SPACE",
       "name": "천체와 우주",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "과학@초3-4",
@@ -5610,6 +5744,7 @@
       "id": "SCI.EARTH.CLIM",
       "name": "기후변화와 지구 시스템",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "과학@초3-4",
@@ -5658,6 +5793,7 @@
       "id": "SCI.INQ.METHOD",
       "name": "과학 탐구와 측정",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "통합과학1@고",
@@ -5673,6 +5809,7 @@
       "id": "SCI.INQ.SOC",
       "name": "과학기술과 사회·진로",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "과학@초5-6",
@@ -5751,6 +5888,7 @@
       "id": "VOC.WORK.JOB",
       "name": "일과 직업·진로 설계",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "성공적인 직업 생활@고",
@@ -5765,6 +5903,7 @@
       "id": "VOC.WORK.SKILL",
       "name": "직업 기초 능력",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "성공적인 직업 생활@고",
@@ -5780,6 +5919,7 @@
       "id": "VOC.WORK.EMP",
       "name": "취업과 창업",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "성공적인 직업 생활@고",
@@ -5796,6 +5936,7 @@
       "id": "VOC.WORK.ETHIC",
       "name": "직업 윤리와 근로 관계",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "성공적인 직업 생활@고",
@@ -5815,6 +5956,7 @@
       "id": "VOC.WORK.CAREER",
       "name": "경력 관리와 평생 학습",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "성공적인 직업 생활@고",
@@ -5861,6 +6003,7 @@
       "id": "FL.DE.LIS",
       "name": "듣기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 독일어@중",
@@ -5885,6 +6028,7 @@
       "id": "FL.DE.SPK",
       "name": "말하기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 독일어@중",
@@ -5909,6 +6053,7 @@
       "id": "FL.DE.READ",
       "name": "읽기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 독일어@중",
@@ -5932,6 +6077,7 @@
       "id": "FL.DE.WRT",
       "name": "쓰기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 독일어@중",
@@ -5955,6 +6101,7 @@
       "id": "FL.DE.CULT",
       "name": "문화",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 독일어@중",
@@ -5987,6 +6134,7 @@
       "id": "FL.FR.LIS",
       "name": "듣기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 프랑스어@중",
@@ -6011,6 +6159,7 @@
       "id": "FL.FR.SPK",
       "name": "말하기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 프랑스어@중",
@@ -6035,6 +6184,7 @@
       "id": "FL.FR.READ",
       "name": "읽기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 프랑스어@중",
@@ -6058,6 +6208,7 @@
       "id": "FL.FR.WRT",
       "name": "쓰기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 프랑스어@중",
@@ -6081,6 +6232,7 @@
       "id": "FL.FR.CULT",
       "name": "문화",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 프랑스어@중",
@@ -6114,6 +6266,7 @@
       "id": "FL.ES.LIS",
       "name": "듣기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 스페인어@중",
@@ -6140,6 +6293,7 @@
       "id": "FL.ES.SPK",
       "name": "말하기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 스페인어@중",
@@ -6166,6 +6320,7 @@
       "id": "FL.ES.READ",
       "name": "읽기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 스페인어@중",
@@ -6189,6 +6344,7 @@
       "id": "FL.ES.WRT",
       "name": "쓰기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 스페인어@중",
@@ -6213,6 +6369,7 @@
       "id": "FL.ES.CULT",
       "name": "문화",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 스페인어@중",
@@ -6246,6 +6403,7 @@
       "id": "FL.ZH.LIS",
       "name": "듣기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 중국어@중",
@@ -6271,6 +6429,7 @@
       "id": "FL.ZH.SPK",
       "name": "말하기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 중국어@중",
@@ -6295,6 +6454,7 @@
       "id": "FL.ZH.READ",
       "name": "읽기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 중국어@중",
@@ -6319,6 +6479,7 @@
       "id": "FL.ZH.WRT",
       "name": "쓰기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 중국어@중",
@@ -6343,6 +6504,7 @@
       "id": "FL.ZH.CULT",
       "name": "문화",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 중국어@중",
@@ -6376,6 +6538,7 @@
       "id": "FL.JA.LIS",
       "name": "듣기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 일본어@중",
@@ -6400,6 +6563,7 @@
       "id": "FL.JA.SPK",
       "name": "말하기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 일본어@중",
@@ -6426,6 +6590,7 @@
       "id": "FL.JA.READ",
       "name": "읽기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 일본어@중",
@@ -6450,6 +6615,7 @@
       "id": "FL.JA.WRT",
       "name": "쓰기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 일본어@중",
@@ -6474,6 +6640,7 @@
       "id": "FL.JA.CULT",
       "name": "문화",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 일본어@중",
@@ -6508,6 +6675,7 @@
       "id": "FL.RU.LIS",
       "name": "듣기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 러시아어@중",
@@ -6532,6 +6700,7 @@
       "id": "FL.RU.SPK",
       "name": "말하기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 러시아어@중",
@@ -6556,6 +6725,7 @@
       "id": "FL.RU.READ",
       "name": "읽기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 러시아어@중",
@@ -6580,6 +6750,7 @@
       "id": "FL.RU.WRT",
       "name": "쓰기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 러시아어@중",
@@ -6603,6 +6774,7 @@
       "id": "FL.RU.CULT",
       "name": "문화",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 러시아어@중",
@@ -6634,6 +6806,7 @@
       "id": "FL.AR.LIS",
       "name": "듣기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 아랍어@중",
@@ -6658,6 +6831,7 @@
       "id": "FL.AR.SPK",
       "name": "말하기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 아랍어@중",
@@ -6682,6 +6856,7 @@
       "id": "FL.AR.READ",
       "name": "읽기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 아랍어@중",
@@ -6706,6 +6881,7 @@
       "id": "FL.AR.WRT",
       "name": "쓰기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 아랍어@중",
@@ -6730,6 +6906,7 @@
       "id": "FL.AR.CULT",
       "name": "문화",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 아랍어@중",
@@ -6762,6 +6939,7 @@
       "id": "FL.VI.LIS",
       "name": "듣기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 베트남어@중",
@@ -6787,6 +6965,7 @@
       "id": "FL.VI.SPK",
       "name": "말하기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 베트남어@중",
@@ -6812,6 +6991,7 @@
       "id": "FL.VI.READ",
       "name": "읽기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 베트남어@중",
@@ -6835,6 +7015,7 @@
       "id": "FL.VI.WRT",
       "name": "쓰기",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 베트남어@중",
@@ -6859,6 +7040,7 @@
       "id": "FL.VI.CULT",
       "name": "문화",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "생활 베트남어@중",
@@ -6893,6 +7075,7 @@
       "id": "FL.HAN.CHAR",
       "name": "한자와 어휘",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "한문@중",
@@ -6924,6 +7107,7 @@
       "id": "FL.HAN.SENT",
       "name": "한문 문장과 독해",
       "desc": "",
+      "n_problems": 0,
       "cells": [
        {
         "s": "한문@중",

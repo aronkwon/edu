@@ -160,8 +160,11 @@
 ├── videos/                       ← 세부 항목별 강의 영상 (원고·자막·업로드 정보, 영상 파일은 제외)
 │   ├── videos.csv                ← 세부 항목 ↔ 유튜브 주소 (직접 관리, 빌드하면 링크가 붙음)
 │   └── <세부항목ID>/강의.md       ← 원고. scripts/make_video.py 가 영상·자막·썸네일을 만듦
-├── site/                         ← 노선도·기출 찾기 HTML (자동 생성)
+├── site/                         ← 노선도·기출 찾기·연습 문제 HTML (자동 생성)
 ├── content/                      ← 학습 콘텐츠를 쌓아 갈 곳 (성취기준 1개 = 파일 1개)
+├── problems/                     ← 세부 항목별 연습·변형 문항 (문항 1개 = 파일 1개, 직접 관리)
+│   ├── README.md                 ← 문항 작성 규칙·머리말 키·검산 규칙 (직접 관리)
+│   └── <세부항목ID>/             ← <번호>_<난이도>_<주제>.md + README.md(자동: 목록·정답·검산)
 ├── templates/                    ← 학습 콘텐츠 템플릿
 └── scripts/
     ├── curriculum_config.py      ← 분류·관계를 사람이 관리하는 설정 파일
@@ -170,6 +173,7 @@
     ├── build.py                  ← 원천 데이터 + 설정 → curriculum/, data/, docs/04 생성
     ├── build_html.py             ← data/ → site/*.html (노선도·기출 찾기)
     ├── exams.py                  ← 문항 파일 검증 → data/, exams/ 목록·연결표
+    ├── problems.py               ← 연습 문제 검증 → data/, problems/ 목록·사이트 페이지
     ├── exam_tools.py             ← 문항 파일 ↔ CSV 가져오기·내보내기
     ├── crop_papers.py            ← 내가 받은 평가원 PDF + crops.json 좌표 → 문항별 그림·텍스트
     ├── validate.py               ← 참조 무결성·순환 검사
@@ -209,6 +213,13 @@ for k in sorted(ancestors('[12미적Ⅰ-02-05]')):
 - `build.py`를 다시 실행하면 콘텐츠가 있는 성취기준은 과목 문서에서 체크(☑)되고 링크가 붙습니다.
 - 현재 작성된 콘텐츠: 0개 / 1925개
 - 자세한 규칙: [content/README.md](content/README.md)
+
+## 연습 문제 (problems/)
+
+- 세부 항목마다 자체 제작 연습·변형 문항을 문항 하나 = 파일 하나로 둡니다: `problems/<세부항목ID>/<번호>_<난이도>_<주제>.md`
+- 기출과 달리 문제·정답·단계별 풀이·오답 포인트를 모두 싣고, 막혔을 때 돌아갈 선수 성취기준을 링크합니다.
+- 현재 연습 문제: 6문항 / 세부 항목 1개 — [규칙과 수열](problems/MATH.SEQ.PATTERN/README.md) 6문항
+- 브라우저에서 풀어 보기: [site/연습문제.html](site/연습문제.html) · 목록·정답: [problems/](problems/README.md)
 
 ## 다시 생성하기
 

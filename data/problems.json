@@ -1,0 +1,164 @@
+{
+ "about": "세부 항목별 자체 제작 연습·변형 문항. 문항 하나 = 파일 하나. 작성 규칙: problems/README.md",
+ "n_items": 6,
+ "items": [
+  {
+   "id": "SEQ-01",
+   "track": "MATH.SEQ.PATTERN",
+   "order": 1,
+   "file": "problems/MATH.SEQ.PATTERN/01_기초_등차수열의_일반항과_합.md",
+   "title": "SEQ-01 등차수열의 일반항과 합",
+   "name": "등차수열의 일반항과 합",
+   "difficulty": "기초",
+   "type": "단답형",
+   "answer": "800",
+   "standards": [
+    "12대수03-02"
+   ],
+   "related": [],
+   "prerequisites": [
+    "12대수03-01",
+    "4수02-01"
+   ],
+   "concepts": [
+    "등차수열의 일반항",
+    "등차수열의 합"
+   ],
+   "source": "자체 제작",
+   "check": "a₃=10, a₈=30 → d=(30-10)/5=4, a₁=10-2·4=2, a₂₀=2+19·4=78, S₂₀=20·(2+78)/2=800"
+  },
+  {
+   "id": "SEQ-02",
+   "track": "MATH.SEQ.PATTERN",
+   "order": 2,
+   "file": "problems/MATH.SEQ.PATTERN/02_기초_등비수열의_일반항.md",
+   "title": "SEQ-02 등비수열의 일반항",
+   "name": "등비수열의 일반항",
+   "difficulty": "기초",
+   "type": "단답형",
+   "answer": "192",
+   "standards": [
+    "12대수03-03"
+   ],
+   "related": [],
+   "prerequisites": [
+    "12대수03-01",
+    "12대수01-03"
+   ],
+   "concepts": [
+    "등비수열의 일반항",
+    "공비"
+   ],
+   "source": "자체 제작",
+   "check": "a₂=6, a₅=48 → r³=48/6=8, r=2 (모든 항 양수), a₁=6/2=3, a₇=3·2⁶=192"
+  },
+  {
+   "id": "SEQ-03",
+   "track": "MATH.SEQ.PATTERN",
+   "order": 3,
+   "file": "problems/MATH.SEQ.PATTERN/03_표준_합에서_일반항_꺼내기.md",
+   "title": "SEQ-03 합에서 일반항 꺼내기",
+   "name": "합에서 일반항 꺼내기",
+   "difficulty": "표준",
+   "type": "단답형",
+   "answer": "22",
+   "standards": [
+    "12대수03-04"
+   ],
+   "related": [
+    "12대수03-02"
+   ],
+   "prerequisites": [
+    "12대수03-01"
+   ],
+   "concepts": [
+    "시그마의 성질",
+    "합과 일반항의 관계"
+   ],
+   "source": "자체 제작",
+   "check": "Sₙ=n²+3n+1 → a₁=S₁=5, n≥2에서 aₙ=Sₙ-Sₙ₋₁=2n+2, a₁₀=22. a₁+a₂+a₃=5+6+8=19=S₃ 확인"
+  },
+  {
+   "id": "SEQ-04",
+   "track": "MATH.SEQ.PATTERN",
+   "order": 4,
+   "file": "problems/MATH.SEQ.PATTERN/04_표준_합이_가장_커지는_순간.md",
+   "title": "SEQ-04 합이 가장 커지는 순간",
+   "name": "합이 가장 커지는 순간",
+   "difficulty": "표준",
+   "type": "단답형",
+   "answer": "287",
+   "standards": [
+    "12대수03-02"
+   ],
+   "related": [
+    "12대수03-04"
+   ],
+   "prerequisites": [
+    "12대수03-01"
+   ],
+   "concepts": [
+    "등차수열의 합",
+    "합의 최댓값"
+   ],
+   "source": "자체 제작",
+   "check": "aₙ=43-3n, a₁₄=1, a₁₅=-2 → n=14까지 증가. S₁₃=286, S₁₄=14(40+1)/2=287, S₁₅=285"
+  },
+  {
+   "id": "SEQ-05",
+   "track": "MATH.SEQ.PATTERN",
+   "order": 5,
+   "file": "problems/MATH.SEQ.PATTERN/05_준킬러_규칙이_되풀이되는_수열의_합.md",
+   "title": "SEQ-05 규칙이 되풀이되는 수열의 합",
+   "name": "규칙이 되풀이되는 수열의 합",
+   "difficulty": "준킬러",
+   "type": "단답형",
+   "answer": "738",
+   "standards": [
+    "12대수03-06"
+   ],
+   "related": [
+    "12대수03-04"
+   ],
+   "prerequisites": [
+    "12대수03-02",
+    "12대수03-03"
+   ],
+   "concepts": [
+    "수열의 귀납적 정의",
+    "주기수열",
+    "수열의 합"
+   ],
+   "source": "자체 제작",
+   "check": "1,2,4,8,16,7,14,5,10 → 다시 1. 주기 9, 한 주기 합 67. 100=9·11+1 → 11·67+1=738"
+  },
+  {
+   "id": "SEQ-06",
+   "track": "MATH.SEQ.PATTERN",
+   "order": 6,
+   "file": "problems/MATH.SEQ.PATTERN/06_준킬러_경우가_둘로_갈리는_등비수열.md",
+   "title": "SEQ-06 경우가 둘로 갈리는 등비수열",
+   "name": "경우가 둘로 갈리는 등비수열",
+   "difficulty": "준킬러",
+   "type": "단답형",
+   "answer": "62",
+   "standards": [
+    "12대수03-03"
+   ],
+   "related": [
+    "12대수03-05"
+   ],
+   "prerequisites": [
+    "12대수03-01",
+    "12대수01-03"
+   ],
+   "concepts": [
+    "등비중항",
+    "공비의 결정",
+    "등비수열의 합"
+   ],
+   "source": "자체 제작",
+   "check": "a₃²=a₂a₄=64 → a₃=8. a₁+a₅=34, a₁a₅=64 → {2,32}. r=2: 2+4+8+16+32=62 / r=1/2: 32+16+8+4+2=62"
+  }
+ ]
+}

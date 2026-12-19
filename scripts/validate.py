@@ -124,6 +124,38 @@ def main():
         if not (ROOT / "site" / "기출.html").exists():
             err("기출 HTML 없음: site/기출.html")
 
+    # 연습 문제
+    prob_path = ROOT / "data" / "problems.json"
+    if prob_path.exists():
+        pdata = json.loads(prob_path.read_text(encoding="utf-8"))
+        std_keys = {s["key"] for s in stds}
+        track_ids = {it["id"] for g in domains for gg in g["tracks"] for it in gg["items"]}
+        seen_pid = set()
+        for it in pdata["items"]:
+            pid = it["id"]
+            if pid in seen_pid:
+                err(f"연습 문제 ID 중복: {pid}")
+            seen_pid.add(pid)
+            if it["track"] not in track_ids:
+                err(f"연습 문제 {pid}: 없는 세부 항목 {it['track']}")
+            for c in it["standards"] + it["related"] + it["prerequisites"]:
+                if f"[{c}]" not in std_keys:
+                    err(f"연습 문제 {pid}: 없는 성취기준 {c}")
+            if not it["answer"]:
+                err(f"연습 문제 {pid}: 정답 없음")
+            if not (ROOT / it["file"]).exists():
+                err(f"연습 문제 {pid}: 파일 없음 {it['file']}")
+        if pdata.get("n_items") != len(pdata["items"]):
+            err("data/problems.json: n_items 불일치")
+        on_disk = [p for p in (ROOT / "problems").glob("*/*.md") if p.name.upper() != "README.MD"]
+        if len(on_disk) != len(pdata["items"]):
+            err(f"data/problems.json: 문항 {len(pdata['items'])}개, problems/ 파일 {len(on_disk)}개 — 빌드를 다시 실행하세요")
+        for tid in {it["track"] for it in pdata["items"]}:
+            if not (ROOT / "problems" / tid / "README.md").exists():
+                err(f"연습 문제 목록 없음: problems/{tid}/README.md")
+        if not (ROOT / "site" / "연습문제.html").exists():
+            err("연습 문제 HTML 없음: site/연습문제.html")
+
     # 마크다운 링크·앵커
     anchors = {}
     md_files = [p for p in ROOT.rglob("*.md") if not {"node_modules", "source", "templates"} & set(p.parts)]
@@ -148,7 +180,7 @@ def main():
                     continue
                 err(f"깨진 링크: {p.relative_to(ROOT)} -> {target}")
                 continue
-            if anchor and anchor.startswith(("unit-", "q-", "s-")) and anchor not in anchors.get(dest, set()):
+            if anchor and dest.suffix == ".md" and anchor.startswith(("unit-", "q-", "s-")) and anchor not in anchors.get(dest, set()):
                 err(f"없는 앵커: {p.relative_to(ROOT)} -> {target}")
 
     if errors:
@@ -156,7 +188,9 @@ def main():
         print(f"오류 {len(errors)}건")
         sys.exit(1)
     print(f"OK: 과목 {len(subjects)} · 단원 {len(units)} · 성취기준 {len(stds)} · "
-          f"관계 {sum(len(v) for v in edges.values())} · 문서 {len(md_files)} · 내부 링크 {n_links}"
+          f"관계 {sum(len(v) for v in edges.values())} · "
+          f"연습 문제 {len(pdata['items']) if prob_path.exists() else 0} · "
+          f"문서 {len(md_files)} · 내부 링크 {n_links}"
           + (f" (아직 작성 전인 콘텐츠로의 링크 {pending}개)" if pending else ""))
 
 
